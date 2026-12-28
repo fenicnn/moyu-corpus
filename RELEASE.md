@@ -22,6 +22,18 @@
 4. 管理员在墨语后台选择标签，核对提交与摘要，与当前线上版本比较。确认无意外下架、跨书变化或缺图后才激活。记录任务号及结果。
 5. 恢复旧内容时从 Git 取回目标文件，重新生成清单并以更高版本发布。线上不保留旧语料或旧图，个人副本不受影响。
 
-## 正式工具待实现
+## 命令顺序
 
-建议提供 validate、diff、manifest、verify 四个离线命令，分别校验语料、比较版本、生成清单、复核指定提交。失败返回非零退出码，不自动推送或发布。线上使用受信任的同版规则，不执行仓库代码或加载其中的 Schema。
+初次发布执行 pnpm validate、pnpm manifest --version corpus-v1.1、pnpm verify。经审核提交后执行 pnpm verify --ref HEAD，交接输出的 commit 与 sha256。示例目录的清单不属于正式版本。
+
+后续以实际上一版的标签为 --base。发布人员须核对基线确为上一版，防止遗漏累计下架记录。以下以第二版为例。
+
+```sh
+pnpm diff --base corpus-v1.1
+pnpm manifest --version corpus-v1.2 --base corpus-v1.1
+pnpm verify --base corpus-v1.1
+# 经审核将清单和语料提交到本地后
+pnpm verify --base corpus-v1.1 --ref HEAD
+```
+
+发生下架、恢复、词头或核心义变更时，manifest 会报告差异并停止。人工审核确认后才可在 manifest 命令末尾追加 --approve-changes。该标志只确认本地清单写入，不代表远程发布授权。不要重用已发布标签，不要用工作区清单替代提交核验。

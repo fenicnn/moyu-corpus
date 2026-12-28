@@ -6,10 +6,24 @@
 
 1. 阅读 [AGENTS.md](AGENTS.md)。从上次审核版本开始，检查工作区已有改动，确认本次主题。
 2. 对照[词汇](standards/vocabulary.md)、[例句](standards/examples.md)、[单词本](standards/wordbook.md)与[图片](standards/illustration.md)标准。机器约束见 [schema.json](schema.json)。
-3. 在 entries/ 维护词条，在 books/ 维护有序引用，在 assets/ 存放最终图片。scripts/ 留给第二阶段的维护工具。
+3. 在 entries/ 维护词条，在 books/ 维护有序引用，在 assets/ 存放最终图片。维护工具在 scripts/。
 4. 依照[质量清单](standards/quality.md)和[示例校验](CHECKS.md)复核。提交审核后，按[发布协议](RELEASE.md)生成清单、打标签并交接。
 
-目前仅初始化标准和示例。正式目录中的 .gitkeep 只是占位符，首次添加正式内容时移除对应占位符。尚无正式版本或可运行的发布命令。不得用示例生成正式清单。
+正式语料暂为空。正式目录中的 .gitkeep 只是占位符，首次添加正式内容时移除对应占位符。工具仅在本地生成清单和核验版本，不执行推送。不得用示例生成正式清单。
+
+## 本地快速验证
+
+推荐 Node.js 24 和 pnpm 11，使用 macOS 或 Linux 终端。首次安装需要依赖源，之后可以离线检查。使用与平台匹配的 sharp 可选依赖。
+
+```sh
+pnpm install --frozen-lockfile --ignore-scripts
+pnpm test
+pnpm validate --root example
+pnpm stats --root example
+pnpm verify --root example
+```
+
+默认目录为仓库根目录，示例必须显式指定。正式目录可以为空以便初始化，但无法为其生成发布清单。详见 [六个命令和故障排查](CHECKS.md)。
 
 ## 从样例开始
 

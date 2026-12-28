@@ -1,71 +1,24 @@
-# 校验与反例
+# 本地工具与验收用例
 
-下面的 Node.js 示例从含有 schema.json 的目录运行，需能解析 ajv 8。默认检查 example，改用仓库数据时设置 CORPUS_ROOT=. 。命令只读，不安装依赖。它验证样本的结构、主图摘要、主要引用与连续挖空。正式发布还要做下文的完整检查。
+在仓库根目录执行。命令成功输出 JSON，失败输出错误并返回非零退出状态。每个命令均支持 --help。先修复首个阻断项，再重复检查。
 
-```js
-const fs = require('node:fs')
-const assert = require('node:assert/strict')
-const Ajv = require('ajv')
-const crypto = require('node:crypto')
-const validate = new Ajv({allErrors:true}).compile(require('./schema.json'))
-const root = process.env.CORPUS_ROOT || 'example'
-const norm = s => s.normalize('NFKC').toLowerCase().replace(/[‘’]/g,"'").trim().replace(/\s+/g,' ')
-const unique = xs => assert.equal(new Set(xs).size,xs.length,JSON.stringify(xs))
-function load(dir) {
-  const list = fs.readdirSync(root+'/'+dir).filter(f=>f!=='.gitkeep').map(file => {
-    const path = root+'/'+dir+'/'+file
-    const x = JSON.parse(fs.readFileSync(path,'utf8'))
-    assert(validate(x),path+' '+JSON.stringify(validate.errors))
-    assert.equal(file,x.id+'.json')
-    assert.equal('kind' in x,dir==='entries')
-    return x
-  })
-  assert(list.length)
-  unique(list.map(x=>x.id))
-  return list
-}
-const entries = load('entries'), books = load('books')
-const byId = new Map(entries.map(x=>[x.id,x]))
-unique(entries.map(e=>norm(e.text)))
-for (const e of entries) {
-  if (e.mainImage) {
-    const hash = e.mainImage.sha256
-    const data = fs.readFileSync(root+'/assets/'+hash+'.webp')
-    assert.equal(crypto.createHash('sha256').update(data).digest('hex'),hash)
-  }
-  unique(e.senses.map(s=>s.id))
-  unique(e.relations.map(r=>r.type+':'+r.entryId))
-  for (const r of e.relations) assert(r.entryId!==e.id && byId.has(r.entryId),e.id)
-  const forms = [e.text,...(e.forms||[])].map(norm)
-  unique(forms)
-  for (const s of e.senses) for (const x of s.examples) {
-    assert(forms.includes(norm(x.target)),e.id)
-    const parts = x.en.split(x.target)
-    assert.equal(parts.length,2,x.en)
-    assert(!/[a-z]$/i.test(parts[0]) && !/^[a-z]/i.test(parts[1]),x.en)
-  }
-}
-for (const b of books) {
-  const items = b.items
-  unique(items)
-  for (const id of items) assert(byId.has(id),b.id+' '+id)
-}
-if (root === 'example') {
-  const manifest = require('./example/manifest.json')
-  assert(new Ajv().validate(require('./manifest.schema.json'),manifest))
-  const paths = ['assets','books','entries'].flatMap(dir =>
-    fs.readdirSync(root+'/'+dir).map(name => dir+'/'+name)).sort()
-  assert.deepEqual(manifest.files.map(f=>f.path),paths)
-  assert.deepEqual(manifest.counts,{entries:entries.length,books:books.length,
-    images:paths.filter(p=>p.startsWith('assets/')).length})
-  for (const file of manifest.files) {
-    const bytes = fs.readFileSync(root+'/'+file.path)
-    assert.equal(bytes.length,file.bytes)
-    assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),file.sha256)
-  }
-}
-console.log('OK',entries.length,'entries',books.length,'books')
-```
+| 命令 | 行为 |
+|---|---|
+| pnpm validate | 检查结构、跨文件引用、词形、例句、图片，不要求清单 |
+| pnpm stats | 先校验，再统计词条、短语、核心义、扩展义、无图条目、书目引用及图片字节数 |
+| pnpm images work/input.png | 生成静态 WebP，输出文件地址、字节和摘要。支持多个 PNG、JPEG、WebP 输入，--out 可改默认 work/images |
+| pnpm diff --base HEAD | 比较本地 Git 基线和工作区，显示新增、移除、修改、核心义和图片变化、受影响书目。--ref 可指定另一个提交 |
+| pnpm manifest --version corpus-v1.1 | 初次生成正式清单，校验成功后原子替换 manifest.json。后续提供 --base 上次发布标签 |
+| pnpm verify --ref HEAD | 从给定提交复算并核对清单，省略 --ref 检查当前目录。第二版起也要提供 --base |
+
+除 images 外均支持 --root DIR。validate、stats、verify 与 diff 支持 --ref，Git 操作仅在本地读文件，无需切换分支。基线与目标必须使用相同的相对目录。验证配置始终使用运行工具所在目录的 Schema。
+
+## 操作提示
+
+- 图片使用质量 82，按比例缩小到 1280 × 720 范围内，保留原件。审核后将输出文件复制到 assets/ 并把摘要和中文 alt 写入词条 mainImage。发现未引用的旧图时，先检查其他词条，确认后移出正式目录。
+- 正式目录清除 .gitkeep。先运行 validate，再按 [发布步骤](RELEASE.md) 生成清单并复核。不要向 example 写正式数据。
+- 校验器检查可确定的结构、字段与内容冲突。它不能证明读音、词义、图像语义或版权正确，也不能根据 ID 自动判断是否偷换了概念。发布者须按 [质量清单](standards/quality.md) 复核涉及的 ID、授权与审批。错误路径中的 # 后为 JSON 指针。
+- 数据不合规时命令停止。若 Git 找不到基线，确认本地已取回对应标签与完整提交。若 sharp 加载失败，检查当前平台、Node 版本及可选依赖。
 
 ## 正式校验器验收表
 
@@ -82,5 +35,3 @@ console.log('OK',entries.length,'entries',books.length,'books')
 | 已引用图片缺失、摘要不符、伪装 WebP、动画或超限 | 拒绝，旧线上版本继续服务 |
 | 移除上版一本书、切换核心义、替换词头 | 须列入发布差异并获得明确确认 |
 | ID 复用、失效关联、语料目录内未列入清单的文件、路径逃逸、未知协议版本 | 拒绝 |
-
-示例采用 JSON.parse，不能发现重名对象键。正式校验器须在解析阶段检测重复键，检查 Unicode 词边界、所有文件及图片、上版历史 ID、变更许可和人工评审结果。任何阻断项均返回非零状态，输出文件、JSON 路径、错误代码与修正建议。
