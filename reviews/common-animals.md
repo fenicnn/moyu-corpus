@@ -14,7 +14,7 @@
 | kitten | A | 一只幼猫探出猫窝，旁边的母猫作体型参照 |
 | rabbit | S | 草地上的灰兔侧身跃起，保留长耳和短尾 |
 | hamster | S | 金色仓鼠用前爪捧种子，突出鼓起的颊囊和短尾 |
-| mouse | B | 动物与电脑设备的外观差异大，单图容易暗示只有一种含义 |
+| mouse | S | 小老鼠的长尾和电脑鼠标的滚轮分别呈现在左右两侧，两个实体都能直接辨认。 |
 | parrot | S | 绿鹦鹉站在枝头，侧面露出弯钩状喙和抓枝的脚 |
 | horse | S | 栗色马在牧场小跑，鬃毛飘起，四蹄完整 |
 | donkey | S | 灰驴在山道站立，露出直立长耳与尾端毛簇 |
@@ -22,15 +22,15 @@
 | pig | S | 粉色家猪在泥地拱土，露出扁圆鼻盘和小蹄 |
 | sheep | S | 一只白绵羊侧身站立，突出蓬松卷毛和下垂尾巴 |
 | goat | S | 短毛山羊站在岩石上，展示后弯的角、胡须和上翘短尾 |
-| chicken | S | 棕色家鸡在院子啄食，红鸡冠和双脚完整 |
-| duck | S | 绿头鸭踩在浅水边，展示宽扁的喙和有蹼的脚 |
+| chicken | S | 左边展示活鸡，右边用烤鸡腿和切片鸡胸肉表现食物义。 |
+| duck | A | 左边展示绿头鸭，右边用从头顶掠过的球提示迅速俯身躲避的动作。 |
 | goose | S | 白鹅在池塘边伸长脖子，突出长颈和橙色蹼足 |
 | squirrel | S | 灰松鼠抓住树干，蓬松大尾巴弯向背部 |
 | deer | S | 雄鹿走出林间，露出分叉鹿角和修长四肢 |
 | fox | S | 赤狐侧身回头，露出尖嘴、黑足与白色尾尖 |
 | wolf | S | 灰狼沿雪地行走，长腿、宽吻、下垂直尾完整，避免项圈 |
 | bear | S | 棕熊站在溪水中，突出圆耳、厚肩与宽爪 |
-| bat | B | 蝙蝠与球棒都是核心义，以例句区分，避免单图误导 |
+| bat | A | 左边展示蝙蝠的翼膜，右边用挥棒击球的场景同时表现球棒和击球动作。 |
 | owl | S | 仓鸮停在木桩，正面展示心形脸盘和朝前的双眼 |
 | lion | S | 雄狮在草原上抬头，整圈鬃毛和尾端毛簇清晰 |
 | tiger | S | 孟加拉虎走在林间，橙色皮毛上的黑条纹清晰可辨 |
@@ -81,7 +81,7 @@
 
 ![按书目顺序排列的 40 个词条](common-animals-all.jpg)
 
-以 15b1b72 为基线，common-animals 新增 32 张主图及中文描述，沿用 6 张试样。无增删词条、义项或例句。mouse 与 bat 兼有常用的非动物义，保留纯文字。预览中的文字块仅用于标明位置。
+以 2ae2e5f 为基线，经维护者确认，mouse 和 bat 新增双分区主图，duck 和 chicken 替换原图。全书 40 词各有一张主图，共 4427078 字节。词义、例句与顺序不变。下表列出首批六张以外的 34 张现用主图。[分区与义项对照](polysemy/README.md)
 
 本批使用 OpenAI 图像生成工具从文字独立生成，未引入第三方图片。经 pnpm images 转为静态 WebP，文件名为完整 SHA-256 摘要。已按顺序核对缩略图和中文描述。鲸鱼侧视图的尾鳍易误读，改用俯视图。发布前仍需人工核对原图细节、语义和分发权限，当前未发布。
 
@@ -91,19 +91,21 @@
 | kitten | [查看 WebP](../assets/a6631c09f607e9731172a70de44db013a4d032e6c9f84170d3c5bb27501bdd49.webp) | 146522 |
 | rabbit | [查看 WebP](../assets/82bdda305ac5cc93f42997e43d9c66bd4f9667c9ffcc498b2ffbd4d3a2e0d019.webp) | 113604 |
 | hamster | [查看 WebP](../assets/346e83d9f48d455ee8cc9f38713fd19a574b8b7988e0ab727ae271709eacb097.webp) | 86256 |
+| mouse | [查看 WebP](../assets/497524fc69b476d92ed127f9da76ac256a7565886c7084bde24fdbd1cd73b799.webp) | 103470 |
 | parrot | [查看 WebP](../assets/82d87d32c28ba170b37c8135dbd4e8f0edd712c59484643679cac375d5eaca0a.webp) | 78940 |
 | horse | [查看 WebP](../assets/0bcbb27256cef6252e29ec2985b9b7876060131bc7579c7b623a7bb8010a7a40.webp) | 85812 |
 | donkey | [查看 WebP](../assets/6d2cb6034c89b127bb36eed2f68f5f2f22cb22bde00312d37c39f1f89d864253.webp) | 147640 |
 | cow | [查看 WebP](../assets/723b7fb759c5098a100b2f9d9147b2d245544f5297f0397ae995b4b277f58f34.webp) | 114182 |
 | pig | [查看 WebP](../assets/d734181575e25c11820433c5d91ac6e8fb71d879616cb06eb15227b656735193.webp) | 121576 |
-| chicken | [查看 WebP](../assets/884ed10037c0f7cae4f39bde400f1b1936cb2a1f9fa60069097614f34eecb785.webp) | 133142 |
-| duck | [查看 WebP](../assets/8925988b0ebb1086ddd18b4797b9c61ca596cc1bd9a4f6e6f9186016fbdc10a3.webp) | 94280 |
+| chicken | [查看 WebP](../assets/339293be336a77af3d8351c36a20e6c1368394b21fc93972ac3c002313558971.webp) | 171074 |
+| duck | [查看 WebP](../assets/74c23541d809e9b215f87e7439a982a4b15d5a2710be967e302da1cd425cd3c0.webp) | 134782 |
 | goose | [查看 WebP](../assets/3d185b49b8229fbe14c67272077cca387ff9438033c7e4d210fd2e20bf36743c.webp) | 98866 |
 | squirrel | [查看 WebP](../assets/de162214b05982e55bbf9877a803eaddcd8f4bb29627d4dbb1c6574c438b6ce4.webp) | 197568 |
 | deer | [查看 WebP](../assets/2266ace76c4216f21dcf946dc8c5669472586672ebcffa591d34e1cefc2c131f.webp) | 103140 |
 | fox | [查看 WebP](../assets/65169d23f5d2376dc9d98ece3d60c41d0583ca391fd31daf763ab05e70ea444c.webp) | 115190 |
 | wolf | [查看 WebP](../assets/35891146e9b2fd4454b6ceaee48c3ea818bcc638f115f43733f81fefa7e2b954.webp) | 88530 |
 | bear | [查看 WebP](../assets/c41fe040227c90e5d5b1b736860cdfcd76770a46426ee96163cb4a6bb6b91692.webp) | 164994 |
+| bat | [查看 WebP](../assets/5e23fbd5bbfe7008101f96f248864c11a48194360154f75e6f77bf7a70203e06.webp) | 52008 |
 | owl | [查看 WebP](../assets/0d9910bc51df33769a03616dac07d929ee858e2f55eff175206b88bd8a49b28a.webp) | 42626 |
 | lion | [查看 WebP](../assets/da65b97885e43bab1e80310bca105e91d2e0d972fa041aec0b4e6df7cc9366b0.webp) | 115658 |
 | tiger | [查看 WebP](../assets/09759c2d1253deaf4ed0d47158bd84b7bb76b0005a4329e14a5be07316c942a2.webp) | 177234 |
