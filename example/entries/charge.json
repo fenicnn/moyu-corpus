@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "charge",
+  "kind": "word",
+  "text": "charge",
+  "ipa": "/tʃɑrdʒ/",
+  "forms": [
+    "charges",
+    "charged",
+    "charging"
+  ],
+  "senses": [
+    {
+      "id": "power",
+      "level": "core",
+      "pos": "v",
+      "zh": "给……充电",
+      "en": "to put electricity into a battery",
+      "examples": [
+        {
+          "en": "I need to charge my phone.",
+          "zh": "我得给手机充电。",
+          "target": "charge",
+          "hint": "给……充电"
+        }
+      ],
+      "collocations": [
+        "charge a phone"
+      ]
+    },
+    {
+      "id": "fee",
+      "level": "core",
+      "pos": "v",
+      "zh": "收费",
+      "en": "to ask someone to pay a price",
+      "examples": [
+        {
+          "en": "They charged us ten dollars for delivery.",
+          "zh": "他们收了我们十美元配送费。",
+          "target": "charged",
+          "hint": "收费，过去式"
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "level": "extended",
+      "pos": "n",
+      "zh": "电荷",
+      "en": "a property of matter that can be positive or negative",
+      "examples": []
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "run-out-of",
+      "note": "手机电量耗尽后需要充电。"
+    }
+  ],
+  "visual": "B",
+  "reason": "充电图无法兼顾收费义。"
+}

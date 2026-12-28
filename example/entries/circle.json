@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "circle",
+  "kind": "word",
+  "text": "circle",
+  "ipa": "/ˈsɝkəl/",
+  "forms": [
+    "circles"
+  ],
+  "senses": [
+    {
+      "id": "shape",
+      "level": "core",
+      "pos": "n",
+      "zh": "圆，圆形",
+      "en": "a round shape whose edge is always the same distance from its center",
+      "examples": [
+        {
+          "en": "Draw a circle on the paper.",
+          "zh": "在纸上画一个圆。",
+          "target": "circle",
+          "hint": "圆形，单数"
+        },
+        {
+          "en": "The children sat in a circle.",
+          "zh": "孩子们围坐成一圈。",
+          "target": "circle",
+          "hint": "圈，单数"
+        }
+      ],
+      "collocations": [
+        "draw a circle",
+        "in a circle"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "单一圆形可以直接展示轮廓。",
+  "mainImage": {
+    "sha256": "afca37aa7dacfc0cb2bd98b1d729e4a42129a67dacf415a0a45669c9600027b2",
+    "alt": "浅灰色背景中央有一个紫色的圆。"
+  }
+}

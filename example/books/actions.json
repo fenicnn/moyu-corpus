@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "actions",
+  "title": "日常动作",
+  "summary": "练习描述生活中的动作。",
+  "topic": "actions",
+  "items": [
+    "charge"
+  ]
+}

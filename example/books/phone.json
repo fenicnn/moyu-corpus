@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "phone",
+  "title": "手机没电了",
+  "summary": "表达电量耗尽和给手机充电。",
+  "topic": "daily-life",
+  "items": [
+    "run-out-of",
+    "charge"
+  ]
+}

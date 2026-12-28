@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "shapes",
+  "title": "基础形状",
+  "summary": "认识平面图形。",
+  "topic": "shapes",
+  "items": [
+    "circle"
+  ]
+}

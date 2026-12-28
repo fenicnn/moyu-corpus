@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "run-out-of",
+  "kind": "phrase",
+  "text": "run out of",
+  "ipa": "/rʌn aʊt əv/",
+  "forms": [
+    "runs out of",
+    "ran out of",
+    "running out of"
+  ],
+  "senses": [
+    {
+      "id": "exhaust",
+      "level": "core",
+      "pos": "phrase",
+      "zh": "用完，耗尽",
+      "en": "to have none of something left",
+      "examples": [
+        {
+          "en": "We ran out of time.",
+          "zh": "我们的时间用完了。",
+          "target": "ran out of",
+          "hint": "耗尽，过去式"
+        }
+      ],
+      "usage": "of 后接耗尽的事物。"
+    }
+  ],
+  "relations": [],
+  "visual": "B",
+  "reason": "静态画面难以区分用完和原本就没有。"
+}

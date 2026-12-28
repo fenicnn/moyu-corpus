@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "version": "corpus-v1.1",
+  "counts": {
+    "entries": 3,
+    "books": 3,
+    "images": 1
+  },
+  "files": [
+    {
+      "path": "assets/afca37aa7dacfc0cb2bd98b1d729e4a42129a67dacf415a0a45669c9600027b2.webp",
+      "bytes": 3868,
+      "sha256": "afca37aa7dacfc0cb2bd98b1d729e4a42129a67dacf415a0a45669c9600027b2"
+    },
+    {
+      "path": "books/actions.json",
+      "bytes": 174,
+      "sha256": "d21681ef634fc92ad64e600511e99bcd9956e8742a7af2b14f6a41d34008a3f0"
+    },
+    {
+      "path": "books/phone.json",
+      "bytes": 202,
+      "sha256": "406de4db609a1fcd082b57f8d09683ebac915a53524af3210817fb6e1a5987a1"
+    },
+    {
+      "path": "books/shapes.json",
+      "bytes": 160,
+      "sha256": "a5b5c4b8a95485ecf043d9acd6cbf12939d31a180cab36db2df7c620a85f524a"
+    },
+    {
+      "path": "entries/charge.json",
+      "bytes": 1383,
+      "sha256": "f3f8559bf21346f0fe6becaa06d33350cd3f3d3058cc3dfd5ade1073d42dac0e"
+    },
+    {
+      "path": "entries/circle.json",
+      "bytes": 1061,
+      "sha256": "99136f126830a94133d82e4558ee7af4b3dcfe316040f3f2904f754d1dedbf89"
+    },
+    {
+      "path": "entries/run-out-of.json",
+      "bytes": 728,
+      "sha256": "bffbb397775183456274c442182dc55be49ac1b3461220da6d8cf2c811272362"
+    }
+  ],
+  "withdrawn": {
+    "entries": [],
+    "books": []
+  }
+}
