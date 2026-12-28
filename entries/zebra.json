@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "zebra",
+  "kind": "word",
+  "text": "zebra",
+  "ipa": "/ˈzibrə/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "斑马",
+      "en": "an African animal related to horses that has black and white stripes",
+      "examples": [
+        {
+          "en": "A zebra stood in the middle of the road.",
+          "zh": "一匹斑马站在路中央。",
+          "target": "zebra",
+          "hint": "斑马，单数"
+        },
+        {
+          "en": "Can you see the zebra by the water hole?",
+          "zh": "你看到水坑旁边那匹斑马了吗？",
+          "target": "zebra",
+          "hint": "斑马，单数"
+        }
+      ],
+      "collocations": [
+        "a herd of zebras"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "horse",
+      "note": "斑马和马同属马科。"
+    }
+  ],
+  "visual": "S",
+  "reason": "一匹斑马侧身站在水边，黑白条纹延伸至腿部。",
+  "forms": [
+    "zebras"
+  ]
+}

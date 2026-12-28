@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "rabbit",
+  "kind": "word",
+  "text": "rabbit",
+  "ipa": "/ˈræbɪt/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "兔子",
+      "en": "a small animal with long ears, strong back legs and a short fluffy tail",
+      "examples": [
+        {
+          "en": "A rabbit hopped across the path.",
+          "zh": "一只兔子蹦跳着穿过小路。",
+          "target": "rabbit",
+          "hint": "兔子，单数"
+        },
+        {
+          "en": "The rabbits ate all our lettuce.",
+          "zh": "兔子把我们种的生菜全吃了。",
+          "target": "rabbits",
+          "hint": "兔子，复数"
+        }
+      ],
+      "collocations": [
+        "a pet rabbit"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "草地上的灰兔侧身跃起，保留长耳和短尾。",
+  "forms": [
+    "rabbits"
+  ]
+}

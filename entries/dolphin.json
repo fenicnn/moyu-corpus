@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "dolphin",
+  "kind": "word",
+  "text": "dolphin",
+  "ipa": "/ˈdɑlfən/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "海豚",
+      "en": "a swimming mammal that breathes air and often has a curved fin on its back",
+      "examples": [
+        {
+          "en": "A dolphin leaped out of the water.",
+          "zh": "一只海豚跃出水面。",
+          "target": "dolphin",
+          "hint": "海豚，单数"
+        },
+        {
+          "en": "The dolphins swam alongside our boat.",
+          "zh": "海豚群在我们的船旁游着。",
+          "target": "dolphins",
+          "hint": "海豚，复数"
+        }
+      ],
+      "collocations": [
+        "a pod of dolphins"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "shark",
+      "note": "海豚是哺乳动物，鲨鱼是鱼类。"
+    },
+    {
+      "type": "related",
+      "entryId": "whale",
+      "note": "两者都是用肺呼吸的鲸类。"
+    }
+  ],
+  "visual": "S",
+  "reason": "宽吻海豚跃出海面，吻部与水平尾鳍清晰。",
+  "forms": [
+    "dolphins"
+  ]
+}

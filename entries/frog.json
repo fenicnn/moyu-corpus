@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "frog",
+  "kind": "word",
+  "text": "frog",
+  "ipa": "/frɑɡ/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "青蛙",
+      "en": "a small amphibian that usually has smooth skin and long back legs for jumping",
+      "examples": [
+        {
+          "en": "A frog jumped into the pond.",
+          "zh": "一只青蛙跳进了池塘。",
+          "target": "frog",
+          "hint": "青蛙，单数"
+        },
+        {
+          "en": "We could hear frogs after the rain.",
+          "zh": "雨后我们能听到蛙叫声。",
+          "target": "frogs",
+          "hint": "青蛙，复数"
+        }
+      ],
+      "collocations": [
+        "a tree frog"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "绿蛙蹲在池塘边，鼓眼和折叠的长后腿完整。",
+  "forms": [
+    "frogs"
+  ]
+}

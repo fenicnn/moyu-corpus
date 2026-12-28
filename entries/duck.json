@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "duck",
+  "kind": "word",
+  "text": "duck",
+  "ipa": "/dʌk/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "鸭子",
+      "en": "a water bird with a flat bill and webbed feet",
+      "examples": [
+        {
+          "en": "A duck dipped its head underwater.",
+          "zh": "一只鸭子把头扎进了水里。",
+          "target": "duck",
+          "hint": "鸭子，单数"
+        },
+        {
+          "en": "The ducks swam under the bridge.",
+          "zh": "鸭子们游过了桥下。",
+          "target": "ducks",
+          "hint": "鸭子，复数"
+        }
+      ],
+      "collocations": [
+        "a wild duck"
+      ]
+    },
+    {
+      "id": "lower",
+      "level": "core",
+      "pos": "v",
+      "zh": "迅速低头，俯身躲避",
+      "en": "to lower your head or body quickly to avoid something",
+      "collocations": [
+        "duck under a branch"
+      ],
+      "examples": [
+        {
+          "en": "I had to duck to get through the doorway.",
+          "zh": "我得低下头才能穿过门口。",
+          "target": "duck",
+          "hint": "低头躲避，原形"
+        },
+        {
+          "en": "She ducked as the ball flew past.",
+          "zh": "球飞过来时，她迅速低头躲开了。",
+          "target": "ducked",
+          "hint": "低头躲避，过去式"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "goose",
+      "note": "鹅的颈部一般比鸭子长。"
+    }
+  ],
+  "visual": "S",
+  "reason": "绿头鸭踩在浅水边，展示宽扁的喙和有蹼的脚。",
+  "forms": [
+    "ducks",
+    "ducked",
+    "ducking"
+  ]
+}

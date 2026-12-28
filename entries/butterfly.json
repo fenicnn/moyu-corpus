@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "butterfly",
+  "kind": "word",
+  "text": "butterfly",
+  "ipa": "/ˈbʌtɚˌflaɪ/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "蝴蝶",
+      "en": "an insect with two pairs of broad wings that are often brightly colored",
+      "examples": [
+        {
+          "en": "A butterfly landed on my sleeve.",
+          "zh": "一只蝴蝶落在了我的袖子上。",
+          "target": "butterfly",
+          "hint": "蝴蝶，单数"
+        },
+        {
+          "en": "The flowers attract butterflies.",
+          "zh": "这些花能吸引蝴蝶。",
+          "target": "butterflies",
+          "hint": "蝴蝶，复数"
+        }
+      ],
+      "collocations": [
+        "a butterfly garden"
+      ],
+      "usage": "表示这种动物时，复数为 butterflies。"
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "凤蝶在花头展开双翅，棒状触角和翅脉清晰。",
+  "forms": [
+    "butterflies"
+  ]
+}

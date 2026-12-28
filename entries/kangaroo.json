@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "kangaroo",
+  "kind": "word",
+  "text": "kangaroo",
+  "ipa": "/ˌkæŋɡɚˈru/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "袋鼠",
+      "en": "an Australian animal that hops on powerful back legs and has a thick tail",
+      "examples": [
+        {
+          "en": "A kangaroo hopped across the road.",
+          "zh": "一只袋鼠蹦跳着穿过马路。",
+          "target": "kangaroo",
+          "hint": "袋鼠，单数"
+        },
+        {
+          "en": "We saw kangaroos grazing at dusk.",
+          "zh": "黄昏时我们看到袋鼠在吃草。",
+          "target": "kangaroos",
+          "hint": "袋鼠，复数"
+        }
+      ],
+      "collocations": [
+        "a baby kangaroo"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "赤大袋鼠在旷野跳跃，后腿、短前肢和长尾不裁切。",
+  "forms": [
+    "kangaroos"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "puppy",
+  "kind": "word",
+  "text": "puppy",
+  "ipa": "/ˈpʌpi/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "幼犬",
+      "en": "a young dog",
+      "examples": [
+        {
+          "en": "The puppy fell asleep on my shoe.",
+          "zh": "小狗趴在我的鞋上睡着了。",
+          "target": "puppy",
+          "hint": "幼犬，单数"
+        },
+        {
+          "en": "All six puppies have found homes.",
+          "zh": "六只幼犬都找到了新家。",
+          "target": "puppies",
+          "hint": "幼犬，复数"
+        }
+      ],
+      "collocations": [
+        "a playful puppy"
+      ],
+      "usage": "表示这种动物时，复数为 puppies。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "dog",
+      "note": "幼犬用 puppy，dog 可泛指狗。"
+    }
+  ],
+  "visual": "A",
+  "reason": "幼犬在成年犬爪边打盹，突出幼犬圆脸和小体型。",
+  "forms": [
+    "puppies"
+  ]
+}

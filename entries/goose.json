@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "goose",
+  "kind": "word",
+  "text": "goose",
+  "ipa": "/ɡus/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "鹅，雁",
+      "en": "a large water bird with a longer neck than most ducks",
+      "examples": [
+        {
+          "en": "A goose hissed at me as I rode past.",
+          "zh": "我骑车经过时，一只鹅冲我嘶叫。",
+          "target": "goose",
+          "hint": "鹅，单数"
+        },
+        {
+          "en": "We heard geese flying overhead.",
+          "zh": "我们听到了头顶飞过的雁群的叫声。",
+          "target": "geese",
+          "hint": "雁，复数"
+        }
+      ],
+      "collocations": [
+        "a flock of geese"
+      ],
+      "usage": "复数为 geese。家鹅和野雁都可以用这个词。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "duck",
+      "note": "鹅的颈部一般比鸭子长。"
+    }
+  ],
+  "visual": "S",
+  "reason": "白鹅在池塘边伸长脖子，突出长颈和橙色蹼足。",
+  "forms": [
+    "geese"
+  ]
+}

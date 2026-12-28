@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "monkey",
+  "kind": "word",
+  "text": "monkey",
+  "ipa": "/ˈmʌŋki/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "猴子",
+      "en": "a primate that usually has a tail and can use its hands to hold things",
+      "examples": [
+        {
+          "en": "A monkey grabbed my hat.",
+          "zh": "一只猴子抢走了我的帽子。",
+          "target": "monkey",
+          "hint": "猴子，单数"
+        },
+        {
+          "en": "The monkeys jumped from branch to branch.",
+          "zh": "猴子们在树枝间跳来跳去。",
+          "target": "monkeys",
+          "hint": "猴子，复数"
+        }
+      ],
+      "collocations": [
+        "a troop of monkeys"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "长尾猕猴抓住树枝，尾巴连贯可见，避免无尾猿类。",
+  "forms": [
+    "monkeys"
+  ]
+}

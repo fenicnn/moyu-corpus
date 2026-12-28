@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "giraffe",
+  "kind": "word",
+  "text": "giraffe",
+  "ipa": "/dʒɚˈæf/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "长颈鹿",
+      "en": "a very tall African animal with a long neck and a coat covered in patches",
+      "examples": [
+        {
+          "en": "The giraffe reached for the highest leaves.",
+          "zh": "长颈鹿伸长脖子去够最高处的树叶。",
+          "target": "giraffe",
+          "hint": "长颈鹿，单数"
+        },
+        {
+          "en": "I spotted a giraffe among the trees.",
+          "zh": "我在树丛中看到了一只长颈鹿。",
+          "target": "giraffe",
+          "hint": "长颈鹿，单数"
+        }
+      ],
+      "collocations": [
+        "a herd of giraffes"
+      ],
+      "usage": "复数也可用 giraffe，本书例句采用 giraffes。"
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "长颈鹿从树梢取食，长颈与斑块花纹完整入镜。",
+  "forms": [
+    "giraffes"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "penguin",
+  "kind": "word",
+  "text": "penguin",
+  "ipa": "/ˈpɛŋɡwən/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "企鹅",
+      "en": "a bird that swims with its wings and cannot fly",
+      "examples": [
+        {
+          "en": "The penguin slid down the slope on its belly.",
+          "zh": "企鹅趴着滑下了斜坡。",
+          "target": "penguin",
+          "hint": "企鹅，单数"
+        },
+        {
+          "en": "The penguins dived into the sea.",
+          "zh": "企鹅们跳进了海里。",
+          "target": "penguins",
+          "hint": "企鹅，复数"
+        }
+      ],
+      "collocations": [
+        "a colony of penguins"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "帝企鹅站在冰面上，展示黑背白腹、橙色颈斑与鳍状翼。",
+  "forms": [
+    "penguins"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "bear",
+  "kind": "word",
+  "text": "bear",
+  "ipa": "/bɛr/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "熊",
+      "en": "a large heavy animal with thick fur, small round ears and powerful paws",
+      "examples": [
+        {
+          "en": "A bear crossed the trail ahead of us.",
+          "zh": "一头熊在我们前面穿过了小径。",
+          "target": "bear",
+          "hint": "熊，单数"
+        },
+        {
+          "en": "The bears were catching fish in the river.",
+          "zh": "熊正在河里捕鱼。",
+          "target": "bears",
+          "hint": "熊，复数"
+        }
+      ],
+      "collocations": [
+        "a brown bear"
+      ]
+    },
+    {
+      "id": "endure",
+      "level": "core",
+      "pos": "v",
+      "zh": "忍受，承受",
+      "en": "to accept or live with something painful or unpleasant",
+      "collocations": [
+        "can't bear to do something"
+      ],
+      "examples": [
+        {
+          "en": "I can't bear the noise.",
+          "zh": "我受不了这噪音。",
+          "target": "bear",
+          "hint": "忍受，原形"
+        },
+        {
+          "en": "He bore the pain in silence.",
+          "zh": "他默默忍受着疼痛。",
+          "target": "bore",
+          "hint": "忍受，过去式"
+        }
+      ],
+      "usage": "过去式 bore，表示忍受时过去分词为 borne。"
+    },
+    {
+      "id": "carry",
+      "level": "core",
+      "pos": "v",
+      "zh": "承担，负担",
+      "en": "to take responsibility for something or pay its cost",
+      "collocations": [
+        "bear the cost"
+      ],
+      "examples": [
+        {
+          "en": "Who will bear the cost of repairs?",
+          "zh": "谁来承担维修费用？",
+          "target": "bear",
+          "hint": "承担，原形"
+        },
+        {
+          "en": "The company bears all the risk.",
+          "zh": "这家公司承担全部风险。",
+          "target": "bears",
+          "hint": "承担，第三人称单数"
+        }
+      ]
+    },
+    {
+      "id": "birth",
+      "level": "extended",
+      "pos": "v",
+      "zh": "生育",
+      "en": "to give birth to a child",
+      "usage": "表示某人出生常用 be born。",
+      "examples": []
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "panda",
+      "note": "大熊猫属于熊科。"
+    }
+  ],
+  "visual": "S",
+  "reason": "棕熊站在溪水中，突出圆耳、厚肩与宽爪。",
+  "forms": [
+    "bears",
+    "bore",
+    "borne",
+    "bearing",
+    "born"
+  ]
+}

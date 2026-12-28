@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "owl",
+  "kind": "word",
+  "text": "owl",
+  "ipa": "/aʊl/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "猫头鹰",
+      "en": "a bird with large forward-facing eyes that often hunts at night",
+      "examples": [
+        {
+          "en": "An owl landed on the fence.",
+          "zh": "一只猫头鹰落在了围栏上。",
+          "target": "owl",
+          "hint": "猫头鹰，单数"
+        },
+        {
+          "en": "We heard owls calling after dark.",
+          "zh": "天黑后我们听到了猫头鹰的叫声。",
+          "target": "owls",
+          "hint": "猫头鹰，复数"
+        }
+      ],
+      "collocations": [
+        "a barn owl"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "bat",
+      "note": "蝙蝠是哺乳动物，猫头鹰是鸟。"
+    }
+  ],
+  "visual": "S",
+  "reason": "仓鸮停在木桩，正面展示心形脸盘和朝前的双眼。",
+  "forms": [
+    "owls"
+  ]
+}

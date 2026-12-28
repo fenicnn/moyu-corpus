@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "horse",
+  "kind": "word",
+  "text": "horse",
+  "ipa": "/hɔrs/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "马",
+      "en": "a large animal with a mane and hooves that people often ride",
+      "examples": [
+        {
+          "en": "I learned to ride a horse at camp.",
+          "zh": "我在夏令营学会了骑马。",
+          "target": "horse",
+          "hint": "马，单数"
+        },
+        {
+          "en": "The horses came up to the fence.",
+          "zh": "马儿们走到了围栏边。",
+          "target": "horses",
+          "hint": "马，复数"
+        }
+      ],
+      "collocations": [
+        "ride a horse"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "donkey",
+      "note": "驴的耳朵通常更长，尾端有毛簇。"
+    },
+    {
+      "type": "related",
+      "entryId": "zebra",
+      "note": "斑马和马同属马科。"
+    }
+  ],
+  "visual": "S",
+  "reason": "栗色马在牧场小跑，鬃毛飘起，四蹄完整。",
+  "forms": [
+    "horses"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "snake",
+  "kind": "word",
+  "text": "snake",
+  "ipa": "/sneɪk/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "蛇",
+      "en": "a reptile with a long body, scales and no legs",
+      "examples": [
+        {
+          "en": "A snake slid under the shed.",
+          "zh": "一条蛇钻到了棚子底下。",
+          "target": "snake",
+          "hint": "蛇，单数"
+        },
+        {
+          "en": "Most of the snakes in this exhibit are asleep.",
+          "zh": "这个展区里的蛇大多睡着了。",
+          "target": "snakes",
+          "hint": "蛇，复数"
+        }
+      ],
+      "collocations": [
+        "a grass snake"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "草蛇在落叶上蜿蜒前行，头尾连贯、无肢。",
+  "forms": [
+    "snakes"
+  ]
+}

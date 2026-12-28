@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "panda",
+  "kind": "word",
+  "text": "panda",
+  "ipa": "/ˈpændə/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "大熊猫",
+      "en": "a black and white bear from China that feeds mainly on bamboo",
+      "examples": [
+        {
+          "en": "The panda sat down to eat bamboo.",
+          "zh": "大熊猫坐下来吃竹子。",
+          "target": "panda",
+          "hint": "大熊猫，单数"
+        },
+        {
+          "en": "The two pandas took turns climbing the tree.",
+          "zh": "两只大熊猫轮流爬树。",
+          "target": "pandas",
+          "hint": "大熊猫，复数"
+        }
+      ],
+      "collocations": [
+        "a giant panda"
+      ],
+      "usage": "通常指大熊猫。小熊猫用 red panda。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "bear",
+      "note": "大熊猫属于熊科。"
+    }
+  ],
+  "visual": "S",
+  "reason": "大熊猫坐着抱竹子，突出黑眼圈、黑耳和白脸。",
+  "forms": [
+    "pandas"
+  ]
+}

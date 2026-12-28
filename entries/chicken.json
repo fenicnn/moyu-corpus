@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "chicken",
+  "kind": "word",
+  "text": "chicken",
+  "ipa": "/ˈtʃɪkən/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "鸡",
+      "en": "a bird often kept on farms for its eggs or meat",
+      "examples": [
+        {
+          "en": "A chicken wandered into the kitchen.",
+          "zh": "一只鸡溜达进了厨房。",
+          "target": "chicken",
+          "hint": "鸡，单数"
+        },
+        {
+          "en": "We keep six chickens for their eggs.",
+          "zh": "我们养了六只鸡来下蛋。",
+          "target": "chickens",
+          "hint": "鸡，复数"
+        }
+      ],
+      "collocations": [
+        "raise chickens"
+      ],
+      "usage": "作可数名词时指活鸡，与表示鸡肉的不可数用法区分。"
+    },
+    {
+      "id": "meat",
+      "level": "core",
+      "pos": "n",
+      "zh": "鸡肉",
+      "en": "meat from a chicken",
+      "collocations": [
+        "roast chicken"
+      ],
+      "examples": [
+        {
+          "en": "We had chicken for dinner.",
+          "zh": "我们晚饭吃了鸡肉。",
+          "target": "chicken",
+          "hint": "鸡肉，不可数"
+        },
+        {
+          "en": "Cut the chicken into small pieces.",
+          "zh": "把鸡肉切成小块。",
+          "target": "chicken",
+          "hint": "鸡肉，不可数"
+        }
+      ],
+      "usage": "指鸡肉时通常不可数，指活鸡时可数。"
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "棕色家鸡在院子啄食，红鸡冠和双脚完整。",
+  "forms": [
+    "chickens"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "turtle",
+  "kind": "word",
+  "text": "turtle",
+  "ipa": "/ˈtɝtəl/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "龟，海龟",
+      "en": "a reptile with a hard or leathery shell that protects its body",
+      "examples": [
+        {
+          "en": "A turtle was resting on a log.",
+          "zh": "一只龟趴在一段原木上休息。",
+          "target": "turtle",
+          "hint": "龟，海龟，单数"
+        },
+        {
+          "en": "The baby turtles made their way to the sea.",
+          "zh": "小海龟们朝大海爬去。",
+          "target": "turtles",
+          "hint": "龟，海龟，复数"
+        }
+      ],
+      "collocations": [
+        "a sea turtle"
+      ],
+      "usage": "美式英语中可泛指龟。强调海龟时用 sea turtle。"
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "淡水龟在木头上晒背，背甲与伸出的头、爪清晰。",
+  "forms": [
+    "turtles"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "bat",
+  "kind": "word",
+  "text": "bat",
+  "ipa": "/bæt/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "蝙蝠",
+      "en": "a flying mammal whose wings are made of skin stretched over long finger bones",
+      "examples": [
+        {
+          "en": "A bat flew out of the attic.",
+          "zh": "一只蝙蝠从阁楼飞了出来。",
+          "target": "bat",
+          "hint": "蝙蝠，单数"
+        },
+        {
+          "en": "We watched the bats at sunset.",
+          "zh": "我们在日落时看蝙蝠。",
+          "target": "bats",
+          "hint": "蝙蝠，复数"
+        }
+      ],
+      "collocations": [
+        "a colony of bats"
+      ]
+    },
+    {
+      "id": "sports",
+      "level": "core",
+      "pos": "n",
+      "zh": "球棒，球板",
+      "en": "a solid piece of wood or metal used to hit a ball in sports such as baseball or cricket",
+      "collocations": [
+        "a baseball bat"
+      ],
+      "examples": [
+        {
+          "en": "He swung the bat and missed.",
+          "zh": "他挥棒落空了。",
+          "target": "bat",
+          "hint": "球棒，单数"
+        },
+        {
+          "en": "The team packed three spare bats.",
+          "zh": "球队装了三根备用球棒。",
+          "target": "bats",
+          "hint": "球棒，复数"
+        }
+      ]
+    },
+    {
+      "id": "hit",
+      "level": "core",
+      "pos": "v",
+      "zh": "用球棒击球",
+      "en": "to hit a ball with a bat or take a turn trying to do so",
+      "collocations": [
+        "bat first"
+      ],
+      "examples": [
+        {
+          "en": "Who will bat first?",
+          "zh": "谁先上场击球？",
+          "target": "bat",
+          "hint": "上场击球，原形"
+        },
+        {
+          "en": "She batted the ball across the field.",
+          "zh": "她挥棒把球打到了球场另一边。",
+          "target": "batted",
+          "hint": "挥棒击球，过去式"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "owl",
+      "note": "蝙蝠是哺乳动物，猫头鹰是鸟。"
+    }
+  ],
+  "visual": "B",
+  "reason": "蝙蝠与球棒都是核心义，以例句区分，避免单图误导。",
+  "forms": [
+    "bats",
+    "batted",
+    "batting"
+  ]
+}

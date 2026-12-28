@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "hamster",
+  "kind": "word",
+  "text": "hamster",
+  "ipa": "/ˈhæmstɚ/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "仓鼠",
+      "en": "a small rodent with a short tail and cheek pouches for carrying food",
+      "examples": [
+        {
+          "en": "My hamster hid a seed in its cheek.",
+          "zh": "我的仓鼠把一粒种子藏在颊囊里。",
+          "target": "hamster",
+          "hint": "仓鼠，单数"
+        },
+        {
+          "en": "Both hamsters were awake at midnight.",
+          "zh": "半夜两只仓鼠都醒着。",
+          "target": "hamsters",
+          "hint": "仓鼠，复数"
+        }
+      ],
+      "collocations": [
+        "a hamster wheel"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "金色仓鼠用前爪捧种子，突出鼓起的颊囊和短尾。",
+  "forms": [
+    "hamsters"
+  ]
+}

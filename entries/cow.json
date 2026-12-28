@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "cow",
+  "kind": "word",
+  "text": "cow",
+  "ipa": "/kaʊ/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "母牛",
+      "en": "an adult female farm animal kept for milk or for breeding cattle",
+      "examples": [
+        {
+          "en": "My aunt showed me how to milk a cow.",
+          "zh": "姑妈教我怎样挤牛奶。",
+          "target": "cow",
+          "hint": "母牛，单数"
+        },
+        {
+          "en": "The cows followed us back to the barn.",
+          "zh": "母牛们跟着我们回到牛棚。",
+          "target": "cows",
+          "hint": "母牛，复数"
+        }
+      ],
+      "collocations": [
+        "milk a cow"
+      ],
+      "usage": "严格说指成年母牛。奶牛常说 dairy cow，牛群可用 cattle。"
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "黑白花成年奶牛在牧场侧身吃草，可辨乳房。",
+  "forms": [
+    "cows"
+  ]
+}

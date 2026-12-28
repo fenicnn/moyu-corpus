@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "elephant",
+  "kind": "word",
+  "text": "elephant",
+  "ipa": "/ˈɛləfənt/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "大象",
+      "en": "a very large animal with a long trunk that it uses to pick things up",
+      "examples": [
+        {
+          "en": "The elephant picked up a stick with its trunk.",
+          "zh": "大象用鼻子捡起了一根树枝。",
+          "target": "elephant",
+          "hint": "大象，单数"
+        },
+        {
+          "en": "The elephants crossed the river together.",
+          "zh": "象群一起渡过了河。",
+          "target": "elephants",
+          "hint": "大象，复数"
+        }
+      ],
+      "collocations": [
+        "an elephant calf"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "非洲草原象用长鼻卷起树枝，耳朵和鼻尖完整。",
+  "forms": [
+    "elephants"
+  ]
+}

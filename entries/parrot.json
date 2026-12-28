@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "parrot",
+  "kind": "word",
+  "text": "parrot",
+  "ipa": "/ˈpɛrət/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "鹦鹉",
+      "en": "a bird with a curved beak, often with bright feathers, that can sometimes copy speech",
+      "examples": [
+        {
+          "en": "The parrot copied my laugh.",
+          "zh": "那只鹦鹉模仿了我的笑声。",
+          "target": "parrot",
+          "hint": "鹦鹉，单数"
+        },
+        {
+          "en": "Two parrots shared a piece of fruit.",
+          "zh": "两只鹦鹉分吃了一块水果。",
+          "target": "parrots",
+          "hint": "鹦鹉，复数"
+        }
+      ],
+      "collocations": [
+        "a talking parrot"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "绿鹦鹉站在枝头，侧面露出弯钩状喙和抓枝的脚。",
+  "forms": [
+    "parrots"
+  ]
+}

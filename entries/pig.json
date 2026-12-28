@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "pig",
+  "kind": "word",
+  "text": "pig",
+  "ipa": "/pɪɡ/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "猪",
+      "en": "a farm animal with a broad flat nose and a thick body",
+      "examples": [
+        {
+          "en": "The pig rolled in the mud.",
+          "zh": "那头猪在泥里打滚。",
+          "target": "pig",
+          "hint": "猪，单数"
+        },
+        {
+          "en": "Three pigs pushed the gate open.",
+          "zh": "三头猪把门拱开了。",
+          "target": "pigs",
+          "hint": "猪，复数"
+        }
+      ],
+      "collocations": [
+        "a pig farm"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "粉色家猪在泥地拱土，露出扁圆鼻盘和小蹄。",
+  "forms": [
+    "pigs"
+  ]
+}

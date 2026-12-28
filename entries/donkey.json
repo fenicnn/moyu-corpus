@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "donkey",
+  "kind": "word",
+  "text": "donkey",
+  "ipa": "/ˈdɑŋki/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "驴",
+      "en": "an animal related to the horse, with longer ears and a tail ending in a tuft of hair",
+      "examples": [
+        {
+          "en": "A donkey carried our bags up the hill.",
+          "zh": "一头驴驮着我们的包上了山。",
+          "target": "donkey",
+          "hint": "驴，单数"
+        },
+        {
+          "en": "The donkeys stood in the shade.",
+          "zh": "驴群站在阴凉处。",
+          "target": "donkeys",
+          "hint": "驴，复数"
+        }
+      ],
+      "collocations": [
+        "a pack donkey"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "horse",
+      "note": "驴的耳朵通常更长，尾端有毛簇。"
+    }
+  ],
+  "visual": "S",
+  "reason": "灰驴在山道站立，露出直立长耳与尾端毛簇。",
+  "forms": [
+    "donkeys"
+  ]
+}

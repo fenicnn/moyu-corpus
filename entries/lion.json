@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "lion",
+  "kind": "word",
+  "text": "lion",
+  "ipa": "/ˈlaɪən/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "狮子",
+      "en": "a large wild cat that lives in groups, with a mane on most adult males",
+      "examples": [
+        {
+          "en": "The lion shook its mane.",
+          "zh": "那头狮子抖了抖鬃毛。",
+          "target": "lion",
+          "hint": "狮子，单数"
+        },
+        {
+          "en": "The lions rested under a tree.",
+          "zh": "狮群在树下休息。",
+          "target": "lions",
+          "hint": "狮子，复数"
+        }
+      ],
+      "collocations": [
+        "a pride of lions"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "tiger",
+      "note": "雄狮常有鬃毛，老虎有条纹。"
+    }
+  ],
+  "visual": "S",
+  "reason": "雄狮在草原上抬头，整圈鬃毛和尾端毛簇清晰。",
+  "forms": [
+    "lions"
+  ]
+}

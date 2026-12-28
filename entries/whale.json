@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "whale",
+  "kind": "word",
+  "text": "whale",
+  "ipa": "/weɪl/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "鲸",
+      "en": "a large mammal that lives in water and breathes air through the top of its head",
+      "examples": [
+        {
+          "en": "A whale surfaced beside the boat.",
+          "zh": "一头鲸在船边浮出水面。",
+          "target": "whale",
+          "hint": "鲸，单数"
+        },
+        {
+          "en": "We went out to watch the whales.",
+          "zh": "我们出海观鲸。",
+          "target": "whales",
+          "hint": "鲸，复数"
+        }
+      ],
+      "collocations": [
+        "a humpback whale"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "dolphin",
+      "note": "两者都是用肺呼吸的鲸类。"
+    }
+  ],
+  "visual": "S",
+  "reason": "座头鲸在水下侧游，宽大水平尾鳍与长胸鳍完整。",
+  "forms": [
+    "whales"
+  ]
+}

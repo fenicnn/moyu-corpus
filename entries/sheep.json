@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sheep",
+  "kind": "word",
+  "text": "sheep",
+  "ipa": "/ʃip/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "绵羊",
+      "en": "a farm animal often raised for its thick wool",
+      "examples": [
+        {
+          "en": "One sheep got through the fence.",
+          "zh": "一只绵羊钻过了围栏。",
+          "target": "sheep",
+          "hint": "绵羊，单数"
+        },
+        {
+          "en": "There are twenty sheep in that field.",
+          "zh": "那片地里有二十只绵羊。",
+          "target": "sheep",
+          "hint": "绵羊，复数"
+        }
+      ],
+      "collocations": [
+        "a flock of sheep"
+      ],
+      "usage": "单复数同形。表示多只时仍用 sheep。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "goat",
+      "note": "sheep 指绵羊，goat 指山羊。"
+    }
+  ],
+  "visual": "S",
+  "reason": "一只白绵羊侧身站立，突出蓬松卷毛和下垂尾巴。"
+}

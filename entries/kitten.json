@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "kitten",
+  "kind": "word",
+  "text": "kitten",
+  "ipa": "/ˈkɪtən/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "小猫，幼猫",
+      "en": "a very young cat",
+      "examples": [
+        {
+          "en": "We found a kitten under the porch.",
+          "zh": "我们在门廊下发现了一只小猫。",
+          "target": "kitten",
+          "hint": "小猫，幼猫，单数"
+        },
+        {
+          "en": "The kittens are learning to climb.",
+          "zh": "小猫们正在学着往高处爬。",
+          "target": "kittens",
+          "hint": "小猫，幼猫，复数"
+        }
+      ],
+      "collocations": [
+        "a litter of kittens"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "cat",
+      "note": "kitten 专指幼猫。"
+    }
+  ],
+  "visual": "A",
+  "reason": "一只幼猫探出猫窝，旁边的母猫作体型参照。",
+  "forms": [
+    "kittens"
+  ]
+}

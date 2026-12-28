@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "dog",
+  "kind": "word",
+  "text": "dog",
+  "ipa": "/dɔɡ/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "狗",
+      "en": "an animal often kept as a pet that barks and has a strong sense of smell",
+      "examples": [
+        {
+          "en": "Our dog waits by the door at six.",
+          "zh": "我家的狗每天六点都守在门口。",
+          "target": "dog",
+          "hint": "狗，单数"
+        },
+        {
+          "en": "Are dogs allowed on this beach?",
+          "zh": "这片海滩允许带狗吗？",
+          "target": "dogs",
+          "hint": "狗，复数"
+        }
+      ],
+      "collocations": [
+        "walk the dog"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "puppy",
+      "note": "幼犬用 puppy，dog 可泛指狗。"
+    }
+  ],
+  "visual": "S",
+  "reason": "黄犬叼着牵引绳等在门边，露出下垂的耳朵和口鼻。",
+  "forms": [
+    "dogs"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "cat",
+  "kind": "word",
+  "text": "cat",
+  "ipa": "/kæt/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "猫",
+      "en": "a small pet with whiskers and sharp claws that can usually be drawn back",
+      "examples": [
+        {
+          "en": "The cat knocked my pen off the desk.",
+          "zh": "猫把我的笔从桌上碰掉了。",
+          "target": "cat",
+          "hint": "猫，单数"
+        },
+        {
+          "en": "Two cats were sitting on the windowsill.",
+          "zh": "窗台上坐着两只猫。",
+          "target": "cats",
+          "hint": "猫，复数"
+        }
+      ],
+      "collocations": [
+        "a stray cat"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "kitten",
+      "note": "kitten 专指幼猫。"
+    }
+  ],
+  "visual": "S",
+  "reason": "成年虎斑猫蹲在窗台，胡须、尖耳和长尾清晰。",
+  "forms": [
+    "cats"
+  ]
+}

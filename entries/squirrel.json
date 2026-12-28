@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "squirrel",
+  "kind": "word",
+  "text": "squirrel",
+  "ipa": "/ˈskwɝəl/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "松鼠",
+      "en": "a small rodent, often with a bushy tail, that eats nuts and seeds",
+      "examples": [
+        {
+          "en": "A squirrel buried a nut in my flowerpot.",
+          "zh": "一只松鼠把一颗坚果埋进了我的花盆。",
+          "target": "squirrel",
+          "hint": "松鼠，单数"
+        },
+        {
+          "en": "Two squirrels raced up the tree.",
+          "zh": "两只松鼠飞快地爬上了树。",
+          "target": "squirrels",
+          "hint": "松鼠，复数"
+        }
+      ],
+      "collocations": [
+        "a gray squirrel"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "灰松鼠抓住树干，蓬松大尾巴弯向背部。",
+  "forms": [
+    "squirrels"
+  ]
+}

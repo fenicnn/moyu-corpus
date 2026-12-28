@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wolf",
+  "kind": "word",
+  "text": "wolf",
+  "ipa": "/wʊlf/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "狼",
+      "en": "a wild relative of the dog that often hunts in groups",
+      "examples": [
+        {
+          "en": "We heard a wolf howl in the distance.",
+          "zh": "我们听到远处有一只狼在嚎叫。",
+          "target": "wolf",
+          "hint": "狼，单数"
+        },
+        {
+          "en": "The wolves left tracks in the snow.",
+          "zh": "狼群在雪地里留下了足迹。",
+          "target": "wolves",
+          "hint": "狼，复数"
+        }
+      ],
+      "collocations": [
+        "a pack of wolves"
+      ],
+      "usage": "表示这种动物时，复数为 wolves。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "fox",
+      "note": "狐狸通常比狼小，口鼻也更尖。"
+    }
+  ],
+  "visual": "S",
+  "reason": "灰狼沿雪地行走，长腿、宽吻、下垂直尾完整，避免项圈。",
+  "forms": [
+    "wolves"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "tiger",
+  "kind": "word",
+  "text": "tiger",
+  "ipa": "/ˈtaɪɡɚ/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "老虎",
+      "en": "a large wild cat that usually has black stripes on orange fur",
+      "examples": [
+        {
+          "en": "The tiger slipped into the water.",
+          "zh": "老虎悄悄滑进水里。",
+          "target": "tiger",
+          "hint": "老虎，单数"
+        },
+        {
+          "en": "Can you tell these two tigers apart?",
+          "zh": "你能分清这两只老虎吗？",
+          "target": "tigers",
+          "hint": "老虎，复数"
+        }
+      ],
+      "collocations": [
+        "a Bengal tiger"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "lion",
+      "note": "雄狮常有鬃毛，老虎有条纹。"
+    }
+  ],
+  "visual": "S",
+  "reason": "孟加拉虎走在林间，橙色皮毛上的黑条纹清晰可辨。",
+  "forms": [
+    "tigers"
+  ]
+}

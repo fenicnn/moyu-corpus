@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "deer",
+  "kind": "word",
+  "text": "deer",
+  "ipa": "/dɪr/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "鹿",
+      "en": "a wild animal with long slender legs, often with branching antlers on the male",
+      "examples": [
+        {
+          "en": "A deer stepped out of the woods.",
+          "zh": "一只鹿从树林中走了出来。",
+          "target": "deer",
+          "hint": "鹿，单数"
+        },
+        {
+          "en": "Three deer crossed the road ahead of us.",
+          "zh": "三只鹿在我们前面横穿了马路。",
+          "target": "deer",
+          "hint": "鹿，复数"
+        }
+      ],
+      "collocations": [
+        "a herd of deer"
+      ],
+      "usage": "单复数同形。表示多只时仍用 deer。"
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "雄鹿走出林间，露出分叉鹿角和修长四肢。"
+}

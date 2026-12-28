@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "mouse",
+  "kind": "word",
+  "text": "mouse",
+  "ipa": "/maʊs/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "小鼠，老鼠",
+      "en": "a small rodent with a pointed nose and a long thin tail",
+      "examples": [
+        {
+          "en": "A mouse ran behind the fridge.",
+          "zh": "一只老鼠跑到了冰箱后面。",
+          "target": "mouse",
+          "hint": "小鼠，老鼠，单数"
+        },
+        {
+          "en": "We saw two mice in the shed.",
+          "zh": "我们在棚子里看到了两只老鼠。",
+          "target": "mice",
+          "hint": "小鼠，老鼠，复数"
+        }
+      ],
+      "collocations": [
+        "a field mouse"
+      ],
+      "usage": "表示这种动物时，复数为 mice。"
+    },
+    {
+      "id": "device",
+      "level": "core",
+      "pos": "n",
+      "zh": "鼠标",
+      "en": "a small device you move to control the pointer on a screen",
+      "collocations": [
+        "a wireless mouse"
+      ],
+      "examples": [
+        {
+          "en": "My mouse stopped working.",
+          "zh": "我的鼠标失灵了。",
+          "target": "mouse",
+          "hint": "鼠标，单数"
+        },
+        {
+          "en": "Click the icon with your mouse.",
+          "zh": "用鼠标点击图标。",
+          "target": "mouse",
+          "hint": "鼠标，单数"
+        }
+      ],
+      "usage": "电脑鼠标的复数常用 mice，也可用 mouses。"
+    }
+  ],
+  "relations": [],
+  "visual": "B",
+  "reason": "动物与电脑设备的外观差异大，单图容易暗示只有一种含义。",
+  "forms": [
+    "mice",
+    "mouses"
+  ]
+}

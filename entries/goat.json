@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "goat",
+  "kind": "word",
+  "text": "goat",
+  "ipa": "/ɡoʊt/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "山羊",
+      "en": "an animal often kept for milk that can climb over steep rocky ground",
+      "examples": [
+        {
+          "en": "A goat tried to eat my map.",
+          "zh": "一只山羊想吃掉我的地图。",
+          "target": "goat",
+          "hint": "山羊，单数"
+        },
+        {
+          "en": "The goats climbed up the rocks.",
+          "zh": "山羊们爬上了岩石。",
+          "target": "goats",
+          "hint": "山羊，复数"
+        }
+      ],
+      "collocations": [
+        "goat cheese"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "sheep",
+      "note": "sheep 指绵羊，goat 指山羊。"
+    }
+  ],
+  "visual": "S",
+  "reason": "短毛山羊站在岩石上，展示后弯的角、胡须和上翘短尾。",
+  "forms": [
+    "goats"
+  ]
+}

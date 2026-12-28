@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "fox",
+  "kind": "word",
+  "text": "fox",
+  "ipa": "/fɑks/",
+  "senses": [
+    {
+      "id": "animal",
+      "level": "core",
+      "pos": "n",
+      "zh": "狐狸",
+      "en": "a wild relative of the dog with a narrow face and a bushy tail",
+      "examples": [
+        {
+          "en": "A fox slipped through the hedge.",
+          "zh": "一只狐狸钻过了树篱。",
+          "target": "fox",
+          "hint": "狐狸，单数"
+        },
+        {
+          "en": "We sometimes see foxes downtown.",
+          "zh": "我们有时会在市中心看到狐狸。",
+          "target": "foxes",
+          "hint": "狐狸，复数"
+        }
+      ],
+      "collocations": [
+        "a red fox"
+      ],
+      "usage": "表示这种动物时，复数为 foxes。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "wolf",
+      "note": "狐狸通常比狼小，口鼻也更尖。"
+    }
+  ],
+  "visual": "S",
+  "reason": "赤狐侧身回头，露出尖嘴、黑足与白色尾尖。",
+  "forms": [
+    "foxes"
+  ]
+}
