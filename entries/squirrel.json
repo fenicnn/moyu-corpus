@@ -35,5 +35,9 @@
   "reason": "灰松鼠抓住树干，蓬松大尾巴弯向背部。",
   "forms": [
     "squirrels"
-  ]
+  ],
+  "mainImage": {
+    "sha256": "de162214b05982e55bbf9877a803eaddcd8f4bb29627d4dbb1c6574c438b6ce4",
+    "alt": "一只灰松鼠攀在树干上，蓬松的大尾巴向上卷起。"
+  }
 }

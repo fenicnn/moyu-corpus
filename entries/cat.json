@@ -41,5 +41,9 @@
   "reason": "成年虎斑猫蹲在窗台，胡须、尖耳和长尾清晰。",
   "forms": [
     "cats"
-  ]
+  ],
+  "mainImage": {
+    "sha256": "b09d9daaef9a875cf9a1baf09a891f399036a3f2f2dd2e15eac8eacdd126847a",
+    "alt": "一只虎斑猫蹲在窗台上，带条纹的长尾巴伸向一旁。"
+  }
 }

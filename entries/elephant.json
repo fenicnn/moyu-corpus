@@ -35,5 +35,9 @@
   "reason": "非洲草原象用长鼻卷起树枝，耳朵和鼻尖完整。",
   "forms": [
     "elephants"
-  ]
+  ],
+  "mainImage": {
+    "sha256": "030dcd64fbb3001d41edf7d82a7c772632f4673ae3ac2c065174e337af19ec51",
+    "alt": "一头大象用长鼻子卷起带叶的树枝。"
+  }
 }

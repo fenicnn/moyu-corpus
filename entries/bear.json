@@ -103,5 +103,9 @@
     "borne",
     "bearing",
     "born"
-  ]
+  ],
+  "mainImage": {
+    "sha256": "c41fe040227c90e5d5b1b736860cdfcd76770a46426ee96163cb4a6bb6b91692",
+    "alt": "一只棕熊站在浅溪里，前爪踏在石块上。"
+  }
 }

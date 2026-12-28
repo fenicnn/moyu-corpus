@@ -67,5 +67,9 @@
     "ducks",
     "ducked",
     "ducking"
-  ]
+  ],
+  "mainImage": {
+    "sha256": "8925988b0ebb1086ddd18b4797b9c61ca596cc1bd9a4f6e6f9186016fbdc10a3",
+    "alt": "一只绿头鸭站在浅水里，橙色的蹼清晰可见。"
+  }
 }

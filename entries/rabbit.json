@@ -35,5 +35,9 @@
   "reason": "草地上的灰兔侧身跃起，保留长耳和短尾。",
   "forms": [
     "rabbits"
-  ]
+  ],
+  "mainImage": {
+    "sha256": "82bdda305ac5cc93f42997e43d9c66bd4f9667c9ffcc498b2ffbd4d3a2e0d019",
+    "alt": "一只灰兔在草地上跃起，长耳竖立，短尾翘起。"
+  }
 }

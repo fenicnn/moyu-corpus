@@ -41,5 +41,9 @@
   "reason": "雄狮在草原上抬头，整圈鬃毛和尾端毛簇清晰。",
   "forms": [
     "lions"
-  ]
+  ],
+  "mainImage": {
+    "sha256": "da65b97885e43bab1e80310bca105e91d2e0d972fa041aec0b4e6df7cc9366b0",
+    "alt": "一头鬃毛浓密的雄狮站在草原上。"
+  }
 }

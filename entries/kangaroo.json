@@ -35,5 +35,9 @@
   "reason": "赤大袋鼠在旷野跳跃，后腿、短前肢和长尾不裁切。",
   "forms": [
     "kangaroos"
-  ]
+  ],
+  "mainImage": {
+    "sha256": "d94ddfec20fec67c8cd5051cfde26b6c75d96c75e80105eff858e85700e112da",
+    "alt": "一只棕色袋鼠跃在空中，长尾巴向后伸展。"
+  }
 }

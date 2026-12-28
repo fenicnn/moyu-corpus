@@ -2,7 +2,7 @@
 
 面向入门学习者。按家庭、农场、林地、动物园和水边等生活观察场景排序。先覆盖日常常见名称，不展开品种、亚种或完整分类学。每个词条最多一张图，未配图时展示文字。表格是制作计划，不是正式词条的附加字段。
 
-建议先试做 dog、puppy、sheep、goat、dolphin、shark，分别检验年龄、相近外形和尾鳍方向。后续再扩展。所有主图共用以下要求。
+首批试做 dog、puppy、sheep、goat、dolphin、shark，分别检验年龄、相近外形和尾鳍方向。所有主图共用以下要求。
 
 > 横向 16:9，自然光下的写实动物图鉴，主体居中，背景简洁，保留辨识特征与完整轮廓。视角与主体平齐，手机缩略图可辨。避免拟人、额外肢体、文字与水印。
 
@@ -50,7 +50,7 @@
 | butterfly | S | 凤蝶在花头展开双翅，棒状触角和翅脉清晰 |
 
 
-## 本轮交接
+## 文字初稿交接
 
 基线 df73b1f。新增 common-animals 一本、40 个新词头，未修改或下架已有内容。47 个核心义均有两个原创双语例句。bear 的生育义只作扩展。mouse、bat 暂用文字，其余 38 词待视觉审核后制图。文字初稿阶段未生成图片。
 
@@ -61,7 +61,7 @@
 
 ![六张压缩后的主图对照](common-animals-preview.jpg)
 
-使用 OpenAI 图像生成工具独立生成，未使用外部图片。原图不含文字，预览页的词头和体积仅供审阅。使用 pnpm images 等比转换为 1279 × 720 静态 WebP。仅在本地词条中关联，待人工审图。另有 32 张计划配图尚未制作，mouse 和 bat 继续保留无图。
+使用 OpenAI 图像生成工具独立生成，未使用外部图片。原图不含文字，预览页的词头和体积仅供审阅。使用 pnpm images 等比转换为 1279 × 720 静态 WebP。仅在本地词条中关联，待人工审图。首批试样完成时另有 32 张待制作，mouse 和 bat 继续保留无图。
 
 | 词条 | 主图 | 字节 |
 |---|---|---:|
@@ -75,3 +75,47 @@
 - 成犬与幼犬使用相近毛色，幼犬身旁的成年犬前爪帮助判断体型。dog 也包含幼犬，教学时不要将两词处理成互斥分类。
 - 两种羊都采用侧面站姿，可对比这两只个体的被毛、尾巴和轮廓。角与毛色不能作为唯一判别标准。
 - 海豚尾鳍向左右展开，鲨鱼尾鳍上下展开。缩略图下建议重点核对海豚的尾部视角。
+
+
+## 全书主图复核
+
+![按书目顺序排列的 40 个词条](common-animals-all.jpg)
+
+以 15b1b72 为基线，common-animals 新增 32 张主图及中文描述，沿用 6 张试样。无增删词条、义项或例句。mouse 与 bat 兼有常用的非动物义，保留纯文字。预览中的文字块仅用于标明位置。
+
+本批使用 OpenAI 图像生成工具从文字独立生成，未引入第三方图片。经 pnpm images 转为静态 WebP，文件名为完整 SHA-256 摘要。已按顺序核对缩略图和中文描述。鲸鱼侧视图的尾鳍易误读，改用俯视图。发布前仍需人工核对原图细节、语义和分发权限，当前未发布。
+
+| 词条 | 新增主图 | 字节 |
+|---|---|---:|
+| cat | [查看 WebP](../assets/b09d9daaef9a875cf9a1baf09a891f399036a3f2f2dd2e15eac8eacdd126847a.webp) | 116670 |
+| kitten | [查看 WebP](../assets/a6631c09f607e9731172a70de44db013a4d032e6c9f84170d3c5bb27501bdd49.webp) | 146522 |
+| rabbit | [查看 WebP](../assets/82bdda305ac5cc93f42997e43d9c66bd4f9667c9ffcc498b2ffbd4d3a2e0d019.webp) | 113604 |
+| hamster | [查看 WebP](../assets/346e83d9f48d455ee8cc9f38713fd19a574b8b7988e0ab727ae271709eacb097.webp) | 86256 |
+| parrot | [查看 WebP](../assets/82d87d32c28ba170b37c8135dbd4e8f0edd712c59484643679cac375d5eaca0a.webp) | 78940 |
+| horse | [查看 WebP](../assets/0bcbb27256cef6252e29ec2985b9b7876060131bc7579c7b623a7bb8010a7a40.webp) | 85812 |
+| donkey | [查看 WebP](../assets/6d2cb6034c89b127bb36eed2f68f5f2f22cb22bde00312d37c39f1f89d864253.webp) | 147640 |
+| cow | [查看 WebP](../assets/723b7fb759c5098a100b2f9d9147b2d245544f5297f0397ae995b4b277f58f34.webp) | 114182 |
+| pig | [查看 WebP](../assets/d734181575e25c11820433c5d91ac6e8fb71d879616cb06eb15227b656735193.webp) | 121576 |
+| chicken | [查看 WebP](../assets/884ed10037c0f7cae4f39bde400f1b1936cb2a1f9fa60069097614f34eecb785.webp) | 133142 |
+| duck | [查看 WebP](../assets/8925988b0ebb1086ddd18b4797b9c61ca596cc1bd9a4f6e6f9186016fbdc10a3.webp) | 94280 |
+| goose | [查看 WebP](../assets/3d185b49b8229fbe14c67272077cca387ff9438033c7e4d210fd2e20bf36743c.webp) | 98866 |
+| squirrel | [查看 WebP](../assets/de162214b05982e55bbf9877a803eaddcd8f4bb29627d4dbb1c6574c438b6ce4.webp) | 197568 |
+| deer | [查看 WebP](../assets/2266ace76c4216f21dcf946dc8c5669472586672ebcffa591d34e1cefc2c131f.webp) | 103140 |
+| fox | [查看 WebP](../assets/65169d23f5d2376dc9d98ece3d60c41d0583ca391fd31daf763ab05e70ea444c.webp) | 115190 |
+| wolf | [查看 WebP](../assets/35891146e9b2fd4454b6ceaee48c3ea818bcc638f115f43733f81fefa7e2b954.webp) | 88530 |
+| bear | [查看 WebP](../assets/c41fe040227c90e5d5b1b736860cdfcd76770a46426ee96163cb4a6bb6b91692.webp) | 164994 |
+| owl | [查看 WebP](../assets/0d9910bc51df33769a03616dac07d929ee858e2f55eff175206b88bd8a49b28a.webp) | 42626 |
+| lion | [查看 WebP](../assets/da65b97885e43bab1e80310bca105e91d2e0d972fa041aec0b4e6df7cc9366b0.webp) | 115658 |
+| tiger | [查看 WebP](../assets/09759c2d1253deaf4ed0d47158bd84b7bb76b0005a4329e14a5be07316c942a2.webp) | 177234 |
+| elephant | [查看 WebP](../assets/030dcd64fbb3001d41edf7d82a7c772632f4673ae3ac2c065174e337af19ec51.webp) | 127620 |
+| giraffe | [查看 WebP](../assets/5c190b17a6667c2500cf85c8678b6bb125f2c0b865283c3a0c11ecd74893c56f.webp) | 129556 |
+| zebra | [查看 WebP](../assets/37e10758f19aa1a9eafc4b18c38d5e894c883964553d7c4ff67c73aa7ad8335a.webp) | 105916 |
+| monkey | [查看 WebP](../assets/05d9db710cb2a4d31c93630b34a2e9f1236603bbf91539cf5eb9b78fdb442710.webp) | 113452 |
+| panda | [查看 WebP](../assets/a2dfc57ee29aa91032b5f800467492b7a6c64d5d8a0ec1947a5da5065d96d10d.webp) | 110784 |
+| kangaroo | [查看 WebP](../assets/d94ddfec20fec67c8cd5051cfde26b6c75d96c75e80105eff858e85700e112da.webp) | 92178 |
+| penguin | [查看 WebP](../assets/d88b4598511ab1292e5f147466040f2d5424ae57a4d633552fdfc6fbedbe7d8c.webp) | 41404 |
+| whale | [查看 WebP](../assets/244f450a825f6eaaccf86d1b93fe20680e3283ae04a0e0c28d5015f6c2c86ca3.webp) | 62254 |
+| turtle | [查看 WebP](../assets/e9f83e8c87b610c2f5e5884e021387525a12b217d64e5153ba7073b145d68f1d.webp) | 159324 |
+| snake | [查看 WebP](../assets/8865538138a341fb6e465aba35d796d0306b9af08d1cb14be918f546505424b3.webp) | 115644 |
+| frog | [查看 WebP](../assets/b4ec9ea1af7436129c9cd6c74f22f01f34473da9cb734ec9234c44ae1904d108.webp) | 120012 |
+| butterfly | [查看 WebP](../assets/74608ebdde2d67615e620d1f5266e72a2ae40112c5265b8dd5927826ddfd7999.webp) | 122048 |

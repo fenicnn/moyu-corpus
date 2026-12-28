@@ -61,5 +61,9 @@
   "reason": "棕色家鸡在院子啄食，红鸡冠和双脚完整。",
   "forms": [
     "chickens"
-  ]
+  ],
+  "mainImage": {
+    "sha256": "884ed10037c0f7cae4f39bde400f1b1936cb2a1f9fa60069097614f34eecb785",
+    "alt": "一只棕色母鸡低头啄食地上的谷粒。"
+  }
 }
