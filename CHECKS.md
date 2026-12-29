@@ -10,8 +10,9 @@
 | pnpm diff --base HEAD | 比较本地 Git 基线和工作区，显示新增、移除、修改、核心义和图片变化、受影响书目。--ref 可指定另一个提交 |
 | pnpm manifest --version corpus-v1.1 | 初次生成正式清单，校验成功后原子替换 manifest.json。后续提供 --base 上次发布标签 |
 | pnpm verify --ref HEAD | 从给定提交复算并核对清单，省略 --ref 检查当前目录。第二版起也要提供 --base |
+| pnpm pack:corpus --version corpus-v1.2 --base corpus-v1.1 | 指定本地标签打增量包，省略 --base 则打全量包。详见 RELEASE.md |
 
-除 images 外均支持 --root DIR。validate、stats、verify 与 diff 支持 --ref，Git 操作仅在本地读文件，无需切换分支。基线与目标必须使用相同的相对目录。验证配置始终使用运行工具所在目录的 Schema。
+除 images、pack:corpus 外均支持 --root DIR。validate、stats、verify 与 diff 支持 --ref，Git 操作仅在本地读文件，无需切换分支。基线与目标必须使用相同的相对目录。验证配置始终使用运行工具所在目录的 Schema。
 
 ## 操作提示
 

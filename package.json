@@ -12,7 +12,8 @@
     "diff": "\"$npm_node_execpath\" scripts/cli.mjs diff",
     "manifest": "\"$npm_node_execpath\" scripts/cli.mjs manifest",
     "verify": "\"$npm_node_execpath\" scripts/cli.mjs verify",
-    "test": "\"$npm_node_execpath\" --test"
+    "test": "\"$npm_node_execpath\" --test",
+    "pack:corpus": "\"$npm_node_execpath\" scripts/pack.mjs"
   },
   "dependencies": {
     "ajv": "8.20.0",

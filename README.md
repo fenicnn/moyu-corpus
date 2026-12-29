@@ -8,8 +8,9 @@
 2. 对照[词汇](standards/vocabulary.md)、[例句](standards/examples.md)、[单词本](standards/wordbook.md)与[图片](standards/illustration.md)标准。机器约束见 [schema.json](schema.json)。
 3. 在 entries/ 维护词条，在 books/ 维护有序引用，在 assets/ 存放最终图片。维护工具在 scripts/。
 4. 依照[质量清单](standards/quality.md)和[示例校验](CHECKS.md)复核。提交审核后，按[发布协议](RELEASE.md)生成清单、打标签并交接。
+5. 用 pnpm pack:corpus 从本地正式标签生成全量或增量 ZIP。管理员上传并确认，服务器无需连接 GitHub。
 
-正式语料暂为空。正式目录中的 .gitkeep 只是占位符，首次添加正式内容时移除对应占位符。工具仅在本地生成清单和核验版本，不执行推送。不得用示例生成正式清单。
+正式目录中的 .gitkeep 只是占位符，首次添加正式内容时移除对应占位符。工具仅在本地生成清单和核验版本，不执行推送。不得用示例生成正式清单。
 
 ## 本地快速验证
 
@@ -23,7 +24,7 @@ pnpm stats --root example
 pnpm verify --root example
 ```
 
-默认目录为仓库根目录，示例必须显式指定。正式目录可以为空以便初始化，但无法为其生成发布清单。详见 [六个命令和故障排查](CHECKS.md)。
+默认目录为仓库根目录，示例必须显式指定。正式目录可以为空以便初始化，但无法为其生成发布清单。详见 [维护命令和故障排查](CHECKS.md)。
 
 ## 从样例开始
 
