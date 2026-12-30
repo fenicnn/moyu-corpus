@@ -1,3 +1,5 @@
+> 已复核通过，最终选图见 [corpus-v1.2](corpus-v1.2.md)。下文保留初稿阶段记录。
+
 # 《常见动作》初稿复核记录
 
 基线为 corpus-v1.1（a32222ad）。面向能读简单生活短句的初学者。按起居、移动、手部操作、厨房、运动和非语言交流编排，从容易看见的动作过渡到需要场景的表达。排除专门运动规则、抽象心理活动和冷僻专业义。全书连续编排，以下分组仅供检查。
@@ -30,7 +32,7 @@
 | sit | single | action | 让椅面和弯曲的膝盖同时入画。 |
 | stand | single | action | 全身直立、双脚着地，便于与坐姿对比。 |
 | kneel | single | action | 侧面展示双膝着地，避免误看成深蹲。 |
-| bend | single | action | 侧面展示弯腰系鞋带的姿势。 |
+| bend | single | action | 女子双腿站直向前弯腰，背部上方的箭头向前下方弯曲。 |
 | walk | single | action+outing | 公园小径上散步，侧视自然迈步，一只脚踩实地面，不做跑步姿势。 |
 | run | single | action | 腾空的步幅和摆臂能表现奔跑，经营和运转义由例句补充。 |
 | jump | single | action | 双脚同时离地越过绳子，突出腾空瞬间。 |
@@ -41,12 +43,12 @@
 | drive | single | action | 从副驾驶视角展示司机握方向盘并看向道路。 |
 | push | single | action | 双手抵住车把向前推车，避免拉车姿势。 |
 | pull | single | action | 人走在车前，拉紧身后的车绳。 |
-| lift | single | action | 桌脚刚离地，突出向上用力。 |
-| carry | single | action | 抱箱上楼，区别于原地举起。 |
-| hold | single | action | 双手稳稳捧杯，不做喝水动作。 |
+| lift | single | action | 男子双手将杠铃提至腰部，两端各有一个蓝色向上箭头。 |
+| carry | single | action | 男子抱着纸箱在平地上向前走。 |
+| hold | single | action | 双手从两侧握住胸前的小纸箱。 |
 | grab | single | action | 身体失衡时突然抓住栏杆。 |
-| drop | split-2 | action / liquid | 左侧手掌下方的钥匙正在下落。右侧水龙头下单颗晶莹水滴，避免连续水流。下降义用价格例句。 |
-| open | single | action+available | 店主拉开玻璃店门迎接顾客，门与门框分离，避免向外赶人。 |
+| drop | split-2 | action / liquid | 左侧红球从手下落，箭头向下，右侧水龙头下悬着一滴水。 |
+| open | single | action | 一只手从下方掀起木盒盖，弧形箭头向上。 |
 | close | single | action | 手掌向下压盒盖，只剩窄缝。 |
 | lock | single | action+device | 锁梁穿过木箱搭扣并闭合，托住锁体和按压锁梁的双手提示上锁动作。 |
 | unlock | single | action | 钥匙仍在锁孔里，挂锁已经弹开。 |
@@ -66,7 +68,7 @@
 | throw | single | action | 投球手臂前伸，球刚离开指尖。 |
 | catch | split-2 | action / transport | 左侧双手接住来球。右侧乘客快步登上停靠的公交车，司机在座，避免下车姿势。患病义用例句。 |
 | kick | single | action | 草地球场侧视，球员左脚稳稳支撑，右脚脚背刚触及足球，完整保留双腿、鞋和球，避免脚踩在球上。 |
-| hit | single | action | 网球拍接触球的瞬间。 |
+| hit | single | action | 锤面接触钉帽，接触点两侧有蓝色放射短线。 |
 | clap | single | action | 观众面向舞台拍手，避免合十姿势。 |
 | wave | split-2 | action / water | 左侧车窗边成年人朝站台友人挥手，手掌在脸侧，避免遮脸。右侧一排蓝绿色海浪卷起白色浪花，无人、无船。 |
 | point | single | action | 伸出食指指向远处山峰。 |
