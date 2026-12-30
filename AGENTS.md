@@ -4,6 +4,12 @@
 
 目标仓库为 [fenicnn/moyu-corpus](https://github.com/fenicnn/moyu-corpus)。词条、书目、最终 WebP 图片与版本清单直接纳入 Git。按公开仓库标准检查分发授权与隐私。不要提交密钥、用户数据、未获授权的素材或含私人信息的图片元数据。
 
+## 工作区与入库
+
+- 候选图、原始素材、构图描述、审批过程、修改轮次和 HTML 审核页只保存在 `work/<book-id>/` 下。临时输出不得提交，禁止强制添加忽略目录。
+- 用户验收成图、确认许可后，将选中的静态 WebP 按摘要放入 assets/，每个词条只引用一份。版本、来源和必要授权结论汇总至 [RELEASES.md](RELEASES.md)，不提交逐轮审批记录或聊天内容。
+- 改动书目、词条或配图后运行 `pnpm preview`，按书内顺序检查图鉴。共享词条改动要覆盖所有引用书。提交前运行 `pnpm check:repo` 及 `git status --short`，逐项核对暂存范围。只改工具或文档不更新正式版本和历史标签。
+
 ## 生图前确认
 
 新增或重做主图时，先按[主图标准](standards/illustration.md)向用户展示逐词构图描述，核对通过后才生成对应图片。可批量核对。
@@ -35,6 +41,7 @@
 | example/ | 格式测试夹具，不列入正式清单。初次建库时从此复制结构 |
 | schema.json | JSON Schema Draft 7，逐文件校验。所有对象拒绝未知字段 |
 | assets/{sha256}.webp | 最终图片，按内容去重，直接提交二进制文件 |
+| previews/{id}.jpg | 自动排版的图鉴，大书用 .2.jpg 等续页，禁止单独维护释义或图片 |
 | manifest.json | 版本与文件清单，由工具生成 |
 | RELEASE.md | 版本、变更与同步交接协议 |
 

@@ -5,3 +5,10 @@ node_modules/
 work/
 *.tmp
 dist/
+
+# Local drafts, review rounds and exports
+/reviews/
+/candidates/
+/revisions/
+*.zip
+*.html

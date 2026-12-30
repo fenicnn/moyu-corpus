@@ -1,9 +1,13 @@
 # 本地工具与验收用例
 
-在仓库根目录执行。命令成功输出 JSON，失败输出错误并返回非零退出状态。每个命令均支持 --help。先修复首个阻断项，再重复检查。
+在仓库根目录执行。命令成功输出 JSON，失败输出错误并返回非零退出状态。命令行参数详见下表。先修复首个阻断项，再重复检查。
 
 | 命令 | 行为 |
 |---|---|
+| pnpm preview | 校验正式语料，生成全部图鉴与 README 单词本目录 |
+| pnpm preview --book common-actions | 仅重新排版指定书。首次生成或共享词条影响多本书时运行全量命令 |
+| pnpm preview --check | 只读比对图鉴输入摘要、图片字节及首页目录 |
+| pnpm check:repo | 检查 Git 跟踪文件和未忽略的新文件中是否混入过程资料，并运行图鉴检查 |
 | pnpm validate | 检查结构、跨文件引用、词形、例句、图片，不要求清单 |
 | pnpm stats | 先校验，再统计词条、短语、核心义、扩展义、无图条目、书目引用及图片字节数 |
 | pnpm images work/input.png | 生成静态 WebP，输出文件地址、字节和摘要。支持多个 PNG、JPEG、WebP 输入，--out 可改默认 work/images |
@@ -12,7 +16,13 @@
 | pnpm verify --ref HEAD | 从给定提交复算并核对清单，省略 --ref 检查当前目录。第二版起也要提供 --base |
 | pnpm pack:corpus --version corpus-v1.2 --base corpus-v1.1 | 指定本地标签打增量包，省略 --base 则打全量包。详见 RELEASE.md |
 
-除 images、pack:corpus 外均支持 --root DIR。validate、stats、verify 与 diff 支持 --ref，Git 操作仅在本地读文件，无需切换分支。基线与目标必须使用相同的相对目录。验证配置始终使用运行工具所在目录的 Schema。
+除 preview、check:repo、images、pack:corpus 外均支持 --root DIR。validate、stats、verify 与 diff 支持 --ref，Git 操作仅在本地读文件，无需切换分支。基线与目标必须使用相同的相对目录。验证配置始终使用运行工具所在目录的 Schema。
+
+## 图鉴
+
+在仓库根目录执行。使用现有 sharp 和系统中文字体，Linux 可安装 Noto Sans CJK。生成后目视检查中文。缩略图等比放入 320 × 180 区域，保留多义词分区。无图词展示词头、音标和释义。每页最多 80 项，后续页按 `.2.jpg`、`.3.jpg` 命名，仅影响排版。撤书或缩减页数时把多余预览移至 work/。
+
+README 中 books 标记间的表格由工具维护。摘要涵盖标题、词序、词头、音标、核心中文义和主图摘要。检查不依赖字体渲染结果，可跨平台执行。生成工具不调用生图服务，不写正式语料和版本清单。
 
 ## 操作提示
 

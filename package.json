@@ -6,6 +6,8 @@
     "node": ">=22.12.0"
   },
   "scripts": {
+    "check:repo": "\"$npm_node_execpath\" scripts/check-repo.mjs",
+    "preview": "\"$npm_node_execpath\" scripts/cli.mjs preview",
     "validate": "\"$npm_node_execpath\" scripts/cli.mjs validate",
     "stats": "\"$npm_node_execpath\" scripts/cli.mjs stats",
     "images": "\"$npm_node_execpath\" scripts/cli.mjs images",

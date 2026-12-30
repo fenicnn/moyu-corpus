@@ -2,6 +2,10 @@
 
 唯一来源为 [fenicnn/moyu-corpus](https://github.com/fenicnn/moyu-corpus)。文本和最终图片一起进入 Git。无需另发 GitHub Release 附件。推送至公开仓库后源码和图片即可见，墨语广场仍需管理员预检并确认。
 
+## 提交前检查
+
+运行 `pnpm check:repo` 核对图鉴和过程文件。正式版本的素材来源与授权结论记录在 [RELEASES.md](RELEASES.md)。图鉴、首页目录、版本说明和本地 work/ 均不进入语料包。
+
 ## AI 执行清单
 
 1. 先运行 git status --short --branch 和 git tag --list 'corpus-v1.*' --sort=-version:refname。确认这里是 moyu-corpus。用户指定已有标签时直接核验标签内容，保留工作区其他修改。制作新版本时先按下方命令顺序生成和核验清单。

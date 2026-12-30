@@ -9,6 +9,7 @@ import { diff, manifestFor, readManifest } from './versions.mjs'
 
 const print = (value) => console.log(JSON.stringify(value, null, 2))
 const usage = {
+  preview: '[--book ID] [--check]',
   validate: '[--root DIR] [--ref REV]',
   stats: '[--root DIR] [--ref REV]',
   images: 'INPUT... [--out work/images]',
@@ -22,7 +23,7 @@ async function main() {
   check(Object.hasOwn(usage, cmd), 'cli', 'command', Object.keys(usage).join(' | '))
   const options = { help: { type: 'boolean' } }
   for (const [, key] of usage[cmd].matchAll(/--([\w-]+)/g)) {
-    options[key] = { type: key === 'approve-changes' ? 'boolean' : 'string' }
+    options[key] = { type: key === 'approve-changes' || key === 'check' ? 'boolean' : 'string' }
   }
   const { values: v, positionals } = parseArgs({ args, options, allowPositionals: cmd === 'images' })
   if (v.help) return console.log('pnpm ' + cmd + ' ' + usage[cmd])
@@ -35,6 +36,10 @@ async function main() {
   const src = source(root, v.ref)
   const strict = cmd === 'manifest' || cmd === 'verify'
   const corpus = await load(src, { strict })
+  if (cmd === 'preview') {
+    const { preview } = await import('./preview.mjs')
+    return print(await preview(root, src, corpus, v))
+  }
   if (cmd === 'validate' || cmd === 'stats') {
     return print({ ok: true, commit: src.commit, ...(cmd === 'stats' ? stats(corpus) : corpus.counts) })
   }
