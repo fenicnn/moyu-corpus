@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "taste",
+  "kind": "word",
+  "text": "taste",
+  "ipa": "/teɪst/",
+  "forms": [
+    "tastes",
+    "tasted",
+    "tasting"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "品尝",
+      "en": "to try a little food or drink to check its flavor",
+      "examples": [
+        {
+          "en": "Can I taste the soup?",
+          "zh": "我能尝尝汤吗？",
+          "target": "taste",
+          "hint": "品尝，原形"
+        },
+        {
+          "en": "He tasted the sauce.",
+          "zh": "他尝了尝酱汁。",
+          "target": "tasted",
+          "hint": "品尝，过去式"
+        }
+      ],
+      "collocations": [
+        "taste the soup"
+      ]
+    },
+    {
+      "id": "flavor",
+      "level": "core",
+      "pos": "n",
+      "zh": "味道",
+      "en": "the flavor you notice in your mouth",
+      "examples": [
+        {
+          "en": "The tea has a sweet taste.",
+          "zh": "这茶有股甜味。",
+          "target": "taste",
+          "hint": "味道，名词"
+        }
+      ]
+    },
+    {
+      "id": "have-flavor",
+      "level": "core",
+      "pos": "v",
+      "zh": "尝起来",
+      "en": "to have a particular flavor",
+      "examples": [
+        {
+          "en": "These berries taste sour.",
+          "zh": "这些浆果尝起来很酸。",
+          "target": "taste",
+          "hint": "尝起来，原形"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "厨师从锅里舀少量汤试味。",
+  "mainImage": {
+    "sha256": "a9cd5108002d2efd8772261cc16de62beff7f2d27fa4c616b96e27dcccc9e9cd",
+    "alt": "厨师用小勺尝汤。"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "stand",
+  "kind": "word",
+  "text": "stand",
+  "ipa": "/stænd/",
+  "forms": [
+    "stands",
+    "stood",
+    "standing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "站立",
+      "en": "to be upright on your feet",
+      "examples": [
+        {
+          "en": "Please stand behind the line.",
+          "zh": "请站在线后面。",
+          "target": "stand",
+          "hint": "站立，原形"
+        },
+        {
+          "en": "He stood by the door.",
+          "zh": "他站在门旁。",
+          "target": "stood",
+          "hint": "站立，过去式"
+        }
+      ],
+      "collocations": [
+        "stand still"
+      ]
+    },
+    {
+      "id": "tolerate",
+      "level": "core",
+      "pos": "v",
+      "zh": "忍受",
+      "en": "to accept something unpleasant without becoming too upset",
+      "examples": [
+        {
+          "en": "I can't stand the noise.",
+          "zh": "我受不了这噪声。",
+          "target": "stand",
+          "hint": "忍受，原形"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "全身直立、双脚着地，便于与坐姿对比。",
+  "mainImage": {
+    "sha256": "bc691884bd71e8975233c5a034ba98587cd34d786b6681ab1aaad713f859d004",
+    "alt": "男子双脚着地直立在房间里。"
+  }
+}

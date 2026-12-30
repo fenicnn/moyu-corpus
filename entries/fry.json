@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "fry",
+  "kind": "word",
+  "text": "fry",
+  "ipa": "/fraɪ/",
+  "forms": [
+    "fries",
+    "fried",
+    "frying"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "煎，炸",
+      "en": "to cook food in hot oil or fat",
+      "examples": [
+        {
+          "en": "Can you fry an egg?",
+          "zh": "你能煎个鸡蛋吗？",
+          "target": "fry",
+          "hint": "煎，炸，原形"
+        },
+        {
+          "en": "We fried the fish in oil.",
+          "zh": "我们用油煎了鱼。",
+          "target": "fried",
+          "hint": "煎，炸，过去式"
+        }
+      ],
+      "collocations": [
+        "fry an egg"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "平底锅里蛋白边缘冒油泡。",
+  "mainImage": {
+    "sha256": "09753b1c85e5a9258bbcc029af051765be44d3d7496f9bbb745c8ffa344464b4",
+    "alt": "平底锅里煎着鸡蛋。"
+  }
+}

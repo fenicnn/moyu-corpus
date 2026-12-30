@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "crawl",
+  "kind": "word",
+  "text": "crawl",
+  "ipa": "/krɔl/",
+  "forms": [
+    "crawls",
+    "crawled",
+    "crawling"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "爬行",
+      "en": "to move along on your hands and knees or close to the ground",
+      "examples": [
+        {
+          "en": "The baby can crawl now.",
+          "zh": "宝宝现在会爬了。",
+          "target": "crawl",
+          "hint": "爬行，原形"
+        },
+        {
+          "en": "We crawled under the fence.",
+          "zh": "我们从篱笆下面爬了过去。",
+          "target": "crawled",
+          "hint": "爬行，过去式"
+        }
+      ],
+      "collocations": [
+        "crawl across the floor"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "婴儿手膝着地向前爬行，与直立行走区分。",
+  "mainImage": {
+    "sha256": "54d8a89a331d1c9e8b69ed2eb3e92ee83d9d68e42ff9eda4d5dfdf0dc76b655e",
+    "alt": "宝宝手膝着地向前爬。"
+  }
+}

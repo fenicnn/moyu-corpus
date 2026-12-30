@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "bend",
+  "kind": "word",
+  "text": "bend",
+  "ipa": "/bɛnd/",
+  "forms": [
+    "bends",
+    "bent",
+    "bending"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "弯曲，弯腰",
+      "en": "to move part of the body into a curved or angled position",
+      "examples": [
+        {
+          "en": "Please bend your knees.",
+          "zh": "请屈膝。",
+          "target": "bend",
+          "hint": "弯曲，弯腰，原形"
+        },
+        {
+          "en": "He bent down to tie his shoe.",
+          "zh": "他弯下腰系鞋带。",
+          "target": "bent",
+          "hint": "弯曲，弯腰，过去式"
+        }
+      ],
+      "collocations": [
+        "bend forward"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "duck",
+      "note": "弯腰可以是为了迅速低头躲避。"
+    }
+  ],
+  "visual": "S",
+  "reason": "侧面展示弯腰系鞋带的姿势。",
+  "mainImage": {
+    "sha256": "741d9f81c7953d6d51ad8439b1bcd022baede6e7e322e77ca6261ec7a2dc1d77",
+    "alt": "女子弯腰系鞋带。"
+  }
+}

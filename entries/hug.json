@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "hug",
+  "kind": "word",
+  "text": "hug",
+  "ipa": "/hʌɡ/",
+  "forms": [
+    "hugs",
+    "hugged",
+    "hugging"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "拥抱",
+      "en": "to put your arms around someone to show affection",
+      "examples": [
+        {
+          "en": "Can I hug you?",
+          "zh": "我能抱抱你吗？",
+          "target": "hug",
+          "hint": "拥抱，原形"
+        },
+        {
+          "en": "They hugged each other.",
+          "zh": "他们互相拥抱。",
+          "target": "hugged",
+          "hint": "拥抱，过去式"
+        }
+      ],
+      "collocations": [
+        "hug a friend"
+      ]
+    },
+    {
+      "id": "embrace",
+      "level": "core",
+      "pos": "n",
+      "zh": "拥抱",
+      "en": "an act of putting your arms around someone",
+      "examples": [
+        {
+          "en": "I gave him a hug.",
+          "zh": "我给了他一个拥抱。",
+          "target": "hug",
+          "hint": "拥抱，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "朋友重逢，双臂环抱对方。",
+  "mainImage": {
+    "sha256": "a7c839c11f9d72210571609763b4118d0aea48d18934cbe340e032e329ed0ea0",
+    "alt": "两人在公园里拥抱。"
+  }
+}

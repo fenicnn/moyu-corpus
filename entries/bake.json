@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "bake",
+  "kind": "word",
+  "text": "bake",
+  "ipa": "/beɪk/",
+  "forms": [
+    "bakes",
+    "baked",
+    "baking"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "烘烤",
+      "en": "to cook food in an oven using dry heat",
+      "examples": [
+        {
+          "en": "Let's bake a cake.",
+          "zh": "我们烤个蛋糕吧。",
+          "target": "bake",
+          "hint": "烘烤，原形"
+        },
+        {
+          "en": "She baked bread yesterday.",
+          "zh": "她昨天烤了面包。",
+          "target": "baked",
+          "hint": "烘烤，过去式"
+        }
+      ],
+      "collocations": [
+        "bake bread"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "隔着烤箱门看到面包膨起。",
+  "mainImage": {
+    "sha256": "5182f689688cea355f3ae2c1b3b83a07b7075277e19e39007a656e50c60413c3",
+    "alt": "烤箱内的面包表面呈金黄色。"
+  }
+}

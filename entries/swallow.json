@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "swallow",
+  "kind": "word",
+  "text": "swallow",
+  "ipa": "/ˈswɑloʊ/",
+  "forms": [
+    "swallows",
+    "swallowed",
+    "swallowing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "吞咽",
+      "en": "to move food or liquid from your mouth down your throat",
+      "examples": [
+        {
+          "en": "Can you swallow this pill?",
+          "zh": "你能吞下这片药吗？",
+          "target": "swallow",
+          "hint": "吞咽，原形"
+        },
+        {
+          "en": "I swallowed a grape whole.",
+          "zh": "我把一颗葡萄整个吞了下去。",
+          "target": "swallowed",
+          "hint": "吞咽，过去式"
+        }
+      ],
+      "collocations": [
+        "swallow a pill"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "仰头和鱼头朝向喉咙的姿态提示吞咽。",
+  "mainImage": {
+    "sha256": "6ed626bcb9a52f933fdb09bb7618703e537f407acd93734e3ccba360aa167312",
+    "alt": "白鹈鹕仰头张开长喙，鱼尾朝上露在喙间。"
+  }
+}

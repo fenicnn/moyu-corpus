@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "climb",
+  "kind": "word",
+  "text": "climb",
+  "ipa": "/klaɪm/",
+  "forms": [
+    "climbs",
+    "climbed",
+    "climbing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "攀爬，爬上",
+      "en": "to go up something using your feet and sometimes your hands",
+      "examples": [
+        {
+          "en": "We plan to climb that hill.",
+          "zh": "我们打算爬那座小山。",
+          "target": "climb",
+          "hint": "攀爬，爬上，原形"
+        },
+        {
+          "en": "The cat climbed a tree.",
+          "zh": "猫爬上了树。",
+          "target": "climbed",
+          "hint": "攀爬，爬上，过去式"
+        }
+      ],
+      "collocations": [
+        "climb a ladder"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "手抓梯级、脚向上迈，体现攀爬方向。",
+  "mainImage": {
+    "sha256": "0ff591de041cc5fcbc25f14b5f4d3cb41eb5515d335ed5b7fc053dba3c91051b",
+    "alt": "男子沿梯子向苹果树上爬。"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "wave",
+  "kind": "word",
+  "text": "wave",
+  "ipa": "/weɪv/",
+  "forms": [
+    "waves",
+    "waved",
+    "waving"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "挥手",
+      "en": "to move your hand from side to side as a signal",
+      "examples": [
+        {
+          "en": "Let's wave goodbye.",
+          "zh": "我们挥手告别吧。",
+          "target": "wave",
+          "hint": "挥手，原形"
+        },
+        {
+          "en": "She waved at me from the bus.",
+          "zh": "她在公交车上朝我挥手。",
+          "target": "waved",
+          "hint": "挥手，过去式"
+        }
+      ],
+      "collocations": [
+        "wave goodbye"
+      ]
+    },
+    {
+      "id": "water",
+      "level": "core",
+      "pos": "n",
+      "zh": "波浪",
+      "en": "a moving rise in the surface of water",
+      "examples": [
+        {
+          "en": "A huge wave rocked the boat.",
+          "zh": "一个大浪让船摇晃起来。",
+          "target": "wave",
+          "hint": "波浪，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "挥动的手掌与海浪的浪头外形差异明显。",
+  "mainImage": {
+    "sha256": "1e8936a880e9e14195dd782993a67936dae4afdd482375f46cca5c98a12065c5",
+    "alt": "左边女子从车窗向外挥手，右边蓝绿色海浪卷起白色浪花。"
+  }
+}

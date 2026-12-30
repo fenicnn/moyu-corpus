@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "peel",
+  "kind": "word",
+  "text": "peel",
+  "ipa": "/pil/",
+  "forms": [
+    "peels",
+    "peeled",
+    "peeling"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "剥皮，削皮",
+      "en": "to remove the skin of a fruit or vegetable",
+      "examples": [
+        {
+          "en": "Can you peel the potatoes?",
+          "zh": "你能给土豆削皮吗？",
+          "target": "peel",
+          "hint": "剥皮，削皮，原形"
+        },
+        {
+          "en": "I peeled an orange.",
+          "zh": "我剥了一个橙子。",
+          "target": "peeled",
+          "hint": "剥皮，削皮，过去式"
+        }
+      ],
+      "collocations": [
+        "peel a banana"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "香蕉皮向下翻，露出果肉。",
+  "mainImage": {
+    "sha256": "765b6481bb3f45aafe7ee86099d8b5e456623b8a9444475c1c2304887512f593",
+    "alt": "双手向下剥开香蕉皮。"
+  }
+}

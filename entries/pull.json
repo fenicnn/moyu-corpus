@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "pull",
+  "kind": "word",
+  "text": "pull",
+  "ipa": "/pʊl/",
+  "forms": [
+    "pulls",
+    "pulled",
+    "pulling"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "拉，拖",
+      "en": "to move something toward you by holding it",
+      "examples": [
+        {
+          "en": "Can you pull the rope?",
+          "zh": "你能拉一下绳子吗？",
+          "target": "pull",
+          "hint": "拉，拖，原形"
+        },
+        {
+          "en": "He pulled the wagon home.",
+          "zh": "他把小拖车拉回了家。",
+          "target": "pulled",
+          "hint": "拉，拖，过去式"
+        }
+      ],
+      "collocations": [
+        "pull a rope"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "人走在车前，拉紧身后的车绳。",
+  "mainImage": {
+    "sha256": "35c95fa6941dc9ceec9476986b459b55f194d1d8582a00abfd3274b52eae3804",
+    "alt": "男子向前走，手握绷紧的绳子拉着身后的花车。"
+  }
+}

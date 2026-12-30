@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "fold",
+  "kind": "word",
+  "text": "fold",
+  "ipa": "/foʊld/",
+  "forms": [
+    "folds",
+    "folded",
+    "folding"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "折叠",
+      "en": "to bend one part of something over another",
+      "examples": [
+        {
+          "en": "Please fold the towels.",
+          "zh": "请把毛巾叠好。",
+          "target": "fold",
+          "hint": "折叠，原形"
+        },
+        {
+          "en": "He folded the paper in half.",
+          "zh": "他把纸对折了。",
+          "target": "folded",
+          "hint": "折叠，过去式"
+        }
+      ],
+      "collocations": [
+        "fold clothes"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "纸张对折，两个角对齐，折痕清晰。",
+  "mainImage": {
+    "sha256": "712e63d2467088dc8a4c842091f00e6fcf046a442760e698a91a9cf393492cba",
+    "alt": "双手把蓝色纸张对折。"
+  }
+}

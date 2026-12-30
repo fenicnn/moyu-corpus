@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "shake",
+  "kind": "word",
+  "text": "shake",
+  "ipa": "/ʃeɪk/",
+  "forms": [
+    "shakes",
+    "shook",
+    "shaken",
+    "shaking"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "摇动，抖动",
+      "en": "to move quickly back and forth or make something do so",
+      "examples": [
+        {
+          "en": "Please shake the bottle.",
+          "zh": "请摇一摇瓶子。",
+          "target": "shake",
+          "hint": "摇动，抖动，原形"
+        },
+        {
+          "en": "He shook his head.",
+          "zh": "他摇了摇头。",
+          "target": "shook",
+          "hint": "摇动，抖动，过去式"
+        }
+      ],
+      "collocations": [
+        "shake your head"
+      ]
+    },
+    {
+      "id": "greet",
+      "level": "core",
+      "pos": "v",
+      "zh": "握手致意",
+      "en": "to take another person's hand as a greeting",
+      "examples": [
+        {
+          "en": "Let's shake hands.",
+          "zh": "我们握个手吧。",
+          "target": "shake",
+          "hint": "握手致意，原形"
+        }
+      ],
+      "collocations": [
+        "shake hands"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "瓶内飞溅的水和两人握手能提示不同用法。",
+  "mainImage": {
+    "sha256": "c8dd76a56ea41ac9db013fc3f97532cea3ba7a5730eb00731a76db5e48191ad3",
+    "alt": "左边一只手摇晃水瓶，右边两人握手。"
+  }
+}

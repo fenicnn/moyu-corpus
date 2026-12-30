@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "stretch",
+  "kind": "word",
+  "text": "stretch",
+  "ipa": "/strɛtʃ/",
+  "forms": [
+    "stretches",
+    "stretched",
+    "stretching"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "伸展身体",
+      "en": "to reach out with your arms or legs to loosen your muscles",
+      "examples": [
+        {
+          "en": "I stretch after every workout.",
+          "zh": "我每次锻炼后都会拉伸。",
+          "target": "stretch",
+          "hint": "伸展身体，原形"
+        },
+        {
+          "en": "She stretched her arms above her head.",
+          "zh": "她把双臂伸到头顶。",
+          "target": "stretched",
+          "hint": "伸展身体，过去式"
+        }
+      ],
+      "collocations": [
+        "stretch your legs"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "双臂高举、身体侧弯的姿势能体现拉伸。",
+  "mainImage": {
+    "sha256": "2ec81a6803f18be668f638743a7698e411e66095a636d25d619f67073f88ccb4",
+    "alt": "女子在草坪上双臂举过头顶，身体向一侧弯曲。"
+  }
+}

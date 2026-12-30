@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "hold",
+  "kind": "word",
+  "text": "hold",
+  "ipa": "/hoʊld/",
+  "forms": [
+    "holds",
+    "held",
+    "holding"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "拿着，握住",
+      "en": "to keep something in your hands or arms",
+      "examples": [
+        {
+          "en": "Please hold my hand.",
+          "zh": "请握住我的手。",
+          "target": "hold",
+          "hint": "拿着，握住，原形"
+        },
+        {
+          "en": "She held a cup in both hands.",
+          "zh": "她双手捧着杯子。",
+          "target": "held",
+          "hint": "拿着，握住，过去式"
+        }
+      ],
+      "collocations": [
+        "hold hands"
+      ]
+    },
+    {
+      "id": "event",
+      "level": "core",
+      "pos": "v",
+      "zh": "举办",
+      "en": "to organize an event",
+      "examples": [
+        {
+          "en": "We plan to hold a meeting.",
+          "zh": "我们计划召开一次会议。",
+          "target": "hold",
+          "hint": "举办，原形"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "双手稳稳捧杯，不做喝水动作。",
+  "mainImage": {
+    "sha256": "c1e8ad21a0945e59d9c70059e7b0bde98bc9fd10425a097a69808d62f63f17ab",
+    "alt": "女子双手拿着蓝色杯子。"
+  }
+}

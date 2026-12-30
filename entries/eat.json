@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "eat",
+  "kind": "word",
+  "text": "eat",
+  "ipa": "/it/",
+  "forms": [
+    "eats",
+    "ate",
+    "eaten",
+    "eating"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "吃",
+      "en": "to take food into your mouth and swallow it",
+      "examples": [
+        {
+          "en": "We eat together on Sundays.",
+          "zh": "我们每周日一起吃饭。",
+          "target": "eat",
+          "hint": "吃，原形"
+        },
+        {
+          "en": "He ate the last peach.",
+          "zh": "他吃了最后一个桃子。",
+          "target": "ate",
+          "hint": "吃，过去式"
+        }
+      ],
+      "collocations": [
+        "eat breakfast"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "咬苹果的瞬间比单独摆放食物更明确。",
+  "mainImage": {
+    "sha256": "5638dfd47fbc87fa0985ae513bcff9e4b9c5483e7d8ab7fda66e7d174362090e",
+    "alt": "女子咬下一口红苹果。"
+  }
+}

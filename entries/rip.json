@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "rip",
+  "kind": "word",
+  "text": "rip",
+  "ipa": "/rɪp/",
+  "forms": [
+    "rips",
+    "ripped",
+    "ripping"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "撕开，撕破",
+      "en": "to tear something apart quickly or by force",
+      "examples": [
+        {
+          "en": "Don't rip the page.",
+          "zh": "别撕破书页。",
+          "target": "rip",
+          "hint": "撕开，撕破，原形"
+        },
+        {
+          "en": "She ripped the envelope open.",
+          "zh": "她撕开了信封。",
+          "target": "ripped",
+          "hint": "撕开，撕破，过去式"
+        }
+      ],
+      "collocations": [
+        "rip apart"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "双手向两侧撕纸，露出毛边。",
+  "mainImage": {
+    "sha256": "57435085e80ba2012c803bd486d51967de0e53246a9f1bde499033b6e9c9b43b",
+    "alt": "双手向两侧撕开白纸。"
+  }
+}

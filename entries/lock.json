@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "lock",
+  "kind": "word",
+  "text": "lock",
+  "ipa": "/lɑk/",
+  "forms": [
+    "locks",
+    "locked",
+    "locking"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "锁上",
+      "en": "to secure something with a key or code",
+      "examples": [
+        {
+          "en": "Remember to lock the door.",
+          "zh": "记得锁门。",
+          "target": "lock",
+          "hint": "锁上，原形"
+        },
+        {
+          "en": "I locked my bike outside.",
+          "zh": "我把自行车锁在了外面。",
+          "target": "locked",
+          "hint": "锁上，过去式"
+        }
+      ],
+      "collocations": [
+        "lock a bike"
+      ]
+    },
+    {
+      "id": "device",
+      "level": "core",
+      "pos": "n",
+      "zh": "锁",
+      "en": "a device that keeps something shut until released",
+      "examples": [
+        {
+          "en": "The key fits the lock.",
+          "zh": "这把钥匙正好配这把锁。",
+          "target": "lock",
+          "hint": "锁，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "antonym",
+      "entryId": "unlock",
+      "note": "上锁和开锁是相反的操作。"
+    }
+  ],
+  "visual": "A",
+  "reason": "锁梁穿过木箱搭扣并闭合，托住锁体和按压锁梁的双手提示上锁动作。",
+  "mainImage": {
+    "sha256": "c75d07d2ae3a9847b64b85bad3f1323c4de414ddd1f3812238b73aeac3f039d5",
+    "alt": "一只手托住木箱搭扣上的挂锁，另一只手的食指按着闭合的锁梁。"
+  }
+}

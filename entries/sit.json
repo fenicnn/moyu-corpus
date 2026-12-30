@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "sit",
+  "kind": "word",
+  "text": "sit",
+  "ipa": "/sɪt/",
+  "forms": [
+    "sits",
+    "sat",
+    "sitting"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "坐，坐下",
+      "en": "to rest your weight on a seat or the ground",
+      "examples": [
+        {
+          "en": "You can sit next to me.",
+          "zh": "你可以坐在我旁边。",
+          "target": "sit",
+          "hint": "坐，坐下，原形"
+        },
+        {
+          "en": "We sat on the grass.",
+          "zh": "我们坐在草地上。",
+          "target": "sat",
+          "hint": "坐，坐下，过去式"
+        }
+      ],
+      "collocations": [
+        "sit down"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "stand",
+      "note": "坐着和站着是两种姿势。"
+    }
+  ],
+  "visual": "S",
+  "reason": "让椅面和弯曲的膝盖同时入画。",
+  "mainImage": {
+    "sha256": "7fcc5f89fb366f6c88a833b84c7860877c0c6ef26ea3fcd485541abaa439081a",
+    "alt": "女子坐在木椅上，双脚着地。"
+  }
+}

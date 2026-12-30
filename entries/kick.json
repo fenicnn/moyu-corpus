@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "kick",
+  "kind": "word",
+  "text": "kick",
+  "ipa": "/kɪk/",
+  "forms": [
+    "kicks",
+    "kicked",
+    "kicking"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "踢",
+      "en": "to hit something with your foot",
+      "examples": [
+        {
+          "en": "Can you kick the ball that far?",
+          "zh": "你能把球踢那么远吗？",
+          "target": "kick",
+          "hint": "踢，原形"
+        },
+        {
+          "en": "She kicked the ball into the net.",
+          "zh": "她把球踢进了网里。",
+          "target": "kicked",
+          "hint": "踢，过去式"
+        }
+      ],
+      "collocations": [
+        "kick a ball"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "草地球场侧视，球员左脚稳稳支撑，右脚脚背刚触及足球，完整保留双腿、鞋和球，避免脚踩在球上。",
+  "mainImage": {
+    "sha256": "e95ede498b90ec3984945d2d60be000994063287a5074f3a8d8ce49fbf40ae16",
+    "alt": "黄衣球员在草地上伸腿踢球，足球刚离开鞋尖。"
+  }
+}

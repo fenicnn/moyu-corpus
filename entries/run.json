@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "run",
+  "kind": "word",
+  "text": "run",
+  "ipa": "/rʌn/",
+  "forms": [
+    "runs",
+    "ran",
+    "running"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "跑，奔跑",
+      "en": "to move fast on foot with both feet briefly off the ground",
+      "examples": [
+        {
+          "en": "I run every morning.",
+          "zh": "我每天早上跑步。",
+          "target": "run",
+          "hint": "跑，奔跑，原形"
+        },
+        {
+          "en": "We ran to the bus stop.",
+          "zh": "我们跑到了公交站。",
+          "target": "ran",
+          "hint": "跑，奔跑，过去式"
+        }
+      ],
+      "collocations": [
+        "run a race"
+      ]
+    },
+    {
+      "id": "manage",
+      "level": "core",
+      "pos": "v",
+      "zh": "经营，管理",
+      "en": "to be in charge of a business or activity",
+      "examples": [
+        {
+          "en": "They run a small hotel.",
+          "zh": "他们经营一家小旅馆。",
+          "target": "run",
+          "hint": "经营，管理，原形"
+        }
+      ]
+    },
+    {
+      "id": "operate",
+      "level": "core",
+      "pos": "v",
+      "zh": "运转，运行",
+      "en": "to work or operate as a machine or program",
+      "examples": [
+        {
+          "en": "Can this engine run on gasoline?",
+          "zh": "这台发动机能用汽油运转吗？",
+          "target": "run",
+          "hint": "运转，运行，原形"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "腾空的步幅和摆臂能表现奔跑，经营和运转义由例句补充。",
+  "mainImage": {
+    "sha256": "97185ece5b1806f1ecfba307aa106199b4d7c76eaa4fdc65a5c9756328b135f2",
+    "alt": "男子在公园小路上迈大步奔跑，双脚同时离地。"
+  }
+}

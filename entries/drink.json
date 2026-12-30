@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "drink",
+  "kind": "word",
+  "text": "drink",
+  "ipa": "/drɪŋk/",
+  "forms": [
+    "drinks",
+    "drank",
+    "drunk",
+    "drinking"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "喝",
+      "en": "to take liquid into your mouth and swallow it",
+      "examples": [
+        {
+          "en": "Please drink some water.",
+          "zh": "请喝点水。",
+          "target": "drink",
+          "hint": "喝，原形"
+        },
+        {
+          "en": "I drank two cups of tea.",
+          "zh": "我喝了两杯茶。",
+          "target": "drank",
+          "hint": "喝，过去式"
+        }
+      ],
+      "collocations": [
+        "drink water"
+      ]
+    },
+    {
+      "id": "beverage",
+      "level": "core",
+      "pos": "n",
+      "zh": "饮料",
+      "en": "a liquid you can have when you are thirsty",
+      "examples": [
+        {
+          "en": "Would you like a cold drink?",
+          "zh": "你想喝杯冷饮吗？",
+          "target": "drink",
+          "hint": "饮料，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "餐桌旁的人举透明杯喝橙汁，杯沿贴唇，杯中饮料可见。",
+  "mainImage": {
+    "sha256": "afea11f86f4db75940fe1b9863568e4046e62d9a5e6849f21664fb2f34d9152a",
+    "alt": "男子在早餐桌旁举杯喝橙汁。"
+  }
+}

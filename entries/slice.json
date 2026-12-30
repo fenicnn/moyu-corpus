@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "slice",
+  "kind": "word",
+  "text": "slice",
+  "ipa": "/slaɪs/",
+  "forms": [
+    "slices",
+    "sliced",
+    "slicing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "切成薄片",
+      "en": "to cut something into thin flat pieces",
+      "examples": [
+        {
+          "en": "Can you slice the bread?",
+          "zh": "你能把面包切片吗？",
+          "target": "slice",
+          "hint": "切成薄片，原形"
+        },
+        {
+          "en": "I sliced a cucumber.",
+          "zh": "我把一根黄瓜切成了薄片。",
+          "target": "sliced",
+          "hint": "切成薄片，过去式"
+        }
+      ],
+      "collocations": [
+        "slice a tomato"
+      ]
+    },
+    {
+      "id": "piece",
+      "level": "core",
+      "pos": "n",
+      "zh": "薄片",
+      "en": "a thin flat piece cut from something",
+      "examples": [
+        {
+          "en": "I had a slice of toast.",
+          "zh": "我吃了一片烤面包。",
+          "target": "slice",
+          "hint": "薄片，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "厨房案板上切黄瓜，保留完整半根和三片圆薄片，避免切丁。",
+  "mainImage": {
+    "sha256": "21939d15bdace000660ba8495ec2744b75604ab4ec1832f3f9f1689e6ad8fc30",
+    "alt": "双手用刀把黄瓜切成圆片。"
+  }
+}

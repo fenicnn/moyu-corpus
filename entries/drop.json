@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "drop",
+  "kind": "word",
+  "text": "drop",
+  "ipa": "/drɑp/",
+  "forms": [
+    "drops",
+    "dropped",
+    "dropping"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "使落下，掉落",
+      "en": "to let something fall or to fall",
+      "examples": [
+        {
+          "en": "Don't drop the eggs.",
+          "zh": "别把鸡蛋掉地上。",
+          "target": "drop",
+          "hint": "使落下，掉落，原形"
+        },
+        {
+          "en": "I dropped my keys.",
+          "zh": "我的钥匙掉了。",
+          "target": "dropped",
+          "hint": "使落下，掉落，过去式"
+        }
+      ],
+      "collocations": [
+        "drop a glass"
+      ]
+    },
+    {
+      "id": "decrease",
+      "level": "core",
+      "pos": "v",
+      "zh": "下降",
+      "en": "to become lower in amount or level",
+      "examples": [
+        {
+          "en": "Prices may drop soon.",
+          "zh": "价格可能很快就会下降。",
+          "target": "drop",
+          "hint": "下降，原形"
+        }
+      ]
+    },
+    {
+      "id": "liquid",
+      "level": "core",
+      "pos": "n",
+      "zh": "液滴",
+      "en": "a very small round amount of liquid",
+      "examples": [
+        {
+          "en": "A drop of rain fell on my nose.",
+          "zh": "一滴雨落在了我的鼻子上。",
+          "target": "drop",
+          "hint": "液滴，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "落下的钥匙与单颗水滴能提示动作义与名词义。",
+  "mainImage": {
+    "sha256": "0f34f57df2bed77c99ad9ec12e727b81a494bcb6f3cdce00b18f29bc881af7a3",
+    "alt": "左边钥匙从手下落，右边水龙头下悬着一滴水。"
+  }
+}

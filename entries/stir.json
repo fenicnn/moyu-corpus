@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "stir",
+  "kind": "word",
+  "text": "stir",
+  "ipa": "/stɝ/",
+  "forms": [
+    "stirs",
+    "stirred",
+    "stirring"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "搅拌",
+      "en": "to mix something by moving a spoon around in it",
+      "examples": [
+        {
+          "en": "Please stir the soup.",
+          "zh": "请搅一搅汤。",
+          "target": "stir",
+          "hint": "搅拌，原形"
+        },
+        {
+          "en": "He stirred sugar into his coffee.",
+          "zh": "他把糖搅进了咖啡里。",
+          "target": "stirred",
+          "hint": "搅拌，过去式"
+        }
+      ],
+      "collocations": [
+        "stir well"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "汤勺在锅里带出旋涡。",
+  "mainImage": {
+    "sha256": "3d34d0c7f33f2812bd9313524b42d7638244b7f98f2bb14093df23a2c09fe039",
+    "alt": "木勺在红汤中搅出奶油旋涡。"
+  }
+}

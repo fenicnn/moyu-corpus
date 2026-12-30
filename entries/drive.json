@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "drive",
+  "kind": "word",
+  "text": "drive",
+  "ipa": "/draɪv/",
+  "forms": [
+    "drives",
+    "drove",
+    "driven",
+    "driving"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "驾驶，开车",
+      "en": "to control a car or another motor vehicle",
+      "examples": [
+        {
+          "en": "Can you drive me home?",
+          "zh": "你能开车送我回家吗？",
+          "target": "drive",
+          "hint": "驾驶，开车，原形"
+        },
+        {
+          "en": "She drove through the night.",
+          "zh": "她开了一夜车。",
+          "target": "drove",
+          "hint": "驾驶，开车，过去式"
+        }
+      ],
+      "collocations": [
+        "drive a car"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "从副驾驶视角展示司机握方向盘并看向道路。",
+  "mainImage": {
+    "sha256": "bcc5d4120ba2e29946cbb91b92d6903804fb85f1034fa7281307f0091ef9e22d",
+    "alt": "男子双手握住方向盘，望向前方道路。"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "sleep",
+  "kind": "word",
+  "text": "sleep",
+  "ipa": "/slip/",
+  "forms": [
+    "sleeps",
+    "slept",
+    "sleeping"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "睡觉",
+      "en": "to rest with your eyes closed and your mind mostly unaware of your surroundings",
+      "examples": [
+        {
+          "en": "Can you sleep on a plane?",
+          "zh": "你在飞机上能睡着吗？",
+          "target": "sleep",
+          "hint": "睡觉，原形"
+        },
+        {
+          "en": "We slept in a tent.",
+          "zh": "我们在帐篷里睡了一夜。",
+          "target": "slept",
+          "hint": "睡觉，过去式"
+        }
+      ],
+      "collocations": [
+        "sleep well"
+      ]
+    },
+    {
+      "id": "rest",
+      "level": "core",
+      "pos": "n",
+      "zh": "睡眠",
+      "en": "the state of resting with your eyes closed and little awareness of your surroundings",
+      "examples": [
+        {
+          "en": "I need more sleep.",
+          "zh": "我需要更多睡眠。",
+          "target": "sleep",
+          "hint": "睡眠，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "闭眼躺在枕头上并盖着被子，突出睡眠状态。",
+  "mainImage": {
+    "sha256": "4da2e2f675906423a7eb189605361deb6e40141e6695d721a5751a6fe2cd5fea",
+    "alt": "女子盖着被子闭眼侧卧，头枕在白色枕头上。"
+  }
+}

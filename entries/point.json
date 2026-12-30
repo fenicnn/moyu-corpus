@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "point",
+  "kind": "word",
+  "text": "point",
+  "ipa": "/pɔɪnt/",
+  "forms": [
+    "points",
+    "pointed",
+    "pointing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "指向",
+      "en": "to show a direction with your finger or an object",
+      "examples": [
+        {
+          "en": "Can you point to the exit?",
+          "zh": "你能指一下出口吗？",
+          "target": "point",
+          "hint": "指向，原形"
+        },
+        {
+          "en": "He pointed at a star.",
+          "zh": "他指着一颗星星。",
+          "target": "pointed",
+          "hint": "指向，过去式"
+        }
+      ],
+      "collocations": [
+        "point at something"
+      ]
+    },
+    {
+      "id": "idea",
+      "level": "core",
+      "pos": "n",
+      "zh": "要点，观点",
+      "en": "an idea someone wants others to understand",
+      "examples": [
+        {
+          "en": "I see your point.",
+          "zh": "我明白你的意思。",
+          "target": "point",
+          "hint": "要点，观点，名词"
+        }
+      ]
+    },
+    {
+      "id": "score",
+      "level": "core",
+      "pos": "n",
+      "zh": "分，得分单位",
+      "en": "a unit used to keep score",
+      "examples": [
+        {
+          "en": "We won by one point.",
+          "zh": "我们以一分之差获胜。",
+          "target": "point",
+          "hint": "分，单数"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "伸出食指指向远处山峰。",
+  "mainImage": {
+    "sha256": "751e861baca45f36924f40c893fff34054a0a2cc3204c46b28121b65f52d7dda",
+    "alt": "登山者伸出食指指向远处山峰。"
+  }
+}

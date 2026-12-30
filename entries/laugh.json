@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "laugh",
+  "kind": "word",
+  "text": "laugh",
+  "ipa": "/læf/",
+  "forms": [
+    "laughs",
+    "laughed",
+    "laughing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "笑出声",
+      "en": "to make sounds because something is funny",
+      "examples": [
+        {
+          "en": "His jokes make me laugh.",
+          "zh": "他的笑话逗得我笑出声。",
+          "target": "laugh",
+          "hint": "笑出声，原形"
+        },
+        {
+          "en": "We laughed at the joke.",
+          "zh": "我们听了这个笑话都笑了。",
+          "target": "laughed",
+          "hint": "笑出声，过去式"
+        }
+      ],
+      "collocations": [
+        "laugh out loud"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "朋友听到笑话后张嘴仰头大笑。",
+  "mainImage": {
+    "sha256": "97d36964bd4d226406bea24c6c56b6fbc34ee5509d0282f1fe7ef998e99a8ca0",
+    "alt": "女子在咖啡馆仰头大笑。"
+  }
+}

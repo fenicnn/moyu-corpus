@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "cry",
+  "kind": "word",
+  "text": "cry",
+  "ipa": "/kraɪ/",
+  "forms": [
+    "cries",
+    "cried",
+    "crying"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "哭泣",
+      "en": "to shed tears because of a strong feeling",
+      "examples": [
+        {
+          "en": "It's okay to cry.",
+          "zh": "想哭就哭吧。",
+          "target": "cry",
+          "hint": "哭泣，原形"
+        },
+        {
+          "en": "The baby cried all night.",
+          "zh": "宝宝哭了一整夜。",
+          "target": "cried",
+          "hint": "哭泣，过去式"
+        }
+      ],
+      "collocations": [
+        "cry softly"
+      ]
+    },
+    {
+      "id": "shout",
+      "level": "core",
+      "pos": "v",
+      "zh": "喊叫",
+      "en": "to call out loudly",
+      "examples": [
+        {
+          "en": "I heard someone cry for help.",
+          "zh": "我听见有人呼救。",
+          "target": "cry",
+          "hint": "喊叫，原形"
+        }
+      ],
+      "collocations": [
+        "cry for help"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "眼泪顺着脸颊流下，眉头紧皱。",
+  "mainImage": {
+    "sha256": "8b358b37cce2aa29ac1bd115533e7729a1cbf97c061d8092a335926151813337",
+    "alt": "女子皱着眉头，泪水沿脸颊流下。"
+  }
+}

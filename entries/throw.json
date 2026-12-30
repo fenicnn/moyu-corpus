@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "throw",
+  "kind": "word",
+  "text": "throw",
+  "ipa": "/θroʊ/",
+  "forms": [
+    "throws",
+    "threw",
+    "thrown",
+    "throwing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "扔，投",
+      "en": "to send something through the air with your hand",
+      "examples": [
+        {
+          "en": "Please throw me the ball.",
+          "zh": "请把球扔给我。",
+          "target": "throw",
+          "hint": "扔，投，原形"
+        },
+        {
+          "en": "She threw a stone into the lake.",
+          "zh": "她往湖里扔了一块石头。",
+          "target": "threw",
+          "hint": "扔，投，过去式"
+        }
+      ],
+      "collocations": [
+        "throw a ball"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "catch",
+      "note": "一人抛出，另一人接住。"
+    }
+  ],
+  "visual": "A",
+  "reason": "投球手臂前伸，球刚离开指尖。",
+  "mainImage": {
+    "sha256": "47a38ecf5f08b1c3a823d7c7db8df97240523289695f461fce57cc70b6108d8e",
+    "alt": "男子向前伸出手臂，黄色网球飞离指尖。"
+  }
+}

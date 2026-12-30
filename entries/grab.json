@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "grab",
+  "kind": "word",
+  "text": "grab",
+  "ipa": "/ɡræb/",
+  "forms": [
+    "grabs",
+    "grabbed",
+    "grabbing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "一把抓住",
+      "en": "to take hold of something suddenly",
+      "examples": [
+        {
+          "en": "Quick, grab the rope!",
+          "zh": "快，抓住绳子！",
+          "target": "grab",
+          "hint": "一把抓住，原形"
+        },
+        {
+          "en": "He grabbed my arm.",
+          "zh": "他一把抓住了我的胳膊。",
+          "target": "grabbed",
+          "hint": "一把抓住，过去式"
+        }
+      ],
+      "collocations": [
+        "grab a handle"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "身体失衡时突然抓住栏杆。",
+  "mainImage": {
+    "sha256": "cbfe016749b1063b114dfdadd34f81924b181c18be4d34f4ccf4982f6782d89c",
+    "alt": "女子失去平衡时伸手抓住楼梯扶手。"
+  }
+}

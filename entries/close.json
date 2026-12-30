@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "close",
+  "kind": "word",
+  "text": "close",
+  "ipa": "/kloʊz/",
+  "forms": [
+    "closes",
+    "closed",
+    "closing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "关上，合上",
+      "en": "to move something so it covers an opening",
+      "examples": [
+        {
+          "en": "Please close the door.",
+          "zh": "请关上门。",
+          "target": "close",
+          "hint": "关上，合上，原形"
+        },
+        {
+          "en": "She closed the lid.",
+          "zh": "她合上了盖子。",
+          "target": "closed",
+          "hint": "关上，合上，过去式"
+        }
+      ],
+      "collocations": [
+        "close a door"
+      ],
+      "usage": "动词“关上”的结尾读 /z/。形容词“近的”的结尾读 /s/。"
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "手掌向下压盒盖，只剩窄缝。",
+  "mainImage": {
+    "sha256": "d8e760b1c5dc739bd618a738f262a93b14471b5595da3c6f85f1f42297936286",
+    "alt": "一只手向下按着快合上的木盒盖。"
+  }
+}

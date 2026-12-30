@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "lift",
+  "kind": "word",
+  "text": "lift",
+  "ipa": "/lɪft/",
+  "forms": [
+    "lifts",
+    "lifted",
+    "lifting"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "举起，抬起",
+      "en": "to move something upward",
+      "examples": [
+        {
+          "en": "Can you lift this box?",
+          "zh": "你抬得起这个箱子吗？",
+          "target": "lift",
+          "hint": "举起，抬起，原形"
+        },
+        {
+          "en": "We lifted the table off the floor.",
+          "zh": "我们把桌子抬离了地面。",
+          "target": "lifted",
+          "hint": "举起，抬起，过去式"
+        }
+      ],
+      "collocations": [
+        "lift weights"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "桌脚刚离地，突出向上用力。",
+  "mainImage": {
+    "sha256": "c2919a24f89cb4055b29fc66551bdf0141d51f27a2a07762529a24f7ae31d4fe",
+    "alt": "男子屈膝双手托着木桌，四条桌腿都离开地面。"
+  }
+}

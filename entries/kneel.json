@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kneel",
+  "kind": "word",
+  "text": "kneel",
+  "ipa": "/nil/",
+  "forms": [
+    "kneels",
+    "knelt",
+    "kneeled",
+    "kneeling"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "跪下，跪着",
+      "en": "to rest on one or both knees",
+      "examples": [
+        {
+          "en": "I had to kneel to reach the shelf.",
+          "zh": "我得跪下来才能够到那层架子。",
+          "target": "kneel",
+          "hint": "跪下，跪着，原形"
+        },
+        {
+          "en": "She knelt beside the bed.",
+          "zh": "她跪在床边。",
+          "target": "knelt",
+          "hint": "跪下，跪着，过去式"
+        }
+      ],
+      "collocations": [
+        "kneel down"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "侧面展示双膝着地，避免误看成深蹲。",
+  "mainImage": {
+    "sha256": "e1474e1950ecf31e34a637f9f64199ff017dfb5431ca50fb11f52163a0f1474d",
+    "alt": "女子双膝跪在地毯上，上身挺直。"
+  }
+}

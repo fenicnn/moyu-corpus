@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "clap",
+  "kind": "word",
+  "text": "clap",
+  "ipa": "/klæp/",
+  "forms": [
+    "claps",
+    "clapped",
+    "clapping"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "拍手，鼓掌",
+      "en": "to strike your hands together to make a sound",
+      "examples": [
+        {
+          "en": "Please clap along with the music.",
+          "zh": "请跟着音乐拍手。",
+          "target": "clap",
+          "hint": "拍手，鼓掌，原形"
+        },
+        {
+          "en": "The audience clapped for a minute.",
+          "zh": "观众鼓掌了一分钟。",
+          "target": "clapped",
+          "hint": "拍手，鼓掌，过去式"
+        }
+      ],
+      "collocations": [
+        "clap your hands"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "观众面向舞台拍手，避免合十姿势。",
+  "mainImage": {
+    "sha256": "bfce7597f36c0d4d71bbf8a884abea9629ca4d2ead8cddf94308bb77c2c541ca",
+    "alt": "观众坐在剧场里鼓掌。"
+  }
+}

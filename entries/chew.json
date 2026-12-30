@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "chew",
+  "kind": "word",
+  "text": "chew",
+  "ipa": "/tʃu/",
+  "forms": [
+    "chews",
+    "chewed",
+    "chewing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "咀嚼",
+      "en": "to break food into smaller pieces with your teeth",
+      "examples": [
+        {
+          "en": "Please chew your food slowly.",
+          "zh": "吃东西请慢慢嚼。",
+          "target": "chew",
+          "hint": "咀嚼，原形"
+        },
+        {
+          "en": "The dog chewed a bone.",
+          "zh": "狗啃了一根骨头。",
+          "target": "chewed",
+          "hint": "咀嚼，过去式"
+        }
+      ],
+      "collocations": [
+        "chew gum"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "swallow",
+      "note": "先咀嚼，再吞咽。"
+    }
+  ],
+  "visual": "A",
+  "reason": "抬头含草和下颌动作提示咀嚼，仍需例句区别于进食。",
+  "mainImage": {
+    "sha256": "d6cae17ca44a68f978c458ac7d1c634a5455b35e0e75674dc3500cf386897c6b",
+    "alt": "一头棕白色的牛抬着头，嘴边露出一束青草。"
+  }
+}

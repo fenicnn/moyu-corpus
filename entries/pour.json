@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "pour",
+  "kind": "word",
+  "text": "pour",
+  "ipa": "/pɔr/",
+  "forms": [
+    "pours",
+    "poured",
+    "pouring"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "倒，灌",
+      "en": "to make liquid flow out of a container",
+      "examples": [
+        {
+          "en": "Please pour the milk into the bowl.",
+          "zh": "请把牛奶倒进碗里。",
+          "target": "pour",
+          "hint": "倒，灌，原形"
+        },
+        {
+          "en": "She poured me some tea.",
+          "zh": "她给我倒了些茶。",
+          "target": "poured",
+          "hint": "倒，灌，过去式"
+        }
+      ],
+      "collocations": [
+        "pour a drink"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "牛奶从倾斜的壶口流进碗里。",
+  "mainImage": {
+    "sha256": "604843f31823e03372d5f370379ab00a6c1948adb850135bf16adb6020b712b1",
+    "alt": "牛奶从壶口倒入麦片碗。"
+  }
+}

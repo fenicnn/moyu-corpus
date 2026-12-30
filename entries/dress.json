@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "dress",
+  "kind": "word",
+  "text": "dress",
+  "ipa": "/drɛs/",
+  "forms": [
+    "dresses",
+    "dressed",
+    "dressing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "穿衣，给人穿衣",
+      "en": "to put clothes on yourself or another person",
+      "examples": [
+        {
+          "en": "Can you dress the baby?",
+          "zh": "你能给宝宝穿衣服吗？",
+          "target": "dress",
+          "hint": "穿衣，给人穿衣，原形"
+        },
+        {
+          "en": "He dressed quickly and left.",
+          "zh": "他很快穿好衣服就走了。",
+          "target": "dressed",
+          "hint": "穿衣，给人穿衣，过去式"
+        }
+      ],
+      "collocations": [
+        "get dressed"
+      ]
+    },
+    {
+      "id": "clothing",
+      "level": "core",
+      "pos": "n",
+      "zh": "连衣裙",
+      "en": "a piece of clothing with a top and skirt joined together",
+      "examples": [
+        {
+          "en": "She wore a blue dress.",
+          "zh": "她穿了一条蓝色连衣裙。",
+          "target": "dress",
+          "hint": "连衣裙，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "穿衣动作和连衣裙的整体轮廓都容易辨认。",
+  "mainImage": {
+    "sha256": "360f0c7b23e16d9b33a1db1a26841cb71a04f36acde2f1a77ba4670815e87046",
+    "alt": "左边男子低头扣蓝衬衫的纽扣，右边衣架上挂着红色连衣裙。"
+  }
+}

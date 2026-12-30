@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "yawn",
+  "kind": "word",
+  "text": "yawn",
+  "ipa": "/jɔn/",
+  "forms": [
+    "yawns",
+    "yawned",
+    "yawning"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "打哈欠",
+      "en": "to open your mouth wide and breathe in when tired or bored",
+      "examples": [
+        {
+          "en": "I always yawn during long meetings.",
+          "zh": "开长会时我总打哈欠。",
+          "target": "yawn",
+          "hint": "打哈欠，原形"
+        },
+        {
+          "en": "The baby yawned twice.",
+          "zh": "宝宝打了两次哈欠。",
+          "target": "yawned",
+          "hint": "打哈欠，过去式"
+        }
+      ],
+      "collocations": [
+        "yawn loudly"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "困倦的表情和张大的嘴能与喊叫区分。",
+  "mainImage": {
+    "sha256": "f1229cd43c597ee07847c140ee87b1bf67630d11981a9c03849b85441a28e5c9",
+    "alt": "穿睡衣的男子闭眼张大嘴打哈欠，手放在下巴旁。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "nod",
+  "kind": "word",
+  "text": "nod",
+  "ipa": "/nɑd/",
+  "forms": [
+    "nods",
+    "nodded",
+    "nodding"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "点头",
+      "en": "to move your head down and up to signal agreement or greeting",
+      "examples": [
+        {
+          "en": "Just nod if you agree.",
+          "zh": "如果同意就点点头。",
+          "target": "nod",
+          "hint": "点头，原形"
+        },
+        {
+          "en": "She nodded in reply.",
+          "zh": "她点头回应。",
+          "target": "nodded",
+          "hint": "点头，过去式"
+        }
+      ],
+      "collocations": [
+        "nod in agreement"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "侧面低头姿态配合上下弧形箭头，提示点头时头部往复运动的方向。",
+  "mainImage": {
+    "sha256": "4a54fce37d288ba4c85dec87820a433e2730bf9303195ff67ad0a5039341fcbb",
+    "alt": "女子侧脸微微低头，面前的蓝色双向弧形箭头指向上方和下方。"
+  }
+}

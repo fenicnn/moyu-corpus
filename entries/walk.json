@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "walk",
+  "kind": "word",
+  "text": "walk",
+  "ipa": "/wɔk/",
+  "forms": [
+    "walks",
+    "walked",
+    "walking"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "走路，步行",
+      "en": "to move on foot with one foot always touching the ground",
+      "examples": [
+        {
+          "en": "I walk to school.",
+          "zh": "我步行上学。",
+          "target": "walk",
+          "hint": "走路，步行，原形"
+        },
+        {
+          "en": "They walked along the river.",
+          "zh": "他们沿河散步。",
+          "target": "walked",
+          "hint": "走路，步行，过去式"
+        }
+      ],
+      "collocations": [
+        "walk home"
+      ]
+    },
+    {
+      "id": "outing",
+      "level": "core",
+      "pos": "n",
+      "zh": "散步",
+      "en": "a trip on foot for pleasure or exercise",
+      "examples": [
+        {
+          "en": "Let's go for a walk.",
+          "zh": "我们去散步吧。",
+          "target": "walk",
+          "hint": "散步，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "run",
+      "note": "步行时始终有一只脚接触地面，跑步通常有腾空阶段。"
+    }
+  ],
+  "visual": "A",
+  "reason": "公园小径上散步，侧视自然迈步，一只脚踩实地面，不做跑步姿势。",
+  "mainImage": {
+    "sha256": "cbdd4ce9849fb976d0d3997cb99acda039d0fd530ca74650ac65d4fcbdcf4a12",
+    "alt": "女子在公园小径上迈步行走。"
+  }
+}

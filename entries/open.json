@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "open",
+  "kind": "word",
+  "text": "open",
+  "ipa": "/ˈoʊpən/",
+  "forms": [
+    "opens",
+    "opened",
+    "opening"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "打开",
+      "en": "to move something so people can get inside or through",
+      "examples": [
+        {
+          "en": "Please open the gate.",
+          "zh": "请打开大门。",
+          "target": "open",
+          "hint": "打开，原形"
+        },
+        {
+          "en": "He opened the box.",
+          "zh": "他打开了盒子。",
+          "target": "opened",
+          "hint": "打开，过去式"
+        }
+      ],
+      "collocations": [
+        "open a window"
+      ]
+    },
+    {
+      "id": "available",
+      "level": "core",
+      "pos": "adj",
+      "zh": "开着的，营业的",
+      "en": "allowing people to enter or use a place",
+      "examples": [
+        {
+          "en": "Is the shop open today?",
+          "zh": "今天商店营业吗？",
+          "target": "open",
+          "hint": "开着的，营业的，形容词"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "antonym",
+      "entryId": "close",
+      "note": "打开和关上的动作方向相反。"
+    }
+  ],
+  "visual": "A",
+  "reason": "店主拉开玻璃店门迎接顾客，门与门框分离，避免向外赶人。",
+  "mainImage": {
+    "sha256": "3d306b38d1d0bfc5b607edf1bbf0683ccbbcc21c638f6270699311a922f4367c",
+    "alt": "店员拉开玻璃门迎接顾客。"
+  }
+}

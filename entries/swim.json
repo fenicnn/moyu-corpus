@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "swim",
+  "kind": "word",
+  "text": "swim",
+  "ipa": "/swɪm/",
+  "forms": [
+    "swims",
+    "swam",
+    "swum",
+    "swimming"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "游泳",
+      "en": "to move through water using your body",
+      "examples": [
+        {
+          "en": "Can you swim across the pool?",
+          "zh": "你能游到泳池对面吗？",
+          "target": "swim",
+          "hint": "游泳，原形"
+        },
+        {
+          "en": "We swam in the lake.",
+          "zh": "我们在湖里游了泳。",
+          "target": "swam",
+          "hint": "游泳，过去式"
+        }
+      ],
+      "collocations": [
+        "swim laps"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "泳池里手臂划水和身后的水花展示游泳。",
+  "mainImage": {
+    "sha256": "63a61b23c4c596916a6d4381b824ae5b9ca30426b7d615944f15b6f3f719a9ec",
+    "alt": "泳者在泳池中划水换气。"
+  }
+}

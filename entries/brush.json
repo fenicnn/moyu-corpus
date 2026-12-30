@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "brush",
+  "kind": "word",
+  "text": "brush",
+  "ipa": "/brʌʃ/",
+  "forms": [
+    "brushes",
+    "brushed",
+    "brushing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "用刷子刷，梳理",
+      "en": "to clean or smooth something with a brush",
+      "examples": [
+        {
+          "en": "I brush my teeth twice a day.",
+          "zh": "我每天刷两次牙。",
+          "target": "brush",
+          "hint": "用刷子刷，梳理，原形"
+        },
+        {
+          "en": "She brushed the dog's fur.",
+          "zh": "她给狗梳了毛。",
+          "target": "brushed",
+          "hint": "用刷子刷，梳理，过去式"
+        }
+      ],
+      "collocations": [
+        "brush your hair"
+      ]
+    },
+    {
+      "id": "tool",
+      "level": "core",
+      "pos": "n",
+      "zh": "刷子",
+      "en": "a tool with stiff hairs for cleaning or painting",
+      "examples": [
+        {
+          "en": "Use a soft brush.",
+          "zh": "用一把软刷子。",
+          "target": "brush",
+          "hint": "刷子，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "浴室镜前，牙刷刷毛贴在牙齿上，手柄清晰可见，动作与工具同框。",
+  "mainImage": {
+    "sha256": "4f19321da2e4ef74b3002cd36ace27464ab2d1f30df3759b270e95add4debc81",
+    "alt": "女子手持蓝色牙刷刷牙，刷头沾有白色泡沫。"
+  }
+}

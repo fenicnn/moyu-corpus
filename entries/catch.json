@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "catch",
+  "kind": "word",
+  "text": "catch",
+  "ipa": "/kætʃ/",
+  "forms": [
+    "catches",
+    "caught",
+    "catching"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "接住，抓住",
+      "en": "to stop and hold something moving through the air",
+      "examples": [
+        {
+          "en": "Can you catch the ball?",
+          "zh": "你能接住球吗？",
+          "target": "catch",
+          "hint": "接住，抓住，原形"
+        },
+        {
+          "en": "He caught the keys with one hand.",
+          "zh": "他单手接住了钥匙。",
+          "target": "caught",
+          "hint": "接住，抓住，过去式"
+        }
+      ],
+      "collocations": [
+        "catch a ball"
+      ]
+    },
+    {
+      "id": "transport",
+      "level": "core",
+      "pos": "v",
+      "zh": "赶上（车、船等）",
+      "en": "to get on a vehicle before it leaves",
+      "examples": [
+        {
+          "en": "We need to catch the last bus.",
+          "zh": "我们得赶上末班车。",
+          "target": "catch",
+          "hint": "赶上交通工具，原形"
+        }
+      ]
+    },
+    {
+      "id": "illness",
+      "level": "core",
+      "pos": "v",
+      "zh": "染上疾病",
+      "en": "to get an illness from someone",
+      "examples": [
+        {
+          "en": "I hope I don't catch a cold.",
+          "zh": "我希望自己别感冒。",
+          "target": "catch",
+          "hint": "染上疾病，原形"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "双手接球与赶上公交车都可借场景表达，患病义用例句。",
+  "mainImage": {
+    "sha256": "7f6bdd43ceb8678f8b5946d269524ff921acd9cc53f428603b85756a8c515e7c",
+    "alt": "左边男子双手张开接网球，右边背包乘客正登上公交车。"
+  }
+}

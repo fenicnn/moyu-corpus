@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "jump",
+  "kind": "word",
+  "text": "jump",
+  "ipa": "/dʒʌmp/",
+  "forms": [
+    "jumps",
+    "jumped",
+    "jumping"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "跳，跳跃",
+      "en": "to push yourself off the ground with your legs",
+      "examples": [
+        {
+          "en": "Can you jump over this rope?",
+          "zh": "你能跳过这根绳子吗？",
+          "target": "jump",
+          "hint": "跳，跳跃，原形"
+        },
+        {
+          "en": "The frog jumped into the pond.",
+          "zh": "青蛙跳进了池塘。",
+          "target": "jumped",
+          "hint": "跳，跳跃，过去式"
+        }
+      ],
+      "collocations": [
+        "jump up"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "双脚同时离地越过绳子，突出腾空瞬间。",
+  "mainImage": {
+    "sha256": "dc60a2e9159dff4552b2e16fabfc22296841521aec08c26e75ae4bd2c96262b1",
+    "alt": "男子屈膝跳过绳子，双脚腾空。"
+  }
+}

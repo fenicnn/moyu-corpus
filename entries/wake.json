@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "wake",
+  "kind": "word",
+  "text": "wake",
+  "ipa": "/weɪk/",
+  "forms": [
+    "wakes",
+    "woke",
+    "woken",
+    "waking"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "醒来，唤醒",
+      "en": "to stop sleeping or make someone stop sleeping",
+      "examples": [
+        {
+          "en": "I wake up before sunrise.",
+          "zh": "我在日出前醒来。",
+          "target": "wake",
+          "hint": "醒来，唤醒，原形"
+        },
+        {
+          "en": "The thunder woke the baby.",
+          "zh": "雷声把宝宝吵醒了。",
+          "target": "woke",
+          "hint": "醒来，唤醒，过去式"
+        }
+      ],
+      "collocations": [
+        "wake up early"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "sleep",
+      "note": "醒来意味着睡眠结束。"
+    }
+  ],
+  "visual": "A",
+  "reason": "床头闹钟和刚睁眼的人提示从睡梦中醒来。",
+  "mainImage": {
+    "sha256": "43519f9e936bf87b4ec3afcdc4b934c00d7fa4f258c5d49cbf8cbbdb31df4435",
+    "alt": "女子在晨光中睁着眼伸手去按床边的红色闹钟。"
+  }
+}

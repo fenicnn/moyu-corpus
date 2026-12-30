@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "carry",
+  "kind": "word",
+  "text": "carry",
+  "ipa": "/ˈkæri/",
+  "forms": [
+    "carries",
+    "carried",
+    "carrying"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "拿着或背着移动",
+      "en": "to take something somewhere in your hands or on your body",
+      "examples": [
+        {
+          "en": "Can you carry my bag?",
+          "zh": "你能帮我拿包吗？",
+          "target": "carry",
+          "hint": "拿着或背着移动，原形"
+        },
+        {
+          "en": "She carried the baby upstairs.",
+          "zh": "她抱着宝宝上了楼。",
+          "target": "carried",
+          "hint": "拿着或背着移动，过去式"
+        }
+      ],
+      "collocations": [
+        "carry a bag"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "hold",
+      "note": "拿着移动强调搬运，握住则不一定移动。"
+    }
+  ],
+  "visual": "A",
+  "reason": "抱箱上楼，区别于原地举起。",
+  "mainImage": {
+    "sha256": "cc6886d702f0cc0ed872bd6fcd7ca14380e86e9bdf0a3d0ab2710f709b6ae28a",
+    "alt": "男子双手抱着纸箱迈步上楼。"
+  }
+}

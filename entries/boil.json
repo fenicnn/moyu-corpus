@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "boil",
+  "kind": "word",
+  "text": "boil",
+  "ipa": "/bɔɪl/",
+  "forms": [
+    "boils",
+    "boiled",
+    "boiling"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "沸腾，煮沸",
+      "en": "to bubble from heat or make a liquid do this",
+      "examples": [
+        {
+          "en": "We need to boil some water.",
+          "zh": "我们得烧点开水。",
+          "target": "boil",
+          "hint": "沸腾，煮沸，原形"
+        },
+        {
+          "en": "The water boiled in minutes.",
+          "zh": "水几分钟就开了。",
+          "target": "boiled",
+          "hint": "沸腾，煮沸，过去式"
+        }
+      ],
+      "collocations": [
+        "boil water"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "锅内清水翻滚冒泡，区别于油炸。",
+  "mainImage": {
+    "sha256": "d79a6fb96242f77feb69fd7618c376601ae50220454f116493b01252c93f49ba",
+    "alt": "锅里的水翻滚冒泡。"
+  }
+}

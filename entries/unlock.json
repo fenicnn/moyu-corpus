@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "unlock",
+  "kind": "word",
+  "text": "unlock",
+  "ipa": "/ʌnˈlɑk/",
+  "forms": [
+    "unlocks",
+    "unlocked",
+    "unlocking"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "开锁，解锁",
+      "en": "to release a lock",
+      "examples": [
+        {
+          "en": "Can you unlock the gate?",
+          "zh": "你能把大门的锁打开吗？",
+          "target": "unlock",
+          "hint": "开锁，解锁，原形"
+        },
+        {
+          "en": "She unlocked her phone.",
+          "zh": "她解锁了手机。",
+          "target": "unlocked",
+          "hint": "开锁，解锁，过去式"
+        }
+      ],
+      "collocations": [
+        "unlock a door"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "A",
+  "reason": "钥匙仍在锁孔里，挂锁已经弹开。",
+  "mainImage": {
+    "sha256": "a4bf7a83c476b11aaeace286c76480355281cd7243cd619cd2919eb3fda92e0e",
+    "alt": "钥匙插在挂锁中，锁梁一端已经弹开。"
+  }
+}

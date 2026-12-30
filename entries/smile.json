@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "smile",
+  "kind": "word",
+  "text": "smile",
+  "ipa": "/smaɪl/",
+  "forms": [
+    "smiles",
+    "smiled",
+    "smiling"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "微笑",
+      "en": "to turn the corners of your mouth up to show pleasure or friendliness",
+      "examples": [
+        {
+          "en": "You make me smile.",
+          "zh": "你让我不由得微笑。",
+          "target": "smile",
+          "hint": "微笑，原形"
+        },
+        {
+          "en": "She smiled at the baby.",
+          "zh": "她朝宝宝微笑。",
+          "target": "smiled",
+          "hint": "微笑，过去式"
+        }
+      ],
+      "collocations": [
+        "smile at someone"
+      ]
+    },
+    {
+      "id": "expression",
+      "level": "core",
+      "pos": "n",
+      "zh": "笑容",
+      "en": "a happy or friendly expression with the corners of the mouth raised",
+      "examples": [
+        {
+          "en": "She gave me a warm smile.",
+          "zh": "她给了我一个温暖的笑容。",
+          "target": "smile",
+          "hint": "笑容，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "laugh",
+      "note": "微笑可以无声，笑出声通常用后者。"
+    }
+  ],
+  "visual": "S",
+  "reason": "嘴角上扬，区别于张嘴大笑。",
+  "mainImage": {
+    "sha256": "88d12e2ba0cc7371c136449093cb34ea5d4c0f7fe604c33ac1e4dfad4ec83982",
+    "alt": "女子托着脸微笑。"
+  }
+}

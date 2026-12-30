@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "wash",
+  "kind": "word",
+  "text": "wash",
+  "ipa": "/wɑʃ/",
+  "forms": [
+    "washes",
+    "washed",
+    "washing"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "洗，清洗",
+      "en": "to clean something with water and often soap",
+      "examples": [
+        {
+          "en": "Please wash your hands before lunch.",
+          "zh": "午饭前请洗手。",
+          "target": "wash",
+          "hint": "洗，清洗，原形"
+        },
+        {
+          "en": "I washed the car yesterday.",
+          "zh": "我昨天洗了车。",
+          "target": "washed",
+          "hint": "洗，清洗，过去式"
+        }
+      ],
+      "collocations": [
+        "wash the dishes"
+      ]
+    }
+  ],
+  "relations": [],
+  "visual": "S",
+  "reason": "水龙头下沾满泡沫的双手清楚展示清洗动作。",
+  "mainImage": {
+    "sha256": "14db038ea5a0d54210b47f2104b18331bd3f0271f4250db776d42f4937d97d31",
+    "alt": "水龙头下双手相互搓洗，手上有白色泡沫。"
+  }
+}

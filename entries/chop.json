@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "chop",
+  "kind": "word",
+  "text": "chop",
+  "ipa": "/tʃɑp/",
+  "forms": [
+    "chops",
+    "chopped",
+    "chopping"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "切碎，剁",
+      "en": "to cut something into pieces with quick downward strokes",
+      "examples": [
+        {
+          "en": "Please chop the onion.",
+          "zh": "请把洋葱切碎。",
+          "target": "chop",
+          "hint": "切碎，剁，原形"
+        },
+        {
+          "en": "He chopped some wood.",
+          "zh": "他劈了些木柴。",
+          "target": "chopped",
+          "hint": "切碎，剁，过去式"
+        }
+      ],
+      "collocations": [
+        "chop vegetables"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "slice",
+      "note": "前者切成小块，后者切成薄片。"
+    }
+  ],
+  "visual": "A",
+  "reason": "砧板上有切碎的洋葱粒，避免整齐薄片。",
+  "mainImage": {
+    "sha256": "164285ca3aca6d741d0751d783a515f3c3657ea734ad07346fc502f923f157bf",
+    "alt": "厨师把洋葱切成小丁。"
+  }
+}

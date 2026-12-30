@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "ride",
+  "kind": "word",
+  "text": "ride",
+  "ipa": "/raɪd/",
+  "forms": [
+    "rides",
+    "rode",
+    "ridden",
+    "riding"
+  ],
+  "senses": [
+    {
+      "id": "action",
+      "level": "core",
+      "pos": "v",
+      "zh": "骑，乘坐",
+      "en": "to travel on a bicycle or animal or in a vehicle",
+      "examples": [
+        {
+          "en": "I ride my bike to work.",
+          "zh": "我骑自行车上班。",
+          "target": "ride",
+          "hint": "骑，乘坐，原形"
+        },
+        {
+          "en": "We rode the train downtown.",
+          "zh": "我们乘火车去了市中心。",
+          "target": "rode",
+          "hint": "骑，乘坐，过去式"
+        }
+      ],
+      "collocations": [
+        "ride a horse"
+      ]
+    },
+    {
+      "id": "trip",
+      "level": "core",
+      "pos": "n",
+      "zh": "乘车，搭车",
+      "en": "a trip in a vehicle or on an animal",
+      "examples": [
+        {
+          "en": "Can you give me a ride?",
+          "zh": "能让我搭个车吗？",
+          "target": "ride",
+          "hint": "乘车，搭车，名词"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "entryId": "drive",
+      "note": "乘车时可以是乘客，驾驶时则要操控车辆。"
+    }
+  ],
+  "visual": "A",
+  "reason": "自行车踏板和汽车后座能区分骑车与搭车。",
+  "mainImage": {
+    "sha256": "2b222c79d1ab4c9b21662d8cdf67ef8e70f92ec1163d1a8a2a40d534bff28f67",
+    "alt": "左边女子骑自行车，右边男子坐在汽车后排。"
+  }
+}
