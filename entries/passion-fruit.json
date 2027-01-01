@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "passion-fruit",
+  "kind": "phrase",
+  "text": "passion fruit",
+  "ipa": "/ˈpæʃən ˌfrut/",
+  "forms": [
+    "passion fruits"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "百香果，西番莲果",
+      "en": "a tropical fruit filled with fragrant pulp and crunchy seeds",
+      "examples": [
+        {
+          "en": "I spooned the pulp out of a passion fruit.",
+          "zh": "我用勺子挖出了百香果的果肉。",
+          "target": "passion fruit",
+          "hint": "百香果，名词"
+        },
+        {
+          "en": "A little passion fruit brightens the yogurt.",
+          "zh": "加一点百香果能让酸奶更清爽。",
+          "target": "passion fruit",
+          "hint": "百香果，名词"
+        }
+      ],
+      "usage": "可数时指整果，用作风味或食材时可不加冠词。",
+      "phrases": [
+        {
+          "text": "passion fruit pulp",
+          "zh": "百香果果肉"
+        },
+        {
+          "text": "passion fruit juice",
+          "zh": "百香果汁"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "这里指包裹着籽的多汁果肉。",
+      "text": "pulp",
+      "zh": "果肉"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "百香果里黑籽外裹着多汁的果肉。",
+      "text": "seed",
+      "zh": "籽"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "be4d0beee33c7c7f485e7855618cfdec8bf4de0d757c8eb52f15324bd4997aeb",
+    "alt": "紫色微皱的百香果旁是横切半果，白色内壁包着金黄色果瓤和黑籽。"
+  }
+}

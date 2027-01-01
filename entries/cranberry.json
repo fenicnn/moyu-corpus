@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "cranberry",
+  "kind": "word",
+  "text": "cranberry",
+  "ipa": "/ˈkrænˌbɛri/",
+  "forms": [
+    "cranberries"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "蔓越莓",
+      "en": "a small, tart red fruit often used in sauces and juice",
+      "examples": [
+        {
+          "en": "I bit into a fresh cranberry.",
+          "zh": "我咬了一口新鲜蔓越莓。",
+          "target": "cranberry",
+          "hint": "蔓越莓，名词"
+        },
+        {
+          "en": "The cranberries popped as they cooked.",
+          "zh": "蔓越莓煮着煮着就爆开了。",
+          "target": "cranberries",
+          "hint": "蔓越莓，复数"
+        }
+      ],
+      "usage": "鲜果常用 tart 描述酸味，果干叫 dried cranberries。",
+      "phrases": [
+        {
+          "text": "cranberry sauce",
+          "zh": "蔓越莓酱"
+        },
+        {
+          "text": "cranberry juice",
+          "zh": "蔓越莓汁"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "红醋栗通常较小，成串且半透明。",
+      "text": "redcurrant",
+      "zh": "红醋栗，红加仑",
+      "entryId": "redcurrant",
+      "ipa": "/ˌrɛdˈkɝənt/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "两种果干在配料表里分别写作 dried cranberries 和 dried blueberries。",
+      "text": "blueberry",
+      "zh": "蓝莓",
+      "entryId": "blueberry",
+      "ipa": "/ˈbluˌbɛri/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "077208f85f44f2251df2e6308825994e47e0b6455c03a9851f65eff2837c572a",
+    "alt": "深红色蔓越莓旁有两半切开的果实，浅色果肉中分布着小空腔。"
+  }
+}

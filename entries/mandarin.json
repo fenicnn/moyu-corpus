@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "id": "mandarin",
+  "kind": "word",
+  "text": "mandarin",
+  "ipa": "/ˈmændərɪn/",
+  "forms": [
+    "mandarins"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "橘子，柑",
+      "en": "a small citrus fruit that is often easy to peel",
+      "examples": [
+        {
+          "en": "I put a mandarin in her lunch box.",
+          "zh": "我在她的午餐盒里放了个橘子。",
+          "target": "mandarin",
+          "hint": "橘子，名词"
+        },
+        {
+          "en": "The kids shared three mandarins.",
+          "zh": "孩子们分吃了三个橘子。",
+          "target": "mandarins",
+          "hint": "橘子，复数"
+        }
+      ],
+      "usage": "也可说 mandarin orange。首字母大写的 Mandarin 常指普通话。",
+      "phrases": [
+        {
+          "text": "mandarin orange",
+          "zh": "柑橘"
+        },
+        {
+          "text": "mandarin segments",
+          "zh": "橘子瓣"
+        }
+      ]
+    },
+    {
+      "id": "language",
+      "level": "extended",
+      "pos": "n",
+      "zh": "普通话，官话",
+      "en": "a variety of Chinese that includes the basis of modern standard Chinese",
+      "examples": [
+        {
+          "en": "She speaks Mandarin at home.",
+          "zh": "她在家说普通话。",
+          "target": "Mandarin",
+          "hint": "普通话，首字母大写"
+        }
+      ],
+      "usage": "表示语言时写作 Mandarin，注意大写。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "两者有重叠，mandarin 通常是更宽泛的称呼。",
+      "text": "tangerine",
+      "zh": "橘子，红橘",
+      "entryId": "tangerine",
+      "ipa": "/ˌtændʒəˈrin/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "在超市并列标价时通常指甜橙。",
+      "text": "orange",
+      "zh": "橙子",
+      "entryId": "orange",
+      "ipa": "/ˈɔrɪndʒ/"
+    }
+  ],
+  "visual": "S",
+  "reason": "展示一种典型外观，名称范围有重叠，需结合用法辨析。",
+  "mainImage": {
+    "sha256": "d8b6b06bf6f53caa07fcaef0505217ef18021263b0bc0c629d7638b40054d563",
+    "alt": "两颗扁圆橘子前有一个剥开一半的橘子，白络贴在橘瓣上。"
+  }
+}

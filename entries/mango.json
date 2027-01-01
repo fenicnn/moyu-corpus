@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "mango",
+  "kind": "word",
+  "text": "mango",
+  "ipa": "/ˈmæŋɡoʊ/",
+  "forms": [
+    "mangos",
+    "mangoes"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "芒果",
+      "en": "a tropical fruit with juicy flesh around a large flat pit",
+      "examples": [
+        {
+          "en": "I cut the mango into cubes.",
+          "zh": "我把芒果切成丁。",
+          "target": "mango",
+          "hint": "芒果，名词"
+        },
+        {
+          "en": "These mangoes are ready to eat.",
+          "zh": "这些芒果可以吃了。",
+          "target": "mangoes",
+          "hint": "芒果，复数"
+        }
+      ],
+      "usage": "复数 mangoes 和 mangos 都可用。",
+      "phrases": [
+        {
+          "text": "mango smoothie",
+          "zh": "芒果冰沙"
+        },
+        {
+          "text": "mango slices",
+          "zh": "芒果片"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "These mango is ripe.",
+          "correct": "These mangoes are ripe.",
+          "note": "these 后用复数和 are，mangos 也正确。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "木瓜切面有许多黑籽，芒果只有一个大扁核。",
+      "text": "papaya",
+      "zh": "木瓜，番木瓜",
+      "entryId": "papaya",
+      "ipa": "/pəˈpaɪə/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "芒果的大扁核也常叫 stone。",
+      "text": "pit",
+      "zh": "果核"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "57a5d3e1103aed301bc6e9a1b83647a35aff83d5194bed503547f3c40c4b782e",
+    "alt": "黄红色芒果旁是一片向外翻开的芒果，金黄果肉切成方格。"
+  }
+}

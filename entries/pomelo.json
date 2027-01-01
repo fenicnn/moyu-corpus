@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "pomelo",
+  "kind": "word",
+  "text": "pomelo",
+  "ipa": "/ˈpɑməˌloʊ/",
+  "forms": [
+    "pomelos"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "柚子",
+      "en": "a very large citrus fruit with a thick spongy rind",
+      "examples": [
+        {
+          "en": "It took a while to peel the pomelo.",
+          "zh": "剥这个柚子花了点时间。",
+          "target": "pomelo",
+          "hint": "柚子，名词"
+        },
+        {
+          "en": "We bought two pomelos as gifts.",
+          "zh": "我们买了两个柚子送人。",
+          "target": "pomelos",
+          "hint": "柚子，复数"
+        }
+      ],
+      "usage": "一瓣柚子可说 a segment of pomelo。",
+      "phrases": [
+        {
+          "text": "pomelo segments",
+          "zh": "柚子瓣"
+        },
+        {
+          "text": "pomelo peel",
+          "zh": "柚子皮"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "西柚多近球形，柚子常有较厚白瓤和明显的大瓣。",
+      "text": "grapefruit",
+      "zh": "西柚，葡萄柚",
+      "entryId": "grapefruit",
+      "ipa": "/ˈɡreɪpˌfrut/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "描述柚子厚厚的外皮可以用 thick rind。",
+      "text": "rind",
+      "zh": "厚果皮"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "b9b762ce1d85318f9876bb4034c66a66e4be85bb52b3876716a12b6e59186537",
+    "alt": "黄绿色大柚子旁是带厚白瓤的切面和剥出的浅黄色柚子瓣。"
+  }
+}

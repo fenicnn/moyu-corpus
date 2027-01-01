@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "gooseberry",
+  "kind": "word",
+  "text": "gooseberry",
+  "ipa": "/ˈɡusˌbɛri/",
+  "forms": [
+    "gooseberries"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "醋栗，鹅莓",
+      "en": "a round often tart berry with fine lines on its skin",
+      "examples": [
+        {
+          "en": "The gooseberry tasted sharper than I expected.",
+          "zh": "这颗醋栗比我想象的还酸。",
+          "target": "gooseberry",
+          "hint": "醋栗，名词"
+        },
+        {
+          "en": "She baked a pie with green gooseberries.",
+          "zh": "她用青醋栗烤了个派。",
+          "target": "gooseberries",
+          "hint": "醋栗，复数"
+        }
+      ],
+      "usage": "在英式水果语境常指有细条纹的欧洲醋栗。",
+      "phrases": [
+        {
+          "text": "gooseberry pie",
+          "zh": "醋栗派"
+        },
+        {
+          "text": "a gooseberry bush",
+          "zh": "一丛醋栗灌木"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "红醋栗通常成串，鹅莓往往更大且纵纹明显。",
+      "text": "redcurrant",
+      "zh": "红醋栗，红加仑",
+      "entryId": "redcurrant",
+      "ipa": "/ˌrɛdˈkɝənt/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "青葡萄通常成大串，鹅莓常有纵向浅色纹路。",
+      "text": "grape",
+      "zh": "葡萄",
+      "entryId": "grape",
+      "ipa": "/ɡreɪp/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "4ac7a0f8216a007a2df9541bdd72f61d301f7cf5bf72d1d103dafe05d8459d64",
+    "alt": "黄绿色醋栗表面有细长浅纹，切面可见小籽和半透明果肉。"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "fig",
+  "kind": "word",
+  "text": "fig",
+  "ipa": "/fɪɡ/",
+  "forms": [
+    "figs"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "无花果",
+      "en": "a soft fruit with thin skin and many tiny seeds inside",
+      "examples": [
+        {
+          "en": "I spread cheese on half a fig.",
+          "zh": "我在半个无花果上抹了奶酪。",
+          "target": "fig",
+          "hint": "无花果，名词"
+        },
+        {
+          "en": "The figs are beginning to split.",
+          "zh": "这些无花果开始裂开了。",
+          "target": "figs",
+          "hint": "无花果，复数"
+        }
+      ],
+      "usage": "fresh figs 指鲜果，dried figs 指干果。",
+      "phrases": [
+        {
+          "text": "fig tree",
+          "zh": "无花果树"
+        },
+        {
+          "text": "fresh figs",
+          "zh": "新鲜无花果"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "椰枣通常有一颗长核，无花果内部有许多细小籽粒。",
+      "text": "date",
+      "zh": "椰枣，海枣",
+      "entryId": "date",
+      "ipa": "/deɪt/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "无花果内部有许多细小籽粒。",
+      "text": "seed",
+      "zh": "籽"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "66bc4568f253f0caa1eb8184ffec337e696384d763e72275cac3a38a7e13d5f5",
+    "alt": "紫色水滴形无花果旁是纵切半果，粉红色果心密布细小籽粒。"
+  }
+}

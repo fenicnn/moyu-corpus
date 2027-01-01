@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "tangerine",
+  "kind": "word",
+  "text": "tangerine",
+  "ipa": "/ˌtændʒəˈrin/",
+  "forms": [
+    "tangerines"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "橘子，红橘",
+      "en": "a type of mandarin often deep orange in color",
+      "examples": [
+        {
+          "en": "The tangerine left a sweet smell on my hands.",
+          "zh": "橘子在我手上留下了甜香。",
+          "target": "tangerine",
+          "hint": "橘子，名词"
+        },
+        {
+          "en": "I peeled two tangerines for the trip.",
+          "zh": "我剥了两个橘子在路上吃。",
+          "target": "tangerines",
+          "hint": "橘子，复数"
+        }
+      ],
+      "usage": "常用于偏红橙色的橘子，商品名称会随地区变化。",
+      "phrases": [
+        {
+          "text": "tangerine peel",
+          "zh": "橘皮"
+        },
+        {
+          "text": "a juicy tangerine",
+          "zh": "一个多汁的橘子"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "可把 tangerine 理解为 mandarin 中的一类，单看颜色难以确定。",
+      "text": "mandarin",
+      "zh": "橘子，柑",
+      "entryId": "mandarin",
+      "ipa": "/ˈmændərɪn/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "作动词时表示把橘子皮剥掉。",
+      "text": "peel",
+      "zh": "果皮",
+      "entryId": "peel",
+      "ipa": "/pil/"
+    }
+  ],
+  "visual": "S",
+  "reason": "展示一种典型外观，名称范围有重叠，需结合用法辨析。",
+  "mainImage": {
+    "sha256": "3e4c5c2506653c41894112034794ee47d9860f21b2e38c4b1c239d984ff1214f",
+    "alt": "带绿色叶片的深橙红色橘子旁摆着分开的橘瓣和一片橘皮。"
+  }
+}

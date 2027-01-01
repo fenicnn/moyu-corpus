@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "pineapple",
+  "kind": "word",
+  "text": "pineapple",
+  "ipa": "/ˈpaɪnˌæpəl/",
+  "forms": [
+    "pineapples"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "菠萝，凤梨",
+      "en": "a tropical fruit with a rough patterned skin and spiky leaves",
+      "examples": [
+        {
+          "en": "Twist the top off the pineapple.",
+          "zh": "把菠萝的顶冠拧下来。",
+          "target": "pineapple",
+          "hint": "菠萝，名词"
+        },
+        {
+          "en": "They sell fresh pineapples by the road.",
+          "zh": "他们在路边卖鲜菠萝。",
+          "target": "pineapples",
+          "hint": "菠萝，复数"
+        }
+      ],
+      "usage": "菠萝和凤梨通常都用 pineapple，不能拆成两种英文水果。",
+      "phrases": [
+        {
+          "text": "pineapple rings",
+          "zh": "菠萝圈"
+        },
+        {
+          "text": "pineapple chunks",
+          "zh": "菠萝块"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "虽然拼写含 apple，pineapple 指菠萝。",
+      "text": "apple",
+      "zh": "苹果",
+      "entryId": "apple",
+      "ipa": "/ˈæpəl/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "菠萝顶端一簇硬叶可叫 crown。",
+      "text": "crown",
+      "zh": "顶冠"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "wordParts": [
+    "pine + apple，整体指菠萝。"
+  ],
+  "mainImage": {
+    "sha256": "a0bdd3e0624f81971e26d9214f557cd762b7d4d57ef25206e7e650ea06594fac",
+    "alt": "整颗菠萝顶端长着尖叶，金黄色果皮上有菱形果眼，旁边摆着果片。"
+  }
+}

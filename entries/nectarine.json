@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "nectarine",
+  "kind": "word",
+  "text": "nectarine",
+  "ipa": "/ˈnɛktəˌrin/",
+  "forms": [
+    "nectarines"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "油桃",
+      "en": "a peach with smooth skin instead of fuzz",
+      "examples": [
+        {
+          "en": "I ate the nectarine without peeling it.",
+          "zh": "我没削皮就吃了油桃。",
+          "target": "nectarine",
+          "hint": "油桃，名词"
+        },
+        {
+          "en": "These nectarines have yellow flesh.",
+          "zh": "这些油桃是黄肉的。",
+          "target": "nectarines",
+          "hint": "油桃，复数"
+        }
+      ],
+      "usage": "描述果皮光滑可用 smooth skin。",
+      "phrases": [
+        {
+          "text": "a ripe nectarine",
+          "zh": "一个熟油桃"
+        },
+        {
+          "text": "nectarine slices",
+          "zh": "油桃片"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "油桃是表皮没有绒毛的一类桃。",
+      "text": "peach",
+      "zh": "桃子",
+      "entryId": "peach",
+      "ipa": "/pitʃ/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "李子和油桃表面都较光滑，油桃属于桃类。",
+      "text": "plum",
+      "zh": "李子",
+      "entryId": "plum",
+      "ipa": "/plʌm/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "77939df3937fc7a24ae01799c374f129ff9fd1adb078f6d261a6d611c2d8de69",
+    "alt": "红黄相间的油桃表面光亮，半个油桃露出黄色果肉和深褐色桃核。"
+  }
+}

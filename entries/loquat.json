@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "loquat",
+  "kind": "word",
+  "text": "loquat",
+  "ipa": "/ˈloʊˌkwɑt/",
+  "forms": [
+    "loquats"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "枇杷",
+      "en": "a small yellow-orange fruit with large shiny brown seeds",
+      "examples": [
+        {
+          "en": "I peeled a loquat after lunch.",
+          "zh": "午饭后我剥了个枇杷。",
+          "target": "loquat",
+          "hint": "枇杷，名词"
+        },
+        {
+          "en": "The loquats grew in clusters.",
+          "zh": "枇杷成簇生长。",
+          "target": "loquats",
+          "hint": "枇杷，复数"
+        }
+      ],
+      "usage": "一簇枇杷可说 a cluster of loquats。",
+      "phrases": [
+        {
+          "text": "loquat tree",
+          "zh": "枇杷树"
+        },
+        {
+          "text": "a cluster of loquats",
+          "zh": "一簇枇杷"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "金橘是柑橘类，枇杷内有显眼的褐色大籽。",
+      "text": "kumquat",
+      "zh": "金橘",
+      "entryId": "kumquat",
+      "ipa": "/ˈkʌmˌkwɑt/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "杏通常有一枚扁核，枇杷常有几颗光亮大籽。",
+      "text": "apricot",
+      "zh": "杏",
+      "entryId": "apricot",
+      "ipa": "/ˈæprɪˌkɑt/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "963bcf77231980671d2ed5ff720fd514e8ac60c80fbad1d851644a3e80809174",
+    "alt": "橙黄色枇杷带有细绒毛和末端干萼，纵切面露出两颗光亮的深褐色种子。"
+  }
+}

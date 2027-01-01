@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "bayberry",
+  "kind": "word",
+  "text": "bayberry",
+  "ipa": "/ˈbeɪˌbɛri/",
+  "forms": [
+    "bayberries"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "杨梅（中国杨梅）",
+      "en": "in Chinese fruit names, a juicy red fruit with a rough surface and one pit",
+      "examples": [
+        {
+          "en": "I tasted a Chinese bayberry in June.",
+          "zh": "六月我尝了一颗中国杨梅。",
+          "target": "bayberry",
+          "hint": "杨梅（中国杨梅），名词"
+        },
+        {
+          "en": "These bayberries came from Zhejiang.",
+          "zh": "这些杨梅来自浙江。",
+          "target": "bayberries",
+          "hint": "杨梅（中国杨梅），复数"
+        }
+      ],
+      "usage": "单说 bayberry 也可能指其他植物。介绍中国杨梅时优先用 Chinese bayberry 或 yangmei。",
+      "phrases": [
+        {
+          "text": "Chinese bayberry",
+          "zh": "中国杨梅"
+        },
+        {
+          "text": "bayberry juice",
+          "zh": "杨梅汁"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "杨梅表面布满细密肉柱，中心有一颗硬核。",
+      "text": "raspberry",
+      "zh": "覆盆子，树莓",
+      "entryId": "raspberry",
+      "ipa": "/ˈræzˌbɛri/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "杨梅直接吃外层果肉，荔枝先剥壳。",
+      "text": "lychee",
+      "zh": "荔枝",
+      "entryId": "lychee",
+      "ipa": "/ˈlitʃi/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "c37349981213a1ace9f5e07614cd858287d32396fba35b414249048db4aa6154",
+    "alt": "深红色杨梅表面布满细密肉柱，前方切开的果实中央有一颗硬核。"
+  }
+}

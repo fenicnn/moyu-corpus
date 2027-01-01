@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "watermelon",
+  "kind": "word",
+  "text": "watermelon",
+  "ipa": "/ˈwɔtɚˌmɛlən/",
+  "forms": [
+    "watermelons"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "西瓜",
+      "en": "a large melon with a green rind and watery, usually red flesh",
+      "examples": [
+        {
+          "en": "We shared a slice of watermelon.",
+          "zh": "我们分吃了一片西瓜。",
+          "target": "watermelon",
+          "hint": "西瓜，名词"
+        },
+        {
+          "en": "The farmer loaded watermelons onto a truck.",
+          "zh": "农民把西瓜装上卡车。",
+          "target": "watermelons",
+          "hint": "西瓜，复数"
+        }
+      ],
+      "usage": "整瓜可数，切好的果肉可以说 some watermelon。",
+      "phrases": [
+        {
+          "text": "watermelon rind",
+          "zh": "西瓜皮"
+        },
+        {
+          "text": "a slice of watermelon",
+          "zh": "一片西瓜"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "西瓜属于广义的瓜类，单说 melon 时人们常想到其他甜瓜。",
+      "text": "melon",
+      "zh": "瓜，甜瓜",
+      "entryId": "melon",
+      "ipa": "/ˈmɛlən/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "买无籽西瓜可以说 seedless watermelon。",
+      "text": "seedless",
+      "zh": "无籽的"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "wordParts": [
+    "water + melon，联想水分丰富的瓜。"
+  ],
+  "mainImage": {
+    "sha256": "24ba49c81354a619e8ed2034a062ad36693165ab251db156cd3e9770a36b7f46",
+    "alt": "深浅绿色条纹的圆西瓜前放着一块带黑籽和白边的三角形红瓤西瓜。"
+  }
+}

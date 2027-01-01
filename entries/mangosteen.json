@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "mangosteen",
+  "kind": "word",
+  "text": "mangosteen",
+  "ipa": "/ˈmæŋɡəˌstin/",
+  "forms": [
+    "mangosteens"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "山竹",
+      "en": "a tropical fruit with a thick purple rind around soft white segments",
+      "examples": [
+        {
+          "en": "The mangosteen split open easily.",
+          "zh": "山竹轻轻一掰就开了。",
+          "target": "mangosteen",
+          "hint": "山竹，名词"
+        },
+        {
+          "en": "We bought a bag of mangosteens.",
+          "zh": "我们买了一袋山竹。",
+          "target": "mangosteens",
+          "hint": "山竹，复数"
+        }
+      ],
+      "usage": "描述山竹的白色果瓣可用 segments。",
+      "phrases": [
+        {
+          "text": "a segment of mangosteen",
+          "zh": "一瓣山竹"
+        },
+        {
+          "text": "fresh mangosteens",
+          "zh": "新鲜山竹"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "两个词拼写开头相似，山竹与芒果是不同水果。",
+      "text": "mango",
+      "zh": "芒果",
+      "entryId": "mango",
+      "ipa": "/ˈmæŋɡoʊ/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "指包裹白色果瓣的紫色外壳。",
+      "text": "rind",
+      "zh": "厚果皮"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "91d5450b5fb83bc7cb83f53ac2e9123ad66a4d2f1ec120225d37d848288d435c",
+    "alt": "深紫色山竹顶端有宽厚绿萼，打开的紫壳里是分瓣的雪白果肉。"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "id": "blackcurrant",
+  "kind": "word",
+  "text": "blackcurrant",
+  "ipa": "/ˌblækˈkɝənt/",
+  "forms": [
+    "blackcurrants"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "黑加仑，黑醋栗",
+      "en": "a small dark berry with a strong tart flavor",
+      "examples": [
+        {
+          "en": "I tried a blackcurrant straight from the bush.",
+          "zh": "我从灌木上摘了颗黑加仑尝了尝。",
+          "target": "blackcurrant",
+          "hint": "黑加仑，名词"
+        },
+        {
+          "en": "The blackcurrants turned the syrup purple.",
+          "zh": "黑加仑把糖浆染成了紫色。",
+          "target": "blackcurrants",
+          "hint": "黑加仑，复数"
+        }
+      ],
+      "usage": "也常分写为 black currant，尤其在美式英语中。",
+      "phrases": [
+        {
+          "text": "blackcurrant juice",
+          "zh": "黑加仑汁"
+        },
+        {
+          "text": "blackcurrant jam",
+          "zh": "黑加仑果酱"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "黑加仑是表面光滑的单颗小圆果，黑莓表面呈颗粒状。",
+      "text": "blackberry",
+      "zh": "黑莓",
+      "entryId": "blackberry",
+      "ipa": "/ˈblækˌbɛri/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "红加仑和黑加仑的词头分别标明了颜色。",
+      "text": "redcurrant",
+      "zh": "红醋栗，红加仑",
+      "entryId": "redcurrant",
+      "ipa": "/ˌrɛdˈkɝənt/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "wordParts": [
+    "black + currant，黑色的醋栗。"
+  ],
+  "mainImage": {
+    "sha256": "7496f3af9f9be86b97bd22cf782bc24bd5aecb7761ff65c90a2cac871578c699",
+    "alt": "带叶细枝上结着数颗近黑色的圆果，前方切开的黑加仑露出浅色果肉。"
+  }
+}

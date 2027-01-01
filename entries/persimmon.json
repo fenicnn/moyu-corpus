@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "persimmon",
+  "kind": "word",
+  "text": "persimmon",
+  "ipa": "/pɚˈsɪmən/",
+  "forms": [
+    "persimmons"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "柿子",
+      "en": "an orange fruit with a leafy cap that can be firm or very soft",
+      "examples": [
+        {
+          "en": "This persimmon is sweet and crunchy.",
+          "zh": "这个柿子又甜又脆。",
+          "target": "persimmon",
+          "hint": "柿子，名词"
+        },
+        {
+          "en": "We hung persimmons up to dry.",
+          "zh": "我们把柿子挂起来晾干。",
+          "target": "persimmons",
+          "hint": "柿子，复数"
+        }
+      ],
+      "usage": "脆柿可用 crisp 形容，涩口可用 astringent。",
+      "phrases": [
+        {
+          "text": "dried persimmons",
+          "zh": "柿饼"
+        },
+        {
+          "text": "a crisp persimmon",
+          "zh": "一个脆柿子"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "柿子顶端有宽厚的宿存萼片，番茄多为尖细绿萼。",
+      "text": "tomato",
+      "zh": "番茄"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "描述熟透的水果可说 fully ripe。",
+      "text": "ripe",
+      "zh": "成熟的"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "b84e34ede37682fb7a8fb61b3d7f19a13dd4fdd9c11de0e34e337e5791733145",
+    "alt": "扁圆橙柿顶端有四片宽萼，横切面中央呈放射状。"
+  }
+}

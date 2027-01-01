@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "honeydew",
+  "kind": "word",
+  "text": "honeydew",
+  "ipa": "/ˈhʌniˌdu/",
+  "forms": [
+    "honeydews"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "蜜露瓜，绿肉甜瓜",
+      "en": "a sweet melon with a smooth pale rind and usually light green flesh",
+      "examples": [
+        {
+          "en": "I picked a honeydew with a creamy rind.",
+          "zh": "我挑了个奶白色外皮的蜜露瓜。",
+          "target": "honeydew",
+          "hint": "蜜露瓜，名词"
+        },
+        {
+          "en": "We served chilled honeydew after dinner.",
+          "zh": "晚饭后我们端上了冰镇蜜露瓜。",
+          "target": "honeydew",
+          "hint": "蜜露瓜，名词"
+        }
+      ],
+      "usage": "也常说完整名称 honeydew melon，切好的果肉可直接用 honeydew。",
+      "phrases": [
+        {
+          "text": "honeydew melon",
+          "zh": "蜜露瓜"
+        },
+        {
+          "text": "honeydew slices",
+          "zh": "蜜露瓜片"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "美式超市里常见的是网纹皮、橙色果肉。",
+      "text": "cantaloupe",
+      "zh": "网纹甜瓜，橙肉甜瓜",
+      "entryId": "cantaloupe",
+      "ipa": "/ˈkæntəˌloʊp/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "honeydew melon 中 melon 是类别名称。",
+      "text": "melon",
+      "zh": "瓜，甜瓜",
+      "entryId": "melon",
+      "ipa": "/ˈmɛlən/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "e9b53c077ec49f073bc392fe4450fd1685f4bff5e3e25e20e5f74de2e8540aa2",
+    "alt": "奶白色光滑瓜皮的蜜露瓜旁是半个浅绿果肉的瓜，中央可见瓜籽。"
+  }
+}

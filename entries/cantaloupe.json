@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "cantaloupe",
+  "kind": "word",
+  "text": "cantaloupe",
+  "ipa": "/ˈkæntəˌloʊp/",
+  "forms": [
+    "cantaloupes"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "网纹甜瓜，橙肉甜瓜",
+      "en": "a sweet melon often sold in the US with orange flesh and a netted rind",
+      "examples": [
+        {
+          "en": "I cut a cantaloupe in half.",
+          "zh": "我把一个网纹甜瓜切成两半。",
+          "target": "cantaloupe",
+          "hint": "网纹甜瓜，名词"
+        },
+        {
+          "en": "The cantaloupes smell sweet today.",
+          "zh": "今天这些网纹甜瓜闻起来很甜。",
+          "target": "cantaloupes",
+          "hint": "网纹甜瓜，复数"
+        }
+      ],
+      "usage": "美式语境常指橙肉网纹瓜，不能与所有哈密瓜品种一一对应。",
+      "phrases": [
+        {
+          "text": "cantaloupe cubes",
+          "zh": "甜瓜丁"
+        },
+        {
+          "text": "half a cantaloupe",
+          "zh": "半个网纹甜瓜"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "常见蜜露瓜果肉淡绿、外皮较光滑。",
+      "text": "honeydew",
+      "zh": "蜜露瓜，绿肉甜瓜",
+      "entryId": "honeydew",
+      "ipa": "/ˈhʌniˌdu/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "美式日常用法里两者有重叠。",
+      "text": "muskmelon",
+      "zh": "甜瓜，香瓜",
+      "entryId": "muskmelon",
+      "ipa": "/ˈmʌskˌmɛlən/"
+    }
+  ],
+  "visual": "S",
+  "reason": "展示一种典型外观，名称范围有重叠，需结合用法辨析。",
+  "mainImage": {
+    "sha256": "ca22bbe389feb1fde0ac7e0974eae5c411e3870976910302e748563726d80a8a",
+    "alt": "米褐色网纹甜瓜和半个橙肉甜瓜，瓜籽集中在切面中央。"
+  }
+}

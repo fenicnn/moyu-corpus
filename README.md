@@ -9,6 +9,7 @@
 |---|---:|---:|---|
 | [常见动作](books/common-actions.json) | 60 | 60 | [查看全图](previews/common-actions.jpg) <!-- common-actions 7b06593fa05cd4dc86049d96713d98a9aeab7c04c9de6dc5c9b9f23acfb5131d 47ae1ce713e18f5d10cb75849c91dd4aaef43a314c778daa1395e24e6d0b3ba5 --> |
 | [常见动物](books/common-animals.json) | 40 | 40 | [查看全图](previews/common-animals.jpg) <!-- common-animals 5c7326fbf9fab468b1af8ce6205f1b7e1091de0edf3451a000f98973d8108d01 4a806d0310a155c0f7a43cf56ac3139fdffd4a9b923158ee9bb2a3a141b63886 --> |
+| [常见水果](books/common-fruits.json) | 60 | 60 | [查看全图](previews/common-fruits.jpg) <!-- common-fruits 0384889d8549b70106ede12c4f5945fb7fc03cfa0afb6309336055f380a89a87 db55506a6ac0d63a42239213869f8986a917475b14b351af38b23f08f10d44c3 --> |
 <!-- books:end -->
 
 多本书共享词条时，每本按书内顺序展示。点击“查看全图”可放大浏览图片、英文和核心中文释义。查看[收录版本与素材授权](RELEASES.md)。

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "rambutan",
+  "kind": "word",
+  "text": "rambutan",
+  "ipa": "/ræmˈbutən/",
+  "forms": [
+    "rambutans"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "红毛丹",
+      "en": "a tropical fruit with soft hairlike spikes and pale juicy flesh",
+      "examples": [
+        {
+          "en": "The red spikes on this rambutan feel soft.",
+          "zh": "这个红毛丹的红色毛刺摸起来很软。",
+          "target": "rambutan",
+          "hint": "红毛丹，名词"
+        },
+        {
+          "en": "We tried rambutans at the market.",
+          "zh": "我们在市场尝了红毛丹。",
+          "target": "rambutans",
+          "hint": "红毛丹，复数"
+        }
+      ],
+      "usage": "hairy 描述毛状外皮，spiky 强调有尖状突起。",
+      "phrases": [
+        {
+          "text": "rambutan skin",
+          "zh": "红毛丹的皮"
+        },
+        {
+          "text": "fresh rambutans",
+          "zh": "新鲜红毛丹"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "荔枝的皮有疙瘩，没有红毛丹那样的长软刺。",
+      "text": "lychee",
+      "zh": "荔枝",
+      "entryId": "lychee",
+      "ipa": "/ˈlitʃi/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "龙眼外壳薄而平滑，没有长软毛。",
+      "text": "longan",
+      "zh": "龙眼，桂圆",
+      "entryId": "longan",
+      "ipa": "/ˈlɔŋɡən/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "c70d4c58e5bb1d00b03b2bbbf3a9ebbe40d1e247e0db341b00a5d4754faca983",
+    "alt": "红毛丹外皮有弯曲的长软刺，剥开的壳中露出乳白果肉。"
+  }
+}

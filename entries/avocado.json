@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "id": "avocado",
+  "kind": "word",
+  "text": "avocado",
+  "ipa": "/ˌævəˈkɑdoʊ/",
+  "forms": [
+    "avocados"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "牛油果，鳄梨",
+      "en": "a fruit with creamy green flesh and a large round pit",
+      "examples": [
+        {
+          "en": "The avocado gave slightly when I pressed it.",
+          "zh": "我按了一下牛油果，感觉有一点软。",
+          "target": "avocado",
+          "hint": "牛油果，名词"
+        },
+        {
+          "en": "Mash the avocados with a fork.",
+          "zh": "用叉子把牛油果压成泥。",
+          "target": "avocados",
+          "hint": "牛油果，复数"
+        }
+      ],
+      "usage": "复数直接加 s，写作 avocados。",
+      "phrases": [
+        {
+          "text": "avocado toast",
+          "zh": "牛油果吐司"
+        },
+        {
+          "text": "mashed avocado",
+          "zh": "牛油果泥"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I bought two avocado.",
+          "correct": "I bought two avocados.",
+          "note": "常用复数直接加 s。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "美式英语常把中间的大核叫 pit。",
+      "text": "pit",
+      "zh": "果核"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "常用捣碎的牛油果调制。",
+      "text": "guacamole",
+      "zh": "牛油果酱"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "0fd1d227710d8467730e70dda9427efe438e780f4b5c6123053e2ff2be574f77",
+    "alt": "深绿粗皮牛油果前有两个纵切半果，一半带圆褐核，另一半留有凹窝。"
+  }
+}

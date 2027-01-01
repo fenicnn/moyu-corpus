@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 2,
+  "id": "olive",
+  "kind": "word",
+  "text": "olive",
+  "ipa": "/ˈɑlɪv/",
+  "forms": [
+    "olives"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "油橄榄，橄榄",
+      "en": "a small oval fruit with one hard pit, often pressed for oil",
+      "examples": [
+        {
+          "en": "This olive still has its pit.",
+          "zh": "这颗橄榄还有核。",
+          "target": "olive",
+          "hint": "油橄榄，名词"
+        },
+        {
+          "en": "He scattered black olives over the pizza.",
+          "zh": "他把黑橄榄撒在比萨上。",
+          "target": "olives",
+          "hint": "油橄榄，复数"
+        }
+      ],
+      "usage": "在西餐语境通常指油橄榄，中文的青橄榄也可能指另一种果实。",
+      "phrases": [
+        {
+          "text": "olive oil",
+          "zh": "橄榄油"
+        },
+        {
+          "text": "pitted olives",
+          "zh": "去核橄榄"
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "level": "extended",
+      "pos": "adj",
+      "zh": "橄榄色",
+      "en": "dark yellowish green",
+      "examples": [
+        {
+          "en": "She picked an olive jacket.",
+          "zh": "她选了一件橄榄色夹克。",
+          "target": "olive",
+          "hint": "橄榄色，形容词"
+        }
+      ],
+      "usage": "也常说 olive green。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "pitted olives 是已经去核的橄榄。",
+      "text": "pit",
+      "zh": "果核"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "offer an olive branch 可比喻主动示好。",
+      "text": "olive branch",
+      "zh": "橄榄枝"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "5ca61c536135fab1de4c720f9b1f7939acd2128c999042a784b649b80df1ed9f",
+    "alt": "银绿色细长叶片旁有几颗椭圆绿橄榄，纵切半果露出带纹理的硬核。"
+  }
+}

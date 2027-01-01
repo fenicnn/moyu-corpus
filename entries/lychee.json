@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "lychee",
+  "kind": "word",
+  "text": "lychee",
+  "ipa": "/ˈlitʃi/",
+  "forms": [
+    "lychees"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "荔枝",
+      "en": "a small fruit with rough reddish skin, juicy white flesh and one seed",
+      "examples": [
+        {
+          "en": "I peeled a lychee for my sister.",
+          "zh": "我剥了一颗荔枝给妹妹。",
+          "target": "lychee",
+          "hint": "荔枝，名词"
+        },
+        {
+          "en": "The lychees were sweet and juicy.",
+          "zh": "这些荔枝又甜又多汁。",
+          "target": "lychees",
+          "hint": "荔枝，复数"
+        }
+      ],
+      "usage": "也可见拼写 litchi，食用前剥壳可说 peel a lychee。",
+      "phrases": [
+        {
+          "text": "fresh lychees",
+          "zh": "鲜荔枝"
+        },
+        {
+          "text": "lychee juice",
+          "zh": "荔枝汁"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "龙眼外壳较光滑，常呈黄褐色。",
+      "text": "longan",
+      "zh": "龙眼，桂圆",
+      "entryId": "longan",
+      "ipa": "/ˈlɔŋɡən/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "红毛丹外皮有明显的长软毛。",
+      "text": "rambutan",
+      "zh": "红毛丹",
+      "entryId": "rambutan",
+      "ipa": "/ræmˈbutən/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "9150488862313982080291f6a2830126df4d0474a8c8ffd2d2f3cd3d18a6a69b",
+    "alt": "红色荔枝外壳有细密突起，剥开的果实露出半透明白肉与褐色长核。"
+  }
+}

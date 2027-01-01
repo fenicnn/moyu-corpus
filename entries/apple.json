@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "apple",
+  "kind": "word",
+  "text": "apple",
+  "ipa": "/ˈæpəl/",
+  "forms": [
+    "apples"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "苹果",
+      "en": "a round fruit with crisp flesh and a small core",
+      "examples": [
+        {
+          "en": "I put an apple in my lunch box.",
+          "zh": "我在午餐盒里放了个苹果。",
+          "target": "apple",
+          "hint": "苹果，名词"
+        },
+        {
+          "en": "We picked apples after school.",
+          "zh": "放学后我们去摘了苹果。",
+          "target": "apples",
+          "hint": "苹果，复数"
+        }
+      ],
+      "usage": "说一整个用 an apple，切片用 a slice of apple。",
+      "phrases": [
+        {
+          "text": "apple core",
+          "zh": "苹果核"
+        },
+        {
+          "text": "apple pie",
+          "zh": "苹果派"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I ate a apple.",
+          "correct": "I ate an apple.",
+          "note": "apple 以元音音素开头，用 an。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "梨通常上窄下宽，苹果多近圆形。",
+      "text": "pear",
+      "zh": "梨",
+      "entryId": "pear",
+      "ipa": "/pɛr/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "切掉果心可用 remove the core。",
+      "text": "core",
+      "zh": "果心"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "65bef55f5e52b73505af6a632f0536ae8d401d1dd3af70753e59fa26849d91b6",
+    "alt": "带短梗的红苹果旁立着半个纵切苹果，浅黄果肉中央有两颗褐色籽。"
+  }
+}

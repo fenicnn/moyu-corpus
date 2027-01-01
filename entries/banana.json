@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "banana",
+  "kind": "word",
+  "text": "banana",
+  "ipa": "/bəˈnænə/",
+  "forms": [
+    "bananas"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "香蕉",
+      "en": "a long curved fruit with soft flesh under a thick peel",
+      "examples": [
+        {
+          "en": "Peel the banana first.",
+          "zh": "先剥香蕉皮。",
+          "target": "banana",
+          "hint": "香蕉，名词"
+        },
+        {
+          "en": "These bananas are still green.",
+          "zh": "这些香蕉还是青的。",
+          "target": "bananas",
+          "hint": "香蕉，复数"
+        }
+      ],
+      "usage": "一根用 a banana，一把用 a bunch。",
+      "phrases": [
+        {
+          "text": "a bunch of bananas",
+          "zh": "一把香蕉"
+        },
+        {
+          "text": "banana peel",
+          "zh": "香蕉皮"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I bought three banana.",
+          "correct": "I bought three bananas.",
+          "note": "数三根香蕉时用复数。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "peel 是剥香蕉皮的动作，也能指果皮。",
+      "text": "peel",
+      "zh": "剥皮",
+      "entryId": "peel",
+      "ipa": "/pil/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "常用于烹调，买来直接剥吃的甜香蕉多叫 banana。",
+      "text": "plantain",
+      "zh": "大蕉"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "da33ffa5194fa827978e943d5f12ae2a4692424d41dc141e5e7c074ab35d50ed",
+    "alt": "一根完整的弯香蕉前放着一根黄皮向外翻开的香蕉，露出乳白果肉。"
+  }
+}

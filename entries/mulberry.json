@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "mulberry",
+  "kind": "word",
+  "text": "mulberry",
+  "ipa": "/ˈmʌlˌbɛri/",
+  "forms": [
+    "mulberries"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "桑葚",
+      "en": "a soft fruit made up of small parts that grows on a tree",
+      "examples": [
+        {
+          "en": "A mulberry dropped onto the path.",
+          "zh": "一颗桑葚落在小路上。",
+          "target": "mulberry",
+          "hint": "桑葚，名词"
+        },
+        {
+          "en": "We spread a sheet under the tree to catch mulberries.",
+          "zh": "我们在树下铺了块布接桑葚。",
+          "target": "mulberries",
+          "hint": "桑葚，复数"
+        }
+      ],
+      "usage": "果实和树都可叫 mulberry，加 tree 能明确指树。",
+      "phrases": [
+        {
+          "text": "mulberry tree",
+          "zh": "桑树"
+        },
+        {
+          "text": "mulberry leaves",
+          "zh": "桑叶"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "桑葚长在树上，黑莓长在灌木状的枝条上。",
+      "text": "blackberry",
+      "zh": "黑莓",
+      "entryId": "blackberry",
+      "ipa": "/ˈblækˌbɛri/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "覆盆子采下时常留下中空的果心，桑葚一般呈长条。",
+      "text": "raspberry",
+      "zh": "覆盆子，树莓",
+      "entryId": "raspberry",
+      "ipa": "/ˈræzˌbɛri/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "4346c838230e0d24c9a15fec0af2d316611da96c02e89de4818cb80f08307979",
+    "alt": "一深紫一暗红的两颗长条形桑葚带细梗，表面由细小颗粒聚成。"
+  }
+}

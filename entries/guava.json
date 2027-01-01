@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "guava",
+  "kind": "word",
+  "text": "guava",
+  "ipa": "/ˈɡwɑvə/",
+  "forms": [
+    "guavas"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "番石榴，芭乐",
+      "en": "a tropical fruit with fragrant pink or white flesh and many small seeds",
+      "examples": [
+        {
+          "en": "This guava is pink inside.",
+          "zh": "这个番石榴里面是粉色的。",
+          "target": "guava",
+          "hint": "番石榴，名词"
+        },
+        {
+          "en": "We sliced the guavas for lunch.",
+          "zh": "我们把番石榴切片配午餐。",
+          "target": "guavas",
+          "hint": "番石榴，复数"
+        }
+      ],
+      "usage": "番石榴也叫芭乐，可用 pink guava 指粉肉品种。",
+      "phrases": [
+        {
+          "text": "guava juice",
+          "zh": "番石榴汁"
+        },
+        {
+          "text": "pink guava",
+          "zh": "红心番石榴"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "中文都带石榴，英文中石榴是 pomegranate。",
+      "text": "pomegranate",
+      "zh": "石榴",
+      "entryId": "pomegranate",
+      "ipa": "/ˈpɑməˌɡrænɪt/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "番石榴果心通常有很多细小硬籽。",
+      "text": "seed",
+      "zh": "籽"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "cee1eb7f5b78cc3931bff0bb7ca186aff0f2c477263f1f4320633e3552e7dbd0",
+    "alt": "浅绿皮番石榴旁是半个红心番石榴，粉红果肉中间聚着浅色小籽。"
+  }
+}

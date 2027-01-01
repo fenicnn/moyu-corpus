@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "lemon",
+  "kind": "word",
+  "text": "lemon",
+  "ipa": "/ˈlɛmən/",
+  "forms": [
+    "lemons"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "柠檬",
+      "en": "a sour citrus fruit usually yellow when ripe",
+      "examples": [
+        {
+          "en": "Cut the lemon into wedges.",
+          "zh": "把柠檬切成楔形小块。",
+          "target": "lemon",
+          "hint": "柠檬，名词"
+        },
+        {
+          "en": "We need three lemons for the pie.",
+          "zh": "做这个派需要三个柠檬。",
+          "target": "lemons",
+          "hint": "柠檬，复数"
+        }
+      ],
+      "usage": "slice 是薄片，wedge 是带皮的楔形块。",
+      "phrases": [
+        {
+          "text": "lemon zest",
+          "zh": "柠檬皮屑"
+        },
+        {
+          "text": "a slice of lemon",
+          "zh": "一片柠檬"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Cut it into two lemon slice.",
+          "correct": "Cut it into two lemon slices.",
+          "note": "数柠檬片时把 slice 变复数。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "青柠常见为绿色且偏圆，二者并非同一种果实的不同成熟阶段。",
+      "text": "lime",
+      "zh": "青柠",
+      "entryId": "lime",
+      "ipa": "/laɪm/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "在美国常指用柠檬汁、水和糖调成的饮料。",
+      "text": "lemonade",
+      "zh": "柠檬饮料"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "72a21610bc9887b570689157fd1316a95589acdc43bf8598a2fd321bfad1c150",
+    "alt": "两端略尖的黄柠檬旁是半个柠檬和一块浅黄色切片。"
+  }
+}

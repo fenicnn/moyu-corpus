@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "sugar-apple",
+  "kind": "phrase",
+  "text": "sugar apple",
+  "ipa": "/ˈʃʊɡɚ ˌæpəl/",
+  "forms": [
+    "sugar apples"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "番荔枝，释迦果",
+      "en": "a green knobby fruit with sweet creamy flesh and dark seeds",
+      "examples": [
+        {
+          "en": "The sugar apple felt soft in my hand.",
+          "zh": "这个番荔枝拿在手上感觉很软。",
+          "target": "sugar apple",
+          "hint": "番荔枝，名词"
+        },
+        {
+          "en": "We bought sugar apples from a roadside stall.",
+          "zh": "我们在路边摊买了番荔枝。",
+          "target": "sugar apples",
+          "hint": "番荔枝，复数"
+        }
+      ],
+      "usage": "两个词连用是水果名称，要表达甜苹果可说 a sweet apple。",
+      "phrases": [
+        {
+          "text": "ripe sugar apple",
+          "zh": "成熟的番荔枝"
+        },
+        {
+          "text": "sugar apple pulp",
+          "zh": "番荔枝果肉"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "番荔枝外表有明显的鳞块，普通苹果表面光滑。",
+      "text": "apple",
+      "zh": "苹果",
+      "entryId": "apple",
+      "ipa": "/ˈæpəl/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "两者中文名都含荔枝，但外皮和内部构造不同。",
+      "text": "lychee",
+      "zh": "荔枝",
+      "entryId": "lychee",
+      "ipa": "/ˈlitʃi/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "720c60a6adb64fad2645629117319e548cd4711327fd64c94e0295e59496386c",
+    "alt": "浅绿色番荔枝外皮呈圆凸鳞块状，掰开的果实中有乳白果肉和亮黑色籽。"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "id": "kiwi",
+  "kind": "word",
+  "text": "kiwi",
+  "ipa": "/ˈkiwi/",
+  "forms": [
+    "kiwis"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "猕猴桃，奇异果",
+      "en": "a small fruit with thin skin and tiny black seeds around a pale center",
+      "examples": [
+        {
+          "en": "Peel the kiwi before slicing it.",
+          "zh": "把猕猴桃削皮再切片。",
+          "target": "kiwi",
+          "hint": "猕猴桃，名词"
+        },
+        {
+          "en": "I added two kiwis to the salad.",
+          "zh": "我在沙拉里加了两个猕猴桃。",
+          "target": "kiwis",
+          "hint": "猕猴桃，复数"
+        }
+      ],
+      "usage": "明确指水果时可用 kiwifruit，尤其在新西兰语境。",
+      "phrases": [
+        {
+          "text": "golden kiwi",
+          "zh": "金果猕猴桃"
+        },
+        {
+          "text": "kiwi slices",
+          "zh": "猕猴桃片"
+        }
+      ]
+    },
+    {
+      "id": "bird",
+      "level": "core",
+      "pos": "n",
+      "zh": "几维鸟",
+      "en": "a flightless bird from New Zealand with a long slender bill",
+      "examples": [
+        {
+          "en": "The kiwi searched for insects at night.",
+          "zh": "几维鸟在夜间寻找昆虫。",
+          "target": "kiwi",
+          "hint": "几维鸟，名词"
+        },
+        {
+          "en": "A kiwi cannot fly.",
+          "zh": "几维鸟不会飞。",
+          "target": "kiwi",
+          "hint": "几维鸟，名词"
+        }
+      ],
+      "usage": "常用 a kiwi 或 a kiwi bird。"
+    },
+    {
+      "id": "person",
+      "level": "extended",
+      "pos": "n",
+      "zh": "新西兰人（非正式）",
+      "en": "an informal name for a person from New Zealand",
+      "examples": [
+        {
+          "en": "My neighbor is a Kiwi from Auckland.",
+          "zh": "我的邻居是来自奥克兰的新西兰人。",
+          "target": "Kiwi",
+          "hint": "新西兰人，名词单数，首字母大写"
+        }
+      ],
+      "usage": "指人通常首字母大写，写作 Kiwi。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "synonym",
+      "senseId": "fruit",
+      "note": "这个名称能排除鸟类义。",
+      "text": "kiwifruit",
+      "zh": "猕猴桃"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "两者切开都有黑籽，分布方式不同。",
+      "text": "dragon fruit",
+      "zh": "火龙果",
+      "entryId": "dragon-fruit",
+      "ipa": "/ˈdræɡən ˌfrut/"
+    }
+  ],
+  "visual": "A",
+  "reason": "用分区呈现水果和其他常见义项，避免仅凭水果猜义。",
+  "mainImage": {
+    "sha256": "709fe074cbc797b91279996062614eb4e6b594ddc2a95191ac9e4d2b75fc1b0c",
+    "alt": "左侧是棕色绒皮猕猴桃和带黑籽的绿色横切面，右侧是长细喙的褐色几维鸟。"
+  }
+}

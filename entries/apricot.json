@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "apricot",
+  "kind": "word",
+  "text": "apricot",
+  "ipa": "/ˈæprɪˌkɑt/",
+  "forms": [
+    "apricots"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "杏",
+      "en": "a small orange fruit with a large flat stone",
+      "examples": [
+        {
+          "en": "I split the apricot in half.",
+          "zh": "我把杏掰成两半。",
+          "target": "apricot",
+          "hint": "杏，名词"
+        },
+        {
+          "en": "The apricots ripened in June.",
+          "zh": "杏在六月成熟了。",
+          "target": "apricots",
+          "hint": "杏，复数"
+        }
+      ],
+      "usage": "杏干通常用复数 dried apricots，杏酱用 apricot jam。",
+      "phrases": [
+        {
+          "text": "dried apricots",
+          "zh": "杏干"
+        },
+        {
+          "text": "apricot jam",
+          "zh": "杏酱"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "杏通常比桃小，橙黄色更均匀。",
+      "text": "peach",
+      "zh": "桃子",
+      "entryId": "peach",
+      "ipa": "/pitʃ/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "油桃表皮通常比杏更光滑。",
+      "text": "nectarine",
+      "zh": "油桃",
+      "entryId": "nectarine",
+      "ipa": "/ˈnɛktəˌrin/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "22edcb7bb6da934ad073d19bfacf3fcea5809bcc9bbf5dddafa299c4057d458f",
+    "alt": "橙黄色的杏旁放着半个杏，果肉中央嵌着浅褐色硬核。"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "papaya",
+  "kind": "word",
+  "text": "papaya",
+  "ipa": "/pəˈpaɪə/",
+  "forms": [
+    "papayas"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "木瓜，番木瓜",
+      "en": "a tropical fruit with soft orange flesh and many black seeds",
+      "examples": [
+        {
+          "en": "Scoop the seeds out of the papaya.",
+          "zh": "把木瓜籽挖出来。",
+          "target": "papaya",
+          "hint": "木瓜，名词"
+        },
+        {
+          "en": "The papayas turned yellow on the tree.",
+          "zh": "树上的木瓜变黄了。",
+          "target": "papayas",
+          "hint": "木瓜，复数"
+        }
+      ],
+      "usage": "green papaya 常指没有熟透的青木瓜。",
+      "phrases": [
+        {
+          "text": "green papaya salad",
+          "zh": "青木瓜沙拉"
+        },
+        {
+          "text": "ripe papaya",
+          "zh": "熟木瓜"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "芒果中间是大扁核，木瓜通常有装满黑籽的长腔。",
+      "text": "mango",
+      "zh": "芒果",
+      "entryId": "mango",
+      "ipa": "/ˈmæŋɡoʊ/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "scoop out the seeds 表示把籽挖出来。",
+      "text": "seed",
+      "zh": "籽"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "16a0697e2738aef509f6e963e989905a27f744898732cdcabe94f3be8b582cd9",
+    "alt": "黄绿色木瓜纵切后露出橙色果肉，中央长腔内聚集着黑色圆籽。"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "muskmelon",
+  "kind": "word",
+  "text": "muskmelon",
+  "ipa": "/ˈmʌskˌmɛlən/",
+  "forms": [
+    "muskmelons"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "甜瓜，香瓜",
+      "en": "a melon often known for its sweet smell",
+      "examples": [
+        {
+          "en": "The scent of a ripe muskmelon filled the kitchen.",
+          "zh": "熟香瓜的香气飘满了厨房。",
+          "target": "muskmelon",
+          "hint": "甜瓜，名词"
+        },
+        {
+          "en": "My uncle grows muskmelons in his garden.",
+          "zh": "我叔叔在园子里种香瓜。",
+          "target": "muskmelons",
+          "hint": "甜瓜，复数"
+        }
+      ],
+      "usage": "在美国一些地方与 cantaloupe 混用，广义可指多种甜瓜。",
+      "phrases": [
+        {
+          "text": "ripe muskmelon",
+          "zh": "成熟的香瓜"
+        },
+        {
+          "text": "muskmelon seeds",
+          "zh": "甜瓜籽"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "两个名称可能指同一种瓜，区别要结合地区和品种。",
+      "text": "cantaloupe",
+      "zh": "网纹甜瓜，橙肉甜瓜",
+      "entryId": "cantaloupe",
+      "ipa": "/ˈkæntəˌloʊp/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "melon 覆盖范围更广。",
+      "text": "melon",
+      "zh": "瓜，甜瓜",
+      "entryId": "melon",
+      "ipa": "/ˈmɛlən/"
+    }
+  ],
+  "visual": "S",
+  "reason": "展示一种典型外观，名称范围有重叠，需结合用法辨析。",
+  "mainImage": {
+    "sha256": "3d0b0ac162c343dab17a3bfdb3082d58c00c070340680f4a7941c81443e11f22",
+    "alt": "绿皮香瓜带纵沟和细网纹，切开的半瓜露出橙黄色果肉和瓜籽。"
+  }
+}

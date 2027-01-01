@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "grape",
+  "kind": "word",
+  "text": "grape",
+  "ipa": "/ɡreɪp/",
+  "forms": [
+    "grapes"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "葡萄",
+      "en": "a small juicy fruit that grows in bunches on a vine",
+      "examples": [
+        {
+          "en": "A grape rolled under the table.",
+          "zh": "一颗葡萄滚到了桌下。",
+          "target": "grape",
+          "hint": "葡萄，名词"
+        },
+        {
+          "en": "Do you prefer green or red grapes?",
+          "zh": "你更喜欢青葡萄还是红葡萄？",
+          "target": "grapes",
+          "hint": "葡萄，复数"
+        }
+      ],
+      "usage": "一颗用 a grape，一串用 a bunch of grapes。",
+      "phrases": [
+        {
+          "text": "seedless grapes",
+          "zh": "无籽葡萄"
+        },
+        {
+          "text": "a bunch of grapes",
+          "zh": "一串葡萄"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I ate a bunch of grape.",
+          "correct": "I ate a bunch of grapes.",
+          "note": "一串中有多颗，of 后用复数。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "名字里有 grape，实际是柑橘类水果。",
+      "text": "grapefruit",
+      "zh": "西柚，葡萄柚",
+      "entryId": "grapefruit",
+      "ipa": "/ˈɡreɪpˌfrut/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "是葡萄晒干或烘干后的名称。",
+      "text": "raisin",
+      "zh": "葡萄干"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "76f3a281814e1a1dcd75541dddca847ce3a215ee233ce9c84ec41e26ad58d05b",
+    "alt": "一串紫红葡萄连着绿色枝梗，前方半颗露出半透明的浅绿色果肉。"
+  }
+}

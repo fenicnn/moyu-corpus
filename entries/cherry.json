@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 2,
+  "id": "cherry",
+  "kind": "word",
+  "text": "cherry",
+  "ipa": "/ˈtʃɛri/",
+  "forms": [
+    "cherries"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "樱桃",
+      "en": "a small round fruit with a slender stem and one hard pit",
+      "examples": [
+        {
+          "en": "There was a cherry on top of my sundae.",
+          "zh": "我的圣代顶上有一颗樱桃。",
+          "target": "cherry",
+          "hint": "樱桃，名词"
+        },
+        {
+          "en": "Remove the pits from the cherries.",
+          "zh": "把樱桃去核。",
+          "target": "cherries",
+          "hint": "樱桃，复数"
+        }
+      ],
+      "usage": "车厘子在英语里也叫 cherry，可用 sweet cherry 强调甜樱桃。",
+      "phrases": [
+        {
+          "text": "cherry blossom",
+          "zh": "樱花"
+        },
+        {
+          "text": "cherry pie",
+          "zh": "樱桃派"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I bought six cherrys.",
+          "correct": "I bought six cherries.",
+          "note": "复数写作 cherries。"
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "level": "extended",
+      "pos": "adj",
+      "zh": "樱桃红的",
+      "en": "a rich shade of red",
+      "examples": [
+        {
+          "en": "The door was painted cherry red.",
+          "zh": "门被漆成了樱桃红。",
+          "target": "cherry",
+          "hint": "樱桃红的，形容词"
+        }
+      ],
+      "usage": "常与 red 连用。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "李子一般更大，樱桃的长细果梗更显眼。",
+      "text": "plum",
+      "zh": "李子",
+      "entryId": "plum",
+      "ipa": "/plʌm/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "美式英语里 pit a cherry 表示给樱桃去核。",
+      "text": "pit",
+      "zh": "果核"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "0855776b89539a9d896ba3b917491bc8563c57bbb8e0c2a795b81bde7e2800b7",
+    "alt": "两颗暗红樱桃的细长果梗相连，前方半颗樱桃露出果核。"
+  }
+}

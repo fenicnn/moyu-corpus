@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "hawthorn",
+  "kind": "word",
+  "text": "hawthorn",
+  "ipa": "/ˈhɔˌθɔrn/",
+  "forms": [
+    "hawthorns"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "山楂树，山楂",
+      "en": "a thorny shrub or tree with small fruits, also used in names for its fruit",
+      "examples": [
+        {
+          "en": "A hawthorn grows beside the gate.",
+          "zh": "门边长着一棵山楂树。",
+          "target": "hawthorn",
+          "hint": "山楂树，名词"
+        },
+        {
+          "en": "The vendor threaded hawthorn berries onto a stick.",
+          "zh": "摊主把山楂果串到竹签上。",
+          "target": "hawthorn",
+          "hint": "山楂树，名词"
+        }
+      ],
+      "usage": "单独使用多指树或灌木，具体说山楂果常用 hawthorn berries。",
+      "phrases": [
+        {
+          "text": "hawthorn berries",
+          "zh": "山楂果"
+        },
+        {
+          "text": "hawthorn tea",
+          "zh": "山楂茶"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "山楂果形似小苹果，可用 berries 明确是在谈果实。",
+      "text": "apple",
+      "zh": "苹果",
+      "entryId": "apple",
+      "ipa": "/ˈæpəl/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "hawthorn berries 是日常对山楂果的叫法。",
+      "text": "berry",
+      "zh": "浆果"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "7c50b6c01a21f64f971f344a356ad8b16bd6b1390e1123a068d50fb76c700ad0",
+    "alt": "带裂叶的短枝上有一簇带白点的红山楂，前方切开的山楂露出浅色果肉和硬核。"
+  }
+}

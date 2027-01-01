@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "pomegranate",
+  "kind": "word",
+  "text": "pomegranate",
+  "ipa": "/ˈpɑməˌɡrænɪt/",
+  "forms": [
+    "pomegranates"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "石榴",
+      "en": "a round thick-skinned fruit filled with juicy red seeds",
+      "examples": [
+        {
+          "en": "We broke the pomegranate open.",
+          "zh": "我们掰开了石榴。",
+          "target": "pomegranate",
+          "hint": "石榴，名词"
+        },
+        {
+          "en": "She grows pomegranates in her yard.",
+          "zh": "她在院子里种石榴。",
+          "target": "pomegranates",
+          "hint": "石榴，复数"
+        }
+      ],
+      "usage": "日常说籽粒常用 seeds，描述带肉质外层的籽也可用 arils。",
+      "phrases": [
+        {
+          "text": "pomegranate seeds",
+          "zh": "石榴籽"
+        },
+        {
+          "text": "pomegranate juice",
+          "zh": "石榴汁"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "可用 sprinkle the seeds over a salad 表示把籽撒在沙拉上。",
+      "text": "seed",
+      "zh": "种子"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "中文名番石榴和石榴不同，切面也很不一样。",
+      "text": "guava",
+      "zh": "番石榴，芭乐",
+      "entryId": "guava",
+      "ipa": "/ˈɡwɑvə/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "daadc3a0562f508d9471fae01fb5c00848b65a6c8ca01e4421de60b5e2e4c0e2",
+    "alt": "红石榴顶端有冠状花萼，剖开的半果中白色薄膜分隔着红色籽粒。"
+  }
+}

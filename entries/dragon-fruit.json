@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "dragon-fruit",
+  "kind": "phrase",
+  "text": "dragon fruit",
+  "ipa": "/ˈdræɡən ˌfrut/",
+  "forms": [
+    "dragon fruits"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "火龙果",
+      "en": "a tropical fruit with a scaly-looking skin and tiny black seeds throughout the flesh",
+      "examples": [
+        {
+          "en": "I cut the dragon fruit lengthwise.",
+          "zh": "我把火龙果纵向切开。",
+          "target": "dragon fruit",
+          "hint": "火龙果，名词"
+        },
+        {
+          "en": "This dragon fruit has white flesh.",
+          "zh": "这个火龙果是白心的。",
+          "target": "dragon fruit",
+          "hint": "火龙果，名词"
+        }
+      ],
+      "usage": "要准确说红心可用 red-fleshed dragon fruit，避免只指红色果皮。",
+      "phrases": [
+        {
+          "text": "red dragon fruit",
+          "zh": "红心火龙果"
+        },
+        {
+          "text": "white-fleshed dragon fruit",
+          "zh": "白心火龙果"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I bought two dragons fruit.",
+          "correct": "I bought two dragon fruits.",
+          "note": "复合名词通常在中心词 fruit 上标复数。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "猕猴桃的籽围绕果心排列，火龙果的黑籽散布在果肉中。",
+      "text": "kiwi",
+      "zh": "猕猴桃，奇异果",
+      "entryId": "kiwi",
+      "ipa": "/ˈkiwi/"
+    },
+    {
+      "type": "synonym",
+      "senseId": "fruit",
+      "note": "菜单或商品包装上也能见到这个名称。",
+      "text": "pitaya",
+      "zh": "火龙果"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "764f3a3f26b8ae0d32fcace089512f97a5bf060c9c9b3833d787d05d2dc9fd5b",
+    "alt": "玫红色火龙果外皮带绿色鳞片，纵切面为散布黑籽的白色果肉。"
+  }
+}

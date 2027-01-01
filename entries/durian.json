@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "durian",
+  "kind": "word",
+  "text": "durian",
+  "ipa": "/ˈdʊriən/",
+  "forms": [
+    "durians"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "榴莲",
+      "en": "a large spiny fruit with a powerful smell and creamy flesh",
+      "examples": [
+        {
+          "en": "We opened a durian on the balcony.",
+          "zh": "我们在阳台上开了一个榴莲。",
+          "target": "durian",
+          "hint": "榴莲，名词"
+        },
+        {
+          "en": "The smell of durian filled the room.",
+          "zh": "屋里满是榴莲的气味。",
+          "target": "durian",
+          "hint": "榴莲，名词"
+        }
+      ],
+      "usage": "表示一整个用 a durian，谈气味或口味时常直接用 durian。",
+      "phrases": [
+        {
+          "text": "durian flesh",
+          "zh": "榴莲果肉"
+        },
+        {
+          "text": "durian ice cream",
+          "zh": "榴莲冰淇淋"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "菠萝蜜表皮突起更密更钝，内部有很多独立果包。",
+      "text": "jackfruit",
+      "zh": "菠萝蜜",
+      "entryId": "jackfruit",
+      "ipa": "/ˈdʒækˌfrut/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "指外壳上坚硬突出的尖刺。",
+      "text": "spike",
+      "zh": "尖刺"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "dbe9b4714cd6acfdba80961fd4da8596b0a43c8344f588d0d17fb6ff9967c752",
+    "alt": "黄绿色榴莲外壳长着粗尖刺，打开的果壳里有几瓣奶黄色果肉。"
+  }
+}

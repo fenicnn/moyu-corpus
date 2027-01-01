@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "quince",
+  "kind": "word",
+  "text": "quince",
+  "ipa": "/kwɪns/",
+  "forms": [
+    "quinces"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "榅桲",
+      "en": "a firm fragrant yellow fruit usually cooked before eating",
+      "examples": [
+        {
+          "en": "I cooked the quince until it softened.",
+          "zh": "我把榅桲煮到变软。",
+          "target": "quince",
+          "hint": "榅桲，名词"
+        },
+        {
+          "en": "The quinces gave the kitchen a sweet scent.",
+          "zh": "榅桲让厨房里满是甜香。",
+          "target": "quinces",
+          "hint": "榅桲，复数"
+        }
+      ],
+      "usage": "复数 quinces，常在果酱和烘焙食谱中见到。",
+      "phrases": [
+        {
+          "text": "quince jelly",
+          "zh": "榅桲果冻酱"
+        },
+        {
+          "text": "quince paste",
+          "zh": "榅桲果膏"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "外形近似梨，榅桲果肉通常更硬，常煮熟食用。",
+      "text": "pear",
+      "zh": "梨",
+      "entryId": "pear",
+      "ipa": "/pɛr/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "两者都能做果酱，榅桲通常更硬、更涩。",
+      "text": "apple",
+      "zh": "苹果",
+      "entryId": "apple",
+      "ipa": "/ˈæpəl/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "3c2dd9767e2b88eeca6ab81eed2dddc0e596671eeae50957d19ba21a41368aa8",
+    "alt": "黄色榅桲表面起伏不平，切开的半果中央有星形排列的褐色籽室。"
+  }
+}

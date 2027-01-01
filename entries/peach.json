@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "id": "peach",
+  "kind": "word",
+  "text": "peach",
+  "ipa": "/pitʃ/",
+  "forms": [
+    "peaches"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "桃子",
+      "en": "a juicy fruit with fuzzy skin and a large hard pit",
+      "examples": [
+        {
+          "en": "Juice ran down my hand as I bit into the peach.",
+          "zh": "我咬桃子时，果汁顺着手流下来。",
+          "target": "peach",
+          "hint": "桃子，名词"
+        },
+        {
+          "en": "The peaches smell sweet.",
+          "zh": "这些桃子闻起来很香。",
+          "target": "peaches",
+          "hint": "桃子，复数"
+        }
+      ],
+      "usage": "复数加 es，果核在美式英语中常叫 pit。",
+      "phrases": [
+        {
+          "text": "peach pit",
+          "zh": "桃核"
+        },
+        {
+          "text": "a juicy peach",
+          "zh": "一个多汁的桃子"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "We picked two peachs.",
+          "correct": "We picked two peaches.",
+          "note": "以 ch 音结尾，复数加 es。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "油桃表皮光滑，普通桃子表面有细绒毛。",
+      "text": "nectarine",
+      "zh": "油桃",
+      "entryId": "nectarine",
+      "ipa": "/ˈnɛktəˌrin/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "杏的体积常比桃子小，果肉也常偏橙。",
+      "text": "apricot",
+      "zh": "杏",
+      "entryId": "apricot",
+      "ipa": "/ˈæprɪˌkɑt/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "e0a28da1e26b41feca6680462bd3d9afd41ccd5a4c40ace2744c17dd7eb817ee",
+    "alt": "粉黄色桃子表面有细绒毛，半个桃子露出带沟纹的硬核。"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 2,
+  "id": "date",
+  "kind": "word",
+  "text": "date",
+  "ipa": "/deɪt/",
+  "forms": [
+    "dates",
+    "dated",
+    "dating"
+  ],
+  "senses": [
+    {
+      "id": "calendar",
+      "level": "core",
+      "pos": "n",
+      "zh": "日期",
+      "en": "a particular day identified on a calendar",
+      "examples": [
+        {
+          "en": "What is the date today?",
+          "zh": "今天是几号？",
+          "target": "date",
+          "hint": "日期，名词"
+        },
+        {
+          "en": "Please check the date on the ticket.",
+          "zh": "请核对票上的日期。",
+          "target": "date",
+          "hint": "日期，名词"
+        }
+      ],
+      "usage": "问日期用 What’s the date?，问星期几常用 What day is it?",
+      "phrases": [
+        {
+          "text": "due date",
+          "zh": "截止日期，预产期"
+        },
+        {
+          "text": "set a date",
+          "zh": "定下日期"
+        }
+      ]
+    },
+    {
+      "id": "romance",
+      "level": "core",
+      "pos": "n",
+      "zh": "约会（通常指恋爱约会）",
+      "en": "a planned meeting with someone you are romantically interested in",
+      "examples": [
+        {
+          "en": "They went on a date after work.",
+          "zh": "他们下班后去约会了。",
+          "target": "date",
+          "hint": "约会（通常指恋爱约会），名词"
+        },
+        {
+          "en": "Our first date was at a café.",
+          "zh": "我们第一次约会是在一家咖啡馆。",
+          "target": "date",
+          "hint": "约会（通常指恋爱约会），名词"
+        }
+      ],
+      "usage": "说与某人约会常用 go on a date with someone。",
+      "phrases": [
+        {
+          "text": "blind date",
+          "zh": "相亲，初次见面的约会"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "We went on date last night.",
+          "correct": "We went on a date last night.",
+          "note": "去约会用 go on a date。"
+        }
+      ]
+    },
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "椰枣，海枣",
+      "en": "a sweet oval fruit that grows on a palm and contains one long pit",
+      "examples": [
+        {
+          "en": "I removed the pit from the date.",
+          "zh": "我把椰枣的核取出来了。",
+          "target": "date",
+          "hint": "椰枣，名词"
+        },
+        {
+          "en": "She stuffed the dates with almonds.",
+          "zh": "她把杏仁塞进了椰枣里。",
+          "target": "dates",
+          "hint": "椰枣，复数"
+        }
+      ],
+      "usage": "谈食物时常用复数 dates，去核椰枣叫 pitted dates。",
+      "phrases": [
+        {
+          "text": "date palm",
+          "zh": "海枣树"
+        },
+        {
+          "text": "pitted dates",
+          "zh": "去核椰枣"
+        }
+      ]
+    },
+    {
+      "id": "dating",
+      "level": "extended",
+      "pos": "v",
+      "zh": "与……交往",
+      "en": "to spend time with someone as a romantic partner",
+      "examples": [
+        {
+          "en": "They started to date in college.",
+          "zh": "他们大学时开始交往。",
+          "target": "date",
+          "hint": "与……交往，原形"
+        }
+      ],
+      "usage": "可直接接人，也可用 be dating 表示正在交往。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "中国枣通常说 jujube 或 Chinese date，单说 date 通常指椰枣。",
+      "text": "jujube",
+      "zh": "枣，中国枣",
+      "entryId": "jujube",
+      "ipa": "/ˈdʒuˌdʒub/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "无花果里有细小颗粒，不像椰枣有明显的长核。",
+      "text": "fig",
+      "zh": "无花果",
+      "entryId": "fig",
+      "ipa": "/fɪɡ/"
+    }
+  ],
+  "visual": "A",
+  "reason": "用分区呈现水果和其他常见义项，避免仅凭水果猜义。",
+  "mainImage": {
+    "sha256": "3b21f41fd00f06ed368bc1f2efadc6bc64411263faa6da6f8dc9e1c5a3b1cc2d",
+    "alt": "左侧是褐色椰枣、纵切面和长核，右上是手指指向月历上圈出的日期，右下是相视而笑的一对成年人。"
+  }
+}

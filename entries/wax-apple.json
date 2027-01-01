@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "wax-apple",
+  "kind": "phrase",
+  "text": "wax apple",
+  "ipa": "/ˈwæks ˌæpəl/",
+  "forms": [
+    "wax apples"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "莲雾",
+      "en": "a bell-shaped tropical fruit with glossy skin and crisp watery flesh",
+      "examples": [
+        {
+          "en": "I bit into a chilled wax apple.",
+          "zh": "我咬了一口冰镇莲雾。",
+          "target": "wax apple",
+          "hint": "莲雾，名词"
+        },
+        {
+          "en": "These wax apples are crisp and juicy.",
+          "zh": "这些莲雾清脆多汁。",
+          "target": "wax apples",
+          "hint": "莲雾，复数"
+        }
+      ],
+      "usage": "在热带水果语境中指莲雾，描述外形常用 bell-shaped。",
+      "phrases": [
+        {
+          "text": "red wax apple",
+          "zh": "红莲雾"
+        },
+        {
+          "text": "a crisp wax apple",
+          "zh": "一个清脆的莲雾"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "She picked three waxes apple.",
+          "correct": "She picked three wax apples.",
+          "note": "复数加在 apple 上。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "莲雾常呈钟形，不是给普通苹果打蜡。",
+      "text": "apple",
+      "zh": "苹果",
+      "entryId": "apple",
+      "ipa": "/ˈæpəl/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "可用于描述莲雾上窄下宽的轮廓。",
+      "text": "bell-shaped",
+      "zh": "钟形的"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "5dcd7aa8b8d6324e2413e95792bf1979bdde01d2b6c40b9e599f3b77a1d2a66d",
+    "alt": "亮红色钟形莲雾下端宽而内凹，纵切半果露出白色果肉。"
+  }
+}

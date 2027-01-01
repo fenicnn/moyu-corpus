@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "jackfruit",
+  "kind": "word",
+  "text": "jackfruit",
+  "ipa": "/ˈdʒækˌfrut/",
+  "forms": [
+    "jackfruits"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "菠萝蜜",
+      "en": "a very large fruit with a bumpy rind and many fleshy pods inside",
+      "examples": [
+        {
+          "en": "They cut open a huge jackfruit.",
+          "zh": "他们切开了一个巨大的菠萝蜜。",
+          "target": "jackfruit",
+          "hint": "菠萝蜜，名词"
+        },
+        {
+          "en": "We used young jackfruit in the curry.",
+          "zh": "我们用嫩菠萝蜜做咖喱。",
+          "target": "jackfruit",
+          "hint": "菠萝蜜，名词"
+        }
+      ],
+      "usage": "young jackfruit 在食谱中常指未熟的菠萝蜜。",
+      "phrases": [
+        {
+          "text": "ripe jackfruit",
+          "zh": "成熟的菠萝蜜"
+        },
+        {
+          "text": "young jackfruit",
+          "zh": "嫩菠萝蜜"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "榴莲是粗尖刺，菠萝蜜是密集短钝突起。",
+      "text": "durian",
+      "zh": "榴莲",
+      "entryId": "durian",
+      "ipa": "/ˈdʊriən/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "菠萝有醒目的尖叶冠，菠萝蜜没有。",
+      "text": "pineapple",
+      "zh": "菠萝，凤梨",
+      "entryId": "pineapple",
+      "ipa": "/ˈpaɪnˌæpəl/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "d22a29a7cc577cca183155d84b34a45fd555e9a34d44433b472bb575b71767c8",
+    "alt": "长椭圆菠萝蜜外皮有密集的短小突起，剖面白色纤维芯四周排列着金黄果包。"
+  }
+}

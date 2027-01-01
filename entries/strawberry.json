@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "strawberry",
+  "kind": "word",
+  "text": "strawberry",
+  "ipa": "/ˈstrɔˌbɛri/",
+  "forms": [
+    "strawberries"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "草莓",
+      "en": "a soft red fruit with tiny dots on its surface",
+      "examples": [
+        {
+          "en": "I saved the biggest strawberry for you.",
+          "zh": "我把最大的草莓留给了你。",
+          "target": "strawberry",
+          "hint": "草莓，名词"
+        },
+        {
+          "en": "We dipped strawberries in chocolate.",
+          "zh": "我们把草莓蘸了巧克力。",
+          "target": "strawberries",
+          "hint": "草莓，复数"
+        }
+      ],
+      "usage": "复数把词尾 y 换成 ies。",
+      "phrases": [
+        {
+          "text": "strawberry jam",
+          "zh": "草莓酱"
+        },
+        {
+          "text": "pick strawberries",
+          "zh": "摘草莓"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I picked two strawberrys.",
+          "correct": "I picked two strawberries.",
+          "note": "辅音字母加 y 结尾，改 y 为 ies。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "覆盆子由许多小颗粒聚成，草莓表面是细小点状结构。",
+      "text": "raspberry",
+      "zh": "覆盆子，树莓",
+      "entryId": "raspberry",
+      "ipa": "/ˈræzˌbɛri/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "日常按食用习惯归类时常把草莓叫作 berry。",
+      "text": "berry",
+      "zh": "浆果"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "d59edcaaf88abb92fd8ed2ba27f0ecb5397309c81fe3b38b8e8cd3a8ce777d23",
+    "alt": "带绿色叶萼的红草莓和半颗纵切草莓，表面布满小点，果心呈浅色。"
+  }
+}

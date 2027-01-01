@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "id": "redcurrant",
+  "kind": "word",
+  "text": "redcurrant",
+  "ipa": "/ˌrɛdˈkɝənt/",
+  "forms": [
+    "redcurrants"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "红醋栗，红加仑",
+      "en": "a small translucent red berry that grows in hanging clusters",
+      "examples": [
+        {
+          "en": "A redcurrant rolled off the tart.",
+          "zh": "一颗红醋栗从水果挞上滚下来了。",
+          "target": "redcurrant",
+          "hint": "红醋栗，名词"
+        },
+        {
+          "en": "We picked redcurrants by the bowlful.",
+          "zh": "我们摘了一碗又一碗红醋栗。",
+          "target": "redcurrants",
+          "hint": "红醋栗，复数"
+        }
+      ],
+      "usage": "也可分写为 red currant，jelly 在这里指澄清果汁熬成的果酱。",
+      "phrases": [
+        {
+          "text": "redcurrant jelly",
+          "zh": "红醋栗果冻酱"
+        },
+        {
+          "text": "a bunch of redcurrants",
+          "zh": "一串红醋栗"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "两者名称中的颜色能帮助区分成熟果实。",
+      "text": "blackcurrant",
+      "zh": "黑加仑，黑醋栗",
+      "entryId": "blackcurrant",
+      "ipa": "/ˌblækˈkɝənt/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "蔓越莓通常没有红醋栗那样透亮。",
+      "text": "cranberry",
+      "zh": "蔓越莓",
+      "entryId": "cranberry",
+      "ipa": "/ˈkrænˌbɛri/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "wordParts": [
+    "red + currant，红色的醋栗。"
+  ],
+  "mainImage": {
+    "sha256": "a165651a57a22bbf56fea38c27dd78ea7f17ac3544c5ac16bfc3c0069830fa0c",
+    "alt": "细绿枝上垂着几串半透明的鲜红色小圆果。"
+  }
+}

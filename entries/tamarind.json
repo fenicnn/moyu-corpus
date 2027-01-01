@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "tamarind",
+  "kind": "word",
+  "text": "tamarind",
+  "ipa": "/ˈtæməˌrɪnd/",
+  "forms": [
+    "tamarinds"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "罗望子，酸角",
+      "en": "a curved brown pod with tangy pulp around hard seeds",
+      "examples": [
+        {
+          "en": "I cracked open a tamarind pod.",
+          "zh": "我掰开了一荚酸角。",
+          "target": "tamarind",
+          "hint": "罗望子，名词"
+        },
+        {
+          "en": "The sauce gets its tang from tamarind.",
+          "zh": "这种酱的酸味来自罗望子。",
+          "target": "tamarind",
+          "hint": "罗望子，名词"
+        }
+      ],
+      "usage": "指调味用果肉时常直接用 tamarind，整荚用 a tamarind pod。",
+      "phrases": [
+        {
+          "text": "tamarind paste",
+          "zh": "罗望子酱"
+        },
+        {
+          "text": "tamarind pulp",
+          "zh": "罗望子果肉"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "指外部包着果肉和种子的荚，pulp 则指果肉。",
+      "text": "pod",
+      "zh": "荚"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "可用来描述酸角酱的风味。",
+      "text": "tangy",
+      "zh": "酸味浓而爽口的"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "209e222bb9adac508ee7a12ba6eb7cdf0f1f60f8dcc6c99b6af28ff43c03a9dd",
+    "alt": "浅褐色弯曲荚果表面分节，裂开的壳里可见红褐色果肉、纤维和深色籽。"
+  }
+}

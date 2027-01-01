@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 2,
+  "id": "orange",
+  "kind": "word",
+  "text": "orange",
+  "ipa": "/ˈɔrɪndʒ/",
+  "forms": [
+    "oranges"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "橙子",
+      "en": "a round citrus fruit with juicy segments and a thick peel",
+      "examples": [
+        {
+          "en": "I squeezed an orange into a glass.",
+          "zh": "我把一个橙子的汁挤进了杯子里。",
+          "target": "orange",
+          "hint": "橙子，名词"
+        },
+        {
+          "en": "These oranges have no seeds.",
+          "zh": "这些橙子没有籽。",
+          "target": "oranges",
+          "hint": "橙子，复数"
+        }
+      ],
+      "usage": "表示一个橙子用 an orange，作颜色词时可以直接修饰名词。",
+      "phrases": [
+        {
+          "text": "orange juice",
+          "zh": "橙汁"
+        },
+        {
+          "text": "orange peel",
+          "zh": "橙皮"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "She peeled a orange.",
+          "correct": "She peeled an orange.",
+          "note": "orange 以元音音素开头。"
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "level": "core",
+      "pos": "n",
+      "zh": "橙色",
+      "en": "the color between red and yellow",
+      "examples": [
+        {
+          "en": "Her favorite color is orange.",
+          "zh": "她最喜欢的颜色是橙色。",
+          "target": "orange",
+          "hint": "橙色，名词"
+        },
+        {
+          "en": "Mix red and yellow to make orange.",
+          "zh": "把红色和黄色混合调出橙色。",
+          "target": "orange",
+          "hint": "橙色，名词"
+        }
+      ],
+      "usage": "表示颜色名称时通常不加冠词。"
+    },
+    {
+      "id": "colored",
+      "level": "extended",
+      "pos": "adj",
+      "zh": "橙色的",
+      "en": "having a color between red and yellow",
+      "examples": [
+        {
+          "en": "He wore an orange jacket.",
+          "zh": "他穿了一件橙色夹克。",
+          "target": "orange",
+          "hint": "橙色的，形容词"
+        }
+      ],
+      "usage": "作形容词直接放在名词前。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "橘子往往更扁，也更容易剥皮。",
+      "text": "mandarin",
+      "zh": "橘子，柑",
+      "entryId": "mandarin",
+      "ipa": "/ˈmændərɪn/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "与甜橙相比，红橘一般较扁且容易剥。",
+      "text": "tangerine",
+      "zh": "橘子，红橘",
+      "entryId": "tangerine",
+      "ipa": "/ˌtændʒəˈrin/"
+    }
+  ],
+  "visual": "A",
+  "reason": "用分区呈现水果和其他常见义项，避免仅凭水果猜义。",
+  "mainImage": {
+    "sha256": "be3359b9659b3daf5617b8ae4c0ec83de8aea8c1f467710c3099dd4739a3b0bb",
+    "alt": "左侧为整颗橙子和橙子横切面，右侧为橙色纸卷和橙色纸张。"
+  }
+}

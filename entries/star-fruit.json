@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "star-fruit",
+  "kind": "phrase",
+  "text": "star fruit",
+  "ipa": "/ˈstɑr ˌfrut/",
+  "forms": [
+    "star fruits"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "杨桃",
+      "en": "a ridged tropical fruit whose slices look like stars",
+      "examples": [
+        {
+          "en": "Slice the star fruit across the ridges.",
+          "zh": "把杨桃横着切片。",
+          "target": "star fruit",
+          "hint": "杨桃，名词"
+        },
+        {
+          "en": "The star fruit on my plate had five points.",
+          "zh": "我盘里的杨桃片有五个尖角。",
+          "target": "star fruit",
+          "hint": "杨桃，名词"
+        }
+      ],
+      "usage": "也可写作 starfruit，横切后的形状解释了词名。",
+      "phrases": [
+        {
+          "text": "star fruit slices",
+          "zh": "杨桃片"
+        },
+        {
+          "text": "a star fruit tree",
+          "zh": "一棵杨桃树"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "synonym",
+      "senseId": "fruit",
+      "note": "同一种水果的另一个名称。",
+      "text": "carambola",
+      "zh": "杨桃"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "横切时用 slice crosswise。",
+      "text": "slice",
+      "zh": "切片",
+      "entryId": "slice",
+      "ipa": "/slaɪs/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "wordParts": [
+    "star + fruit，横切面的形状像星星。"
+  ],
+  "mainImage": {
+    "sha256": "bcd7f25d58a1c81bff22e1ce24bef80fb01685526cf225af95cbc897f73e2d80",
+    "alt": "金黄色杨桃有凸起的纵棱，前方两片横切果肉呈五角星形。"
+  }
+}

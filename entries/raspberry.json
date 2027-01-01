@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "id": "raspberry",
+  "kind": "word",
+  "text": "raspberry",
+  "ipa": "/ˈræzˌbɛri/",
+  "forms": [
+    "raspberries"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "覆盆子，树莓",
+      "en": "a soft fruit made of small juicy beads around a hollow center",
+      "examples": [
+        {
+          "en": "The raspberry crushed easily between my fingers.",
+          "zh": "那颗覆盆子在指间一捏就碎了。",
+          "target": "raspberry",
+          "hint": "覆盆子，名词"
+        },
+        {
+          "en": "We put raspberries on the cake.",
+          "zh": "我们把树莓放在蛋糕上。",
+          "target": "raspberries",
+          "hint": "覆盆子，复数"
+        }
+      ],
+      "usage": "拼写中有 p，常见读音里不单独发这个音。",
+      "phrases": [
+        {
+          "text": "raspberry sauce",
+          "zh": "覆盆子酱"
+        },
+        {
+          "text": "fresh raspberries",
+          "zh": "鲜覆盆子"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I bought fresh rasberries.",
+          "correct": "I bought fresh raspberries.",
+          "note": "读音里不明显的 p 在拼写中要保留。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "摘下的覆盆子常有空心，黑莓通常保留果托。",
+      "text": "blackberry",
+      "zh": "黑莓",
+      "entryId": "blackberry",
+      "ipa": "/ˈblækˌbɛri/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "草莓常带一顶绿萼，没有覆盆子的空心。",
+      "text": "strawberry",
+      "zh": "草莓",
+      "entryId": "strawberry",
+      "ipa": "/ˈstrɔˌbɛri/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "b7a3610077209f128e28094aa885e35e5cd1a64200497aa59c46298abc59b56c",
+    "alt": "红色覆盆子由许多饱满小颗粒聚成，前方一颗的中空果心朝外。"
+  }
+}

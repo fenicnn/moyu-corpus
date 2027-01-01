@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "id": "blackberry",
+  "kind": "word",
+  "text": "blackberry",
+  "ipa": "/ˈblækˌbɛri/",
+  "forms": [
+    "blackberries"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "黑莓",
+      "en": "a dark fruit made of small juicy beads around a soft core",
+      "examples": [
+        {
+          "en": "A ripe blackberry stained my thumb.",
+          "zh": "熟黑莓染黑了我的拇指。",
+          "target": "blackberry",
+          "hint": "黑莓，名词"
+        },
+        {
+          "en": "We picked blackberries along the trail.",
+          "zh": "我们沿小路摘了黑莓。",
+          "target": "blackberries",
+          "hint": "黑莓，复数"
+        }
+      ],
+      "usage": "说去摘黑莓可以用 go blackberry picking。",
+      "phrases": [
+        {
+          "text": "blackberry jam",
+          "zh": "黑莓果酱"
+        },
+        {
+          "text": "pick blackberries",
+          "zh": "摘黑莓"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "桑葚往往细长且有明显小果梗，黑莓通常更短圆。",
+      "text": "mulberry",
+      "zh": "桑葚",
+      "entryId": "mulberry",
+      "ipa": "/ˈmʌlˌbɛri/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "两者都由小颗粒组成，摘下后看有无果托更有帮助。",
+      "text": "raspberry",
+      "zh": "覆盆子，树莓",
+      "entryId": "raspberry",
+      "ipa": "/ˈræzˌbɛri/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "wordParts": [
+    "black + berry，成熟时颜色近黑。"
+  ],
+  "mainImage": {
+    "sha256": "ae0f65e2d8e33b67f3e6a38853f3f73948205f1f01db3c924a6a806c4c917813",
+    "alt": "黑紫色黑莓表面有光亮颗粒，切开的半颗中央有浅色果托。"
+  }
+}

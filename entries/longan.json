@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "longan",
+  "kind": "word",
+  "text": "longan",
+  "ipa": "/ˈlɔŋɡən/",
+  "forms": [
+    "longans"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "龙眼，桂圆",
+      "en": "a small round fruit with a thin tan shell and a shiny dark seed",
+      "examples": [
+        {
+          "en": "I cracked the shell of a longan.",
+          "zh": "我捏开了一颗龙眼的壳。",
+          "target": "longan",
+          "hint": "龙眼，名词"
+        },
+        {
+          "en": "The longans came in a large bunch.",
+          "zh": "买来的龙眼是一大串。",
+          "target": "longans",
+          "hint": "龙眼，复数"
+        }
+      ],
+      "usage": "鲜果可说 fresh longan，干制果肉可说 dried longan flesh。",
+      "phrases": [
+        {
+          "text": "dried longan",
+          "zh": "桂圆干"
+        },
+        {
+          "text": "longan flesh",
+          "zh": "龙眼肉"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "荔枝外壳常呈红色且有明显凸起。",
+      "text": "lychee",
+      "zh": "荔枝",
+      "entryId": "lychee",
+      "ipa": "/ˈlitʃi/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "剥开时透过果肉可见深色的籽。",
+      "text": "seed",
+      "zh": "种子"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "9e31292ca409caab7fd1f0cff5e81813e3addef9bb087a344634342587ce0fd1",
+    "alt": "一小枝黄褐色龙眼前有一颗剥开的龙眼，半透明果肉中可见黑色圆核。"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "id": "lime",
+  "kind": "word",
+  "text": "lime",
+  "ipa": "/laɪm/",
+  "forms": [
+    "limes"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "青柠",
+      "en": "a small tart citrus fruit often sold with green skin",
+      "examples": [
+        {
+          "en": "Squeeze a lime over the fish.",
+          "zh": "往鱼上挤一个青柠的汁。",
+          "target": "lime",
+          "hint": "青柠，名词"
+        },
+        {
+          "en": "The recipe calls for two limes.",
+          "zh": "食谱需要两个青柠。",
+          "target": "limes",
+          "hint": "青柠，复数"
+        }
+      ],
+      "usage": "烹饪时 lime 通常指青柠，建材语境中另有石灰义。",
+      "phrases": [
+        {
+          "text": "a wedge of lime",
+          "zh": "一角青柠"
+        },
+        {
+          "text": "lime juice",
+          "zh": "青柠汁"
+        }
+      ]
+    },
+    {
+      "id": "material",
+      "level": "extended",
+      "pos": "n",
+      "zh": "石灰",
+      "en": "a material made from limestone and used in building or farming",
+      "examples": [
+        {
+          "en": "The builders mixed lime with sand.",
+          "zh": "工人把石灰和沙子混合起来。",
+          "target": "lime",
+          "hint": "石灰，名词"
+        }
+      ],
+      "usage": "材料义通常不可数。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "日常买水果时 lemon 通常指黄柠檬。",
+      "text": "lemon",
+      "zh": "柠檬",
+      "entryId": "lemon",
+      "ipa": "/ˈlɛmən/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "常指刨下来的有色外皮，区别于白色内层。",
+      "text": "zest",
+      "zh": "柑橘皮屑"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "d244c3fdf64a95e8292a2c0d2d4045729e37e0115d076dc2c063caf9641e4c82",
+    "alt": "深绿色青柠旁摆着一块楔形青柠和半个淡绿色切面朝前的青柠。"
+  }
+}

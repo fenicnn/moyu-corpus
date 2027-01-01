@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "coconut",
+  "kind": "word",
+  "text": "coconut",
+  "ipa": "/ˈkoʊkəˌnʌt/",
+  "forms": [
+    "coconuts"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "椰子",
+      "en": "a fruit with a hard shell, white flesh and liquid inside",
+      "examples": [
+        {
+          "en": "He cracked the coconut open.",
+          "zh": "他敲开了椰子。",
+          "target": "coconut",
+          "hint": "椰子，名词"
+        },
+        {
+          "en": "We drank water from green coconuts.",
+          "zh": "我们喝了青椰子里的椰子水。",
+          "target": "coconuts",
+          "hint": "椰子，复数"
+        }
+      ],
+      "usage": "coconut water 是天然汁水，coconut milk 是用椰肉制成的椰奶。",
+      "phrases": [
+        {
+          "text": "coconut water",
+          "zh": "椰子水"
+        },
+        {
+          "text": "coconut milk",
+          "zh": "椰奶"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "指包住白色椰肉的硬层。",
+      "text": "shell",
+      "zh": "硬壳"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "这里特指壳内白色可食的部分。",
+      "text": "flesh",
+      "zh": "果肉"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "5290cdc2ff469a3748a09a520a17acca2f0b95da185c25a7869ef00e2e5f1029",
+    "alt": "褐色椰壳表面有纤维和三个凹点，半个椰子露出厚白果肉和空腔。"
+  }
+}

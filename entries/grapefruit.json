@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "id": "grapefruit",
+  "kind": "word",
+  "text": "grapefruit",
+  "ipa": "/ˈɡreɪpˌfrut/",
+  "forms": [
+    "grapefruits"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "西柚，葡萄柚",
+      "en": "a large citrus fruit with a slightly bitter taste",
+      "examples": [
+        {
+          "en": "I ate half a grapefruit for breakfast.",
+          "zh": "早餐我吃了半个西柚。",
+          "target": "grapefruit",
+          "hint": "西柚，名词"
+        },
+        {
+          "en": "This grapefruit is sweeter than I expected.",
+          "zh": "这个西柚比我想的甜。",
+          "target": "grapefruit",
+          "hint": "西柚，名词"
+        }
+      ],
+      "usage": "half a grapefruit 指半个西柚，果汁用 grapefruit juice。",
+      "phrases": [
+        {
+          "text": "pink grapefruit",
+          "zh": "粉红西柚"
+        },
+        {
+          "text": "grapefruit juice",
+          "zh": "西柚汁"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "柚子通常更大，白色海绵层也更厚。",
+      "text": "pomelo",
+      "zh": "柚子",
+      "entryId": "pomelo",
+      "ipa": "/ˈpɑməˌloʊ/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "葡萄长在藤上，西柚长在树上。",
+      "text": "grape",
+      "zh": "葡萄",
+      "entryId": "grape",
+      "ipa": "/ɡreɪp/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "wordParts": [
+    "grape + fruit，整体指西柚。"
+  ],
+  "mainImage": {
+    "sha256": "dbb2c0def357a2ea626323e8b0dea015c75b0400e9d81604936a781914ef5e9e",
+    "alt": "黄色圆形西柚旁是横切开的半果，粉红色果瓣围绕中心排列。"
+  }
+}

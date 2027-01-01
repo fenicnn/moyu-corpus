@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "jujube",
+  "kind": "word",
+  "text": "jujube",
+  "ipa": "/ˈdʒuˌdʒub/",
+  "forms": [
+    "jujubes"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "枣，中国枣",
+      "en": "a small oval fruit that can be eaten crisp and fresh or dried",
+      "examples": [
+        {
+          "en": "The fresh jujube was as crisp as an apple.",
+          "zh": "这颗鲜枣像苹果一样脆。",
+          "target": "jujube",
+          "hint": "枣，名词"
+        },
+        {
+          "en": "She added dried jujubes to the soup.",
+          "zh": "她往汤里加了些红枣。",
+          "target": "jujubes",
+          "hint": "枣，复数"
+        }
+      ],
+      "usage": "介绍红枣时可说 dried jujubes 或 dried Chinese dates。",
+      "phrases": [
+        {
+          "text": "Chinese date",
+          "zh": "中国枣"
+        },
+        {
+          "text": "dried jujubes",
+          "zh": "干红枣"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "椰枣来自海枣树，与中国枣来源不同。",
+      "text": "date",
+      "zh": "椰枣，海枣",
+      "entryId": "date",
+      "ipa": "/deɪt/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "fresh jujubes 常指脆甜的鲜枣。",
+      "text": "fresh",
+      "zh": "新鲜的"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "2eed5df62c7479e9b9194e32ecd684797f54cd32c2538e309cfc4e2945aee0c3",
+    "alt": "红绿相间的椭圆鲜枣前有一颗纵切的枣，白色果肉中间是一颗细长尖核。"
+  }
+}

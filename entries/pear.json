@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "pear",
+  "kind": "word",
+  "text": "pear",
+  "ipa": "/pɛr/",
+  "forms": [
+    "pears"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "梨",
+      "en": "a juicy fruit often wider at the bottom than at the stem",
+      "examples": [
+        {
+          "en": "This pear is soft near the stem.",
+          "zh": "这个梨在果柄附近有点软。",
+          "target": "pear",
+          "hint": "梨，名词"
+        },
+        {
+          "en": "She baked the pears with cinnamon.",
+          "zh": "她用肉桂烤了这些梨。",
+          "target": "pears",
+          "hint": "梨，复数"
+        }
+      ],
+      "usage": "与 pair 同音，复数 pears 与 pairs 也同音。",
+      "phrases": [
+        {
+          "text": "poached pears",
+          "zh": "糖水煮梨"
+        },
+        {
+          "text": "a pear tree",
+          "zh": "一棵梨树"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "a pair of pears 就是两个梨。",
+      "text": "pair",
+      "zh": "一对"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "苹果和梨中间的果心都可用 core 表示。",
+      "text": "apple",
+      "zh": "苹果",
+      "entryId": "apple",
+      "ipa": "/ˈæpəl/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "ffc3c3260474b92b3cc94d022602137b8830bcb8fd16aae5f46e3df4c331d4b6",
+    "alt": "黄绿色梨上窄下宽，纵切的半个梨露出白色果肉和深褐色籽。"
+  }
+}

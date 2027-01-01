@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "kumquat",
+  "kind": "word",
+  "text": "kumquat",
+  "ipa": "/ˈkʌmˌkwɑt/",
+  "forms": [
+    "kumquats"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "金橘",
+      "en": "a tiny citrus fruit often eaten with its peel",
+      "examples": [
+        {
+          "en": "She ate the whole kumquat, skin and all.",
+          "zh": "她把整个金橘连皮吃了。",
+          "target": "kumquat",
+          "hint": "金橘，名词"
+        },
+        {
+          "en": "These kumquats taste sweet at first.",
+          "zh": "这些金橘刚入口时是甜的。",
+          "target": "kumquats",
+          "hint": "金橘，复数"
+        }
+      ],
+      "usage": "说连皮吃可用 eat it skin and all。",
+      "phrases": [
+        {
+          "text": "candied kumquats",
+          "zh": "糖渍金橘"
+        },
+        {
+          "text": "a kumquat tree",
+          "zh": "一棵金橘树"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "金橘个头更小，通常连皮吃。",
+      "text": "mandarin",
+      "zh": "橘子，柑",
+      "entryId": "mandarin",
+      "ipa": "/ˈmændərɪn/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "枇杷虽然也呈金黄色，中心却有很大的深色籽。",
+      "text": "loquat",
+      "zh": "枇杷",
+      "entryId": "loquat",
+      "ipa": "/ˈloʊˌkwɑt/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "ceb2a9b996abdcfe293d76690b9dbe134ac93408c52768d083b291ca8e2c6cc4",
+    "alt": "几个带绿叶的椭圆形金橘中间有一个纵切半果，可见浅色种子。"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 2,
+  "id": "blueberry",
+  "kind": "word",
+  "text": "blueberry",
+  "ipa": "/ˈbluˌbɛri/",
+  "forms": [
+    "blueberries"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "蓝莓",
+      "en": "a small round blue fruit with a tiny crown at one end",
+      "examples": [
+        {
+          "en": "A blueberry fell into my cup.",
+          "zh": "一颗蓝莓掉进了杯子。",
+          "target": "blueberry",
+          "hint": "蓝莓，名词"
+        },
+        {
+          "en": "Fold the blueberries into the batter.",
+          "zh": "把蓝莓轻轻拌进面糊。",
+          "target": "blueberries",
+          "hint": "蓝莓，复数"
+        }
+      ],
+      "usage": "数果实时用 blueberries，修饰 muffin 时通常用单数。",
+      "phrases": [
+        {
+          "text": "blueberry muffin",
+          "zh": "蓝莓松饼"
+        },
+        {
+          "text": "wild blueberries",
+          "zh": "野生蓝莓"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "These blueberrys are sweet.",
+          "correct": "These blueberries are sweet.",
+          "note": "复数词尾改为 ies。"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "黑莓由小颗粒聚成，蓝莓表面平滑。",
+      "text": "blackberry",
+      "zh": "黑莓",
+      "entryId": "blackberry",
+      "ipa": "/ˈblækˌbɛri/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "黑加仑通常近黑色，蓝莓常有蓝白色果粉。",
+      "text": "blackcurrant",
+      "zh": "黑加仑，黑醋栗",
+      "entryId": "blackcurrant",
+      "ipa": "/ˌblækˈkɝənt/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "wordParts": [
+    "blue + berry，蓝色的浆果。"
+  ],
+  "mainImage": {
+    "sha256": "ef0e0392750789fac4e4e4f567a760be40d1274a17f7a237b763a691dfc30287",
+    "alt": "几颗带白霜的蓝莓顶端有星形萼痕，切开的半颗露出浅色果肉。"
+  }
+}

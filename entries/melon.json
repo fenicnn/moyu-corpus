@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "melon",
+  "kind": "word",
+  "text": "melon",
+  "ipa": "/ˈmɛlən/",
+  "forms": [
+    "melons"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "瓜，甜瓜",
+      "en": "a fruit with a firm rind and juicy flesh, often eaten in slices",
+      "examples": [
+        {
+          "en": "Is this melon ripe yet?",
+          "zh": "这个瓜熟了吗？",
+          "target": "melon",
+          "hint": "瓜，名词"
+        },
+        {
+          "en": "We grow several kinds of melons.",
+          "zh": "我们种好几种瓜。",
+          "target": "melons",
+          "hint": "瓜，复数"
+        }
+      ],
+      "usage": "是较宽泛的叫法，点餐时想知道具体品种可问 What kind of melon is it?",
+      "phrases": [
+        {
+          "text": "melon balls",
+          "zh": "甜瓜球"
+        },
+        {
+          "text": "a melon slice",
+          "zh": "一片瓜"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "confusable",
+      "senseId": "fruit",
+      "note": "更具体，日常有时特指有香味的网纹甜瓜。",
+      "text": "muskmelon",
+      "zh": "甜瓜，香瓜",
+      "entryId": "muskmelon",
+      "ipa": "/ˈmʌskˌmɛlən/"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "是常见的一类甜瓜。",
+      "text": "cantaloupe",
+      "zh": "网纹甜瓜，橙肉甜瓜",
+      "entryId": "cantaloupe",
+      "ipa": "/ˈkæntəˌloʊp/"
+    }
+  ],
+  "visual": "S",
+  "reason": "展示一种典型外观，名称范围有重叠，需结合用法辨析。",
+  "mainImage": {
+    "sha256": "2db9563758a2e99a14fa74710eb9edcf3ad3ae3107a31a36c07eea02fdf10d00",
+    "alt": "淡黄色纵纹甜瓜旁是纵切半瓜，浅色果肉中央有狭长籽腔。"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "plum",
+  "kind": "word",
+  "text": "plum",
+  "ipa": "/plʌm/",
+  "forms": [
+    "plums"
+  ],
+  "senses": [
+    {
+      "id": "fruit",
+      "level": "core",
+      "pos": "n",
+      "zh": "李子",
+      "en": "a smooth, thin-skinned fruit with a single stone",
+      "examples": [
+        {
+          "en": "This plum tastes a little sour.",
+          "zh": "这个李子吃起来有点酸。",
+          "target": "plum",
+          "hint": "李子，名词"
+        },
+        {
+          "en": "The plums left purple stains on my shirt.",
+          "zh": "李子在我的衬衫上留下了紫色污渍。",
+          "target": "plums",
+          "hint": "李子，复数"
+        }
+      ],
+      "usage": "鲜果用 plum，特指西梅品种时可说 European plum。",
+      "phrases": [
+        {
+          "text": "plum sauce",
+          "zh": "梅子酱"
+        },
+        {
+          "text": "a plum tree",
+          "zh": "一棵李树"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "通常指干制的李子，买鲜果时注意区分。",
+      "text": "prune",
+      "zh": "西梅干"
+    },
+    {
+      "type": "related",
+      "senseId": "fruit",
+      "note": "两者都有硬核，李子通常没有桃子的绒毛。",
+      "text": "peach",
+      "zh": "桃子",
+      "entryId": "peach",
+      "ipa": "/pitʃ/"
+    }
+  ],
+  "visual": "S",
+  "reason": "可通过果实外观与内部结构辅助识别。",
+  "mainImage": {
+    "sha256": "c75548a13495aa0fe8e3dbdd8144618ab544f6ee5e5ee1c3c89c2b2bcfc5f7c5",
+    "alt": "几颗紫皮李子表面带白色果粉，切开的李子露出金黄果肉和扁核。"
+  }
+}
