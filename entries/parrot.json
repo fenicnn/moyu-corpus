@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "parrot",
   "kind": "word",
   "text": "parrot",
@@ -27,10 +27,51 @@
       ],
       "collocations": [
         "a talking parrot"
+      ],
+      "usage": "谈鹦鹉学人说话常用 imitate speech，学某个声音也可以用 mimic。",
+      "phrases": [
+        {
+          "text": "pet parrot",
+          "zh": "宠物鹦鹉"
+        },
+        {
+          "text": "parrot fashion",
+          "zh": "死记硬背地"
+        }
+      ]
+    },
+    {
+      "id": "repeat",
+      "pos": "v",
+      "level": "extended",
+      "zh": "机械重复",
+      "en": "to repeat words without understanding them",
+      "examples": [
+        {
+          "en": "Don't just parrot what you hear.",
+          "zh": "不要只会鹦鹉学舌。",
+          "target": "parrot",
+          "hint": "机械重复，原形"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "related",
+      "text": "macaw",
+      "zh": "金刚鹦鹉",
+      "note": "指一类通常有长尾巴的大型鹦鹉。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "parakeet",
+      "zh": "长尾小鹦鹉",
+      "note": "常指体型较小、尾巴较长的鹦鹉。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "绿鹦鹉站在枝头，侧面露出弯钩状喙和抓枝的脚。",
   "forms": [

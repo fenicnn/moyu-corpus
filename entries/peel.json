@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "peel",
   "kind": "word",
   "text": "peel",
@@ -32,10 +32,59 @@
       ],
       "collocations": [
         "peel a banana"
+      ],
+      "usage": "用 peel a banana 表示剥香蕉，也可用 peel the skin off 强调去掉外皮。",
+      "phrases": [
+        {
+          "text": "peel off",
+          "zh": "剥掉，脱落"
+        },
+        {
+          "text": "peel an apple",
+          "zh": "削苹果皮"
+        }
+      ]
+    },
+    {
+      "id": "skin",
+      "pos": "n",
+      "level": "extended",
+      "zh": "果皮",
+      "en": "the outer skin of a fruit or vegetable",
+      "examples": [
+        {
+          "en": "Put the banana peel in the bin.",
+          "zh": "把香蕉皮放进垃圾桶。",
+          "target": "peel",
+          "hint": "果皮，名词单数"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "slice",
+      "zh": "切片",
+      "note": "强调切成薄片。",
+      "senseId": "action",
+      "entryId": "slice",
+      "ipa": "/slaɪs/"
+    },
+    {
+      "type": "confusable",
+      "text": "shell",
+      "zh": "去壳",
+      "note": "常用于豆荚、坚果和鸡蛋。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "peeler",
+      "zh": "削皮器",
+      "note": "如 vegetable peeler。"
+    }
+  ],
   "visual": "S",
   "reason": "香蕉皮向下翻，露出果肉。",
   "mainImage": {

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "dress",
   "kind": "word",
   "text": "dress",
@@ -30,8 +30,23 @@
           "hint": "穿衣，给人穿衣，过去式"
         }
       ],
-      "collocations": [
-        "get dressed"
+      "usage": "dress 后直接接穿衣的人，具体穿上哪件衣服用 put on。",
+      "phrases": [
+        {
+          "text": "get dressed",
+          "zh": "穿好衣服"
+        },
+        {
+          "text": "dress up",
+          "zh": "盛装打扮"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "She dressed her coat.",
+          "correct": "She put on her coat.",
+          "note": "穿上某件衣物用 put on，dress 通常接人。"
+        }
       ]
     },
     {
@@ -46,15 +61,45 @@
           "zh": "她穿了一条蓝色连衣裙。",
           "target": "dress",
           "hint": "连衣裙，名词"
+        },
+        {
+          "en": "This dress has two pockets.",
+          "zh": "这条连衣裙有两个口袋。",
+          "target": "dress",
+          "hint": "连衣裙，单数"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "wear",
+      "zh": "穿着",
+      "note": "表示身上穿着的状态。",
+      "senseId": "action"
+    },
+    {
+      "type": "antonym",
+      "text": "undress",
+      "zh": "脱衣服",
+      "note": "可用于自己脱或替别人脱。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "dressed",
+      "zh": "穿好衣服的",
+      "note": "be dressed in blue 表示穿着蓝色衣服。"
+    }
+  ],
   "visual": "A",
   "reason": "穿衣动作和连衣裙的整体轮廓都容易辨认。",
   "mainImage": {
     "sha256": "360f0c7b23e16d9b33a1db1a26841cb71a04f36acde2f1a77ba4670815e87046",
     "alt": "左边男子低头扣蓝衬衫的纽扣，右边衣架上挂着红色连衣裙。"
-  }
+  },
+  "wordParts": [
+    "un- + dress → undress，前缀表示逆向动作。"
+  ]
 }

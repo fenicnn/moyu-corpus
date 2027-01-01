@@ -28,17 +28,52 @@ function inspect(e, entries, heads, images) {
     e.senses.map((s) => s.id),
     file + '/senses',
   )
-  unique(
-    e.relations.map((r) => r.type + ':' + r.entryId),
-    file + '/relations',
-  )
-  for (const [i, r] of e.relations.entries()) {
+  if (e.schemaVersion === 1) {
     check(
-      r.entryId !== e.id && entries.has(r.entryId),
-      file + '/relations/' + i + '/entryId',
+      !e.wordParts &&
+        !e.senses.some((s) => s.phrases || s.mistakes) &&
+        !e.relations.some(
+          (r) => !r.entryId || r.senseId || r.text || r.zh || r.ipa || r.type === 'confusable',
+        ),
+      file,
       'relation',
-      '请引用其他有效词条 ' + r.entryId,
+      '新增知识字段请使用 schemaVersion 2',
     )
+  }
+  const relations = []
+  for (const [i, r] of e.relations.entries()) {
+    const at = file + '/relations/' + i
+    const target = r.entryId ? entries.get(r.entryId) : null
+    if (r.entryId) {
+      check(target && r.entryId !== e.id, at, 'relation', '请引用其他有效词条 ' + r.entryId)
+      check(!r.text || norm(r.text) === norm(target.text), at, 'relation', '关联词头与目标词条不符')
+    } else {
+      check(
+        e.schemaVersion === 2 && r.text && r.zh && norm(r.text) !== head,
+        at,
+        'relation',
+        '轻量关联需填写其他词头和中文释义',
+      )
+    }
+    if (r.senseId)
+      check(
+        e.senses.some((s) => s.id === r.senseId),
+        at,
+        'relation',
+        '关联义项不存在',
+      )
+    if (e.schemaVersion === 2 && ['synonym', 'antonym'].includes(r.type))
+      check(r.senseId, at, 'relation', '近义词和反义词需指定义项')
+    relations.push([r.senseId || '', r.type, norm(target?.text ?? r.text)].join(':'))
+  }
+  unique(relations, file + '/relations')
+  for (const [i, s] of e.senses.entries()) {
+    unique(
+      (s.phrases ?? []).map((p) => norm(p.text)),
+      file + '/senses/' + i + '/phrases',
+    )
+    for (const m of s.mistakes ?? [])
+      check(m.wrong !== m.correct, file + '/senses/' + i, 'mistake', '正误示例不能相同')
   }
   for (const [i, s] of e.senses.entries())
     for (const [j, x] of s.examples.entries()) {
@@ -87,12 +122,7 @@ export async function load(src, { strict = false } = {}) {
       index.set(x.id, x)
     }
   }
-  check(
-    !strict || (entries.size && books.size),
-    'manifest.json',
-    'empty',
-    '正式版本至少需要一本书和一个词条',
-  )
+  check(!strict || (entries.size && books.size), 'manifest.json', 'empty', '正式版本至少需要一本书和一个词条')
   const heads = new Map()
   for (const e of entries.values()) {
     inspect(e, entries, heads, images)

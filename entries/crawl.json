@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "crawl",
   "kind": "word",
   "text": "crawl",
@@ -32,10 +32,53 @@
       ],
       "collocations": [
         "crawl across the floor"
+      ],
+      "usage": "婴儿用手和膝盖爬可说 crawl on hands and knees。",
+      "phrases": [
+        {
+          "text": "crawl under",
+          "zh": "从下面爬过"
+        },
+        {
+          "text": "crawl into bed",
+          "zh": "疲惫地爬上床"
+        }
+      ]
+    },
+    {
+      "id": "slow",
+      "pos": "v",
+      "level": "extended",
+      "zh": "缓慢移动",
+      "en": "to move very slowly",
+      "examples": [
+        {
+          "en": "Cars crawl along this road at rush hour.",
+          "zh": "高峰时段，汽车在这条路上缓慢挪动。",
+          "target": "crawl",
+          "hint": "缓慢移动，一般现在时复数主语"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "creep",
+      "zh": "悄悄移动",
+      "note": "侧重缓慢而隐蔽，未必四肢着地。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "climb",
+      "zh": "攀爬",
+      "note": "常涉及高度变化。",
+      "senseId": "action",
+      "entryId": "climb",
+      "ipa": "/klaɪm/"
+    }
+  ],
   "visual": "S",
   "reason": "婴儿手膝着地向前爬行，与直立行走区分。",
   "mainImage": {

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "unlock",
   "kind": "word",
   "text": "unlock",
@@ -32,14 +32,53 @@
       ],
       "collocations": [
         "unlock a door"
+      ],
+      "usage": "unlock the door with a key 是用钥匙开锁，门可能还关着。",
+      "phrases": [
+        {
+          "text": "unlock a phone",
+          "zh": "解锁手机"
+        },
+        {
+          "text": "unlock potential",
+          "zh": "发掘潜力"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "antonym",
+      "text": "lock",
+      "zh": "锁上",
+      "note": "恢复锁定状态。",
+      "senseId": "action",
+      "entryId": "lock",
+      "ipa": "/lɑk/"
+    },
+    {
+      "type": "confusable",
+      "text": "open",
+      "zh": "打开",
+      "note": "门解锁之后还要推开或拉开。",
+      "senseId": "action",
+      "entryId": "open",
+      "ipa": "/ˈoʊpən/"
+    },
+    {
+      "type": "family",
+      "text": "unlocked",
+      "zh": "未上锁的",
+      "note": "描述锁已经打开的状态。"
+    }
+  ],
   "visual": "A",
   "reason": "钥匙仍在锁孔里，挂锁已经弹开。",
   "mainImage": {
     "sha256": "a4bf7a83c476b11aaeace286c76480355281cd7243cd619cd2919eb3fda92e0e",
     "alt": "钥匙插在挂锁中，锁梁一端已经弹开。"
-  }
+  },
+  "wordParts": [
+    "un- + lock → unlock，表示解除锁定。"
+  ]
 }

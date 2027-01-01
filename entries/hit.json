@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "hit",
   "kind": "word",
   "text": "hit",
@@ -31,6 +31,39 @@
       ],
       "collocations": [
         "hit a target"
+      ],
+      "usage": "hit someone on the shoulder 指打到某人肩膀，hit 后直接接被击中的人。",
+      "phrases": [
+        {
+          "text": "hit the target",
+          "zh": "击中目标"
+        },
+        {
+          "text": "hit the road",
+          "zh": "动身"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "He hitted the ball.",
+          "correct": "He hit the ball.",
+          "note": "过去式和过去分词与原形相同。"
+        }
+      ]
+    },
+    {
+      "id": "success",
+      "pos": "n",
+      "level": "extended",
+      "zh": "广受欢迎的事物",
+      "en": "something that many people enjoy",
+      "examples": [
+        {
+          "en": "The new song was a hit.",
+          "zh": "这首新歌很受欢迎。",
+          "target": "hit",
+          "hint": "热门作品，名词单数"
+        }
       ]
     }
   ],
@@ -38,7 +71,34 @@
     {
       "type": "related",
       "entryId": "bat",
-      "note": "击打范围较广，用球棒击球是其中一种。"
+      "note": "击打范围较广，用球棒击球是其中一种。",
+      "text": "bat",
+      "ipa": "/bæt/",
+      "zh": "蝙蝠",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "strike",
+      "zh": "击打",
+      "note": "较正式，也可表示突然撞击。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "kick",
+      "zh": "踢",
+      "note": "明确用脚发力。",
+      "senseId": "action",
+      "entryId": "kick",
+      "ipa": "/kɪk/"
+    },
+    {
+      "type": "antonym",
+      "text": "miss",
+      "zh": "未击中",
+      "note": "瞄准后落空用 miss。",
+      "senseId": "action"
     }
   ],
   "visual": "A",

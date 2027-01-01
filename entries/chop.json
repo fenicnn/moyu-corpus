@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "chop",
   "kind": "word",
   "text": "chop",
@@ -32,6 +32,17 @@
       ],
       "collocations": [
         "chop vegetables"
+      ],
+      "usage": "chop something into pieces 表示切成块，chop finely 强调切得细。",
+      "phrases": [
+        {
+          "text": "chop up",
+          "zh": "切碎"
+        },
+        {
+          "text": "chop down",
+          "zh": "砍倒"
+        }
       ]
     }
   ],
@@ -39,7 +50,31 @@
     {
       "type": "related",
       "entryId": "slice",
-      "note": "前者切成小块，后者切成薄片。"
+      "note": "前者切成小块，后者切成薄片。",
+      "text": "slice",
+      "ipa": "/slaɪs/",
+      "zh": "切成薄片",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "cut",
+      "zh": "切",
+      "note": "含义更广，不限定刀法。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "dice",
+      "zh": "切丁",
+      "note": "强调切成大小相近的小方块。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "chopping board",
+      "zh": "砧板",
+      "note": "切菜用的板子，美式也常说 cutting board。"
     }
   ],
   "visual": "A",

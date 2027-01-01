@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "dolphin",
   "kind": "word",
   "text": "dolphin",
@@ -25,8 +25,16 @@
           "hint": "海豚，复数"
         }
       ],
-      "collocations": [
-        "a pod of dolphins"
+      "usage": "海豚跃出水面用 leap out of the water，成群游动时常用 pod。",
+      "phrases": [
+        {
+          "text": "a pod of dolphins",
+          "zh": "一群海豚"
+        },
+        {
+          "text": "bottlenose dolphin",
+          "zh": "宽吻海豚"
+        }
       ]
     }
   ],
@@ -34,12 +42,27 @@
     {
       "type": "related",
       "entryId": "shark",
-      "note": "海豚是哺乳动物，鲨鱼是鱼类。"
+      "note": "海豚是哺乳动物，鲨鱼是鱼类。",
+      "text": "shark",
+      "ipa": "/ʃɑrk/",
+      "zh": "鲨鱼",
+      "senseId": "animal"
     },
     {
       "type": "related",
       "entryId": "whale",
-      "note": "两者都是用肺呼吸的鲸类。"
+      "note": "两者都是用肺呼吸的鲸类。",
+      "text": "whale",
+      "ipa": "/weɪl/",
+      "zh": "鲸",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "porpoise",
+      "zh": "鼠海豚",
+      "note": "与 dolphin 同为鲸类，通常吻部更短。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",

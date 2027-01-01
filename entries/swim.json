@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "swim",
   "kind": "word",
   "text": "swim",
@@ -31,16 +31,55 @@
           "hint": "游泳，过去式"
         }
       ],
-      "collocations": [
-        "swim laps"
+      "usage": "swim across the river 是游到对岸，swim in the river 只表示在河里游。",
+      "phrases": [
+        {
+          "text": "go swimming",
+          "zh": "去游泳"
+        },
+        {
+          "text": "swim laps",
+          "zh": "在泳池里往返游"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I've swam here before.",
+          "correct": "I've swum here before.",
+          "note": "过去式 swam，过去分词 swum。"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "float",
+      "zh": "漂浮",
+      "note": "不一定主动划水。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "dive",
+      "zh": "潜水，跳水",
+      "note": "强调入水或潜到水下。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "swimmer",
+      "zh": "游泳者",
+      "note": "强调游泳能力可以说 a strong swimmer。"
+    }
+  ],
   "visual": "S",
   "reason": "泳池里手臂划水和身后的水花展示游泳。",
   "mainImage": {
     "sha256": "63a61b23c4c596916a6d4381b824ae5b9ca30426b7d615944f15b6f3f719a9ec",
     "alt": "泳者在泳池中划水换气。"
-  }
+  },
+  "wordParts": [
+    "swim 双写 m 再加 -er 得 swimmer，指游泳的人。"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "dog",
   "kind": "word",
   "text": "dog",
@@ -25,8 +25,34 @@
           "hint": "狗，复数"
         }
       ],
-      "collocations": [
-        "walk the dog"
+      "usage": "泛指狗用复数 dogs。指某一只时，单数前通常需要限定词。",
+      "phrases": [
+        {
+          "text": "walk the dog",
+          "zh": "遛狗"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I have dog.",
+          "correct": "I have a dog.",
+          "note": "dog 是单数可数名词，这里要用 a。"
+        }
+      ]
+    },
+    {
+      "id": "trouble",
+      "pos": "v",
+      "level": "extended",
+      "zh": "困扰，纠缠",
+      "en": "to cause someone trouble over a period of time",
+      "examples": [
+        {
+          "en": "Old injuries still dog him.",
+          "zh": "旧伤仍困扰着他。",
+          "target": "dog",
+          "hint": "持续困扰，一般现在时复数主语"
+        }
       ]
     }
   ],
@@ -34,7 +60,26 @@
     {
       "type": "related",
       "entryId": "puppy",
-      "note": "幼犬用 puppy，dog 可泛指狗。"
+      "note": "幼犬用 puppy，dog 可泛指狗。",
+      "senseId": "animal",
+      "text": "puppy",
+      "ipa": "/ˈpʌpi/",
+      "zh": "幼犬"
+    },
+    {
+      "type": "related",
+      "text": "leash",
+      "zh": "牵引绳",
+      "note": "遛狗时用 leash 牵住狗。",
+      "senseId": "animal",
+      "ipa": "/liʃ/"
+    },
+    {
+      "type": "confusable",
+      "text": "hot dog",
+      "zh": "热狗",
+      "note": "这个固定组合指食物，不能按字面理解为狗。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",

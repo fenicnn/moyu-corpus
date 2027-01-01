@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "butterfly",
   "kind": "word",
   "text": "butterfly",
@@ -28,10 +28,42 @@
       "collocations": [
         "a butterfly garden"
       ],
-      "usage": "表示这种动物时，复数为 butterflies。"
+      "usage": "表示这种动物时，复数为 butterflies。蝴蝶停落在花上用 land on，展翅用 spread its wings。",
+      "phrases": [
+        {
+          "text": "butterfly wings",
+          "zh": "蝴蝶翅膀"
+        },
+        {
+          "text": "have butterflies in your stomach",
+          "zh": "紧张得心里七上八下"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Two butterflys landed here.",
+          "correct": "Two butterflies landed here.",
+          "note": "辅音字母加 y 结尾，复数改 y 为 ies。"
+        }
+      ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "moth",
+      "zh": "蛾",
+      "note": "两者都有翅膀，夜里绕灯飞的通常叫 moth。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "caterpillar",
+      "zh": "毛毛虫",
+      "note": "描述蝴蝶的幼虫阶段用 caterpillar。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "凤蝶在花头展开双翅，棒状触角和翅脉清晰。",
   "forms": [
@@ -40,5 +72,8 @@
   "mainImage": {
     "sha256": "74608ebdde2d67615e620d1f5266e72a2ae40112c5265b8dd5927826ddfd7999",
     "alt": "一只黄黑相间的蝴蝶停在紫色花朵上，双翅展开。"
-  }
+  },
+  "wordParts": [
+    "butterfly 是固定复合词，不能按 butter 和 fly 的字面意思猜词义。"
+  ]
 }

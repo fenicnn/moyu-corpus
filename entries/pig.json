@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "pig",
   "kind": "word",
   "text": "pig",
@@ -27,10 +27,42 @@
       ],
       "collocations": [
         "a pig farm"
+      ],
+      "usage": "说农场养猪可用 raise pigs，猪发出的哼哼声可用 grunt。",
+      "phrases": [
+        {
+          "text": "pig farm",
+          "zh": "养猪场"
+        },
+        {
+          "text": "pig out",
+          "zh": "大吃一顿"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "pork",
+      "zh": "猪肉",
+      "note": "在菜单上说猪肉通常用 pork。",
+      "senseId": "animal"
+    },
+    {
+      "type": "family",
+      "text": "piglet",
+      "zh": "小猪",
+      "note": "特指幼猪。"
+    },
+    {
+      "type": "related",
+      "text": "boar",
+      "zh": "公猪",
+      "note": "wild boar 常指野猪。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "粉色家猪在泥地拱土，露出扁圆鼻盘和小蹄。",
   "forms": [
@@ -39,5 +71,8 @@
   "mainImage": {
     "sha256": "d734181575e25c11820433c5d91ac6e8fb71d879616cb06eb15227b656735193",
     "alt": "一头粉色的猪用鼻子拱土，尾巴卷成一圈。"
-  }
+  },
+  "wordParts": [
+    "pig + -let → piglet，后缀在此表示幼小。"
+  ]
 }

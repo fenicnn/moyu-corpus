@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "monkey",
   "kind": "word",
   "text": "monkey",
@@ -25,12 +25,35 @@
           "hint": "猴子，复数"
         }
       ],
-      "collocations": [
-        "a troop of monkeys"
+      "usage": "说猴子从一根树枝荡向另一根可用 swing from branch to branch。",
+      "phrases": [
+        {
+          "text": "a troop of monkeys",
+          "zh": "一群猴子"
+        },
+        {
+          "text": "monkey around",
+          "zh": "胡闹"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "ape",
+      "zh": "猿",
+      "note": "猩猩属于 ape，通常不称为 monkey。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "primate",
+      "zh": "灵长类动物",
+      "note": "范围更广，包含猴、猿和人。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "长尾猕猴抓住树枝，尾巴连贯可见，避免无尾猿类。",
   "forms": [

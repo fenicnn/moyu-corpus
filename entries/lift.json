@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "lift",
   "kind": "word",
   "text": "lift",
@@ -32,10 +32,58 @@
       ],
       "collocations": [
         "lift weights"
+      ],
+      "usage": "强调把物体从较低的位置抬到较高的位置。",
+      "phrases": [
+        {
+          "text": "lift up",
+          "zh": "举起，抬起"
+        }
+      ]
+    },
+    {
+      "id": "ride",
+      "pos": "n",
+      "level": "extended",
+      "zh": "搭便车",
+      "en": "a ride in someone else’s vehicle",
+      "examples": [
+        {
+          "en": "Can you give me a lift?",
+          "zh": "能让我搭个便车吗？",
+          "target": "lift",
+          "hint": "搭便车，单数"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "raise",
+      "zh": "抬高",
+      "note": "raise 强调位置升高，也常用于举手。",
+      "senseId": "action",
+      "ipa": "/reɪz/"
+    },
+    {
+      "type": "antonym",
+      "text": "lower",
+      "zh": "放低",
+      "note": "指有控制地把物体往下放。",
+      "senseId": "action",
+      "ipa": "/ˈloʊɚ/"
+    },
+    {
+      "type": "confusable",
+      "text": "carry",
+      "zh": "携带，搬运",
+      "note": "把箱子抬离地面用 lift，搬到另一间房用 carry。",
+      "senseId": "action",
+      "entryId": "carry",
+      "ipa": "/ˈkæri/"
+    }
+  ],
   "visual": "A",
   "reason": "男子双手将杠铃提至腰部，两端各有一个蓝色向上箭头。",
   "mainImage": {

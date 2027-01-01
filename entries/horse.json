@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "horse",
   "kind": "word",
   "text": "horse",
@@ -27,6 +27,17 @@
       ],
       "collocations": [
         "ride a horse"
+      ],
+      "usage": "人骑马用 ride a horse，描述骑马出行可用 on horseback。",
+      "phrases": [
+        {
+          "text": "horse racing",
+          "zh": "赛马"
+        },
+        {
+          "text": "a dark horse",
+          "zh": "出人意料的强手"
+        }
       ]
     }
   ],
@@ -34,12 +45,43 @@
     {
       "type": "related",
       "entryId": "donkey",
-      "note": "驴的耳朵通常更长，尾端有毛簇。"
+      "note": "驴的耳朵通常更长，尾端有毛簇。",
+      "text": "donkey",
+      "ipa": "/ˈdɑŋki/",
+      "zh": "驴",
+      "senseId": "animal"
     },
     {
       "type": "related",
       "entryId": "zebra",
-      "note": "斑马和马同属马科。"
+      "note": "斑马和马同属马科。",
+      "text": "zebra",
+      "ipa": "/ˈzibrə/",
+      "zh": "斑马",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "pony",
+      "zh": "矮种马",
+      "note": "指体型小的马，未必年幼。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "foal",
+      "zh": "马驹",
+      "note": "指幼马，与体型无关。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "ride",
+      "zh": "骑",
+      "note": "ride 表示人骑乘的动作。",
+      "senseId": "animal",
+      "entryId": "ride",
+      "ipa": "/raɪd/"
     }
   ],
   "visual": "S",

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "boil",
   "kind": "word",
   "text": "boil",
@@ -32,10 +32,42 @@
       ],
       "collocations": [
         "boil water"
+      ],
+      "usage": "Water boils 表示水沸腾，boil water 表示把水烧开。",
+      "phrases": [
+        {
+          "text": "bring to a boil",
+          "zh": "加热至沸腾"
+        },
+        {
+          "text": "boil over",
+          "zh": "沸溢出来"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "simmer",
+      "zh": "小火慢煮",
+      "note": "液体只微微冒泡，火候比 boil 弱。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "steam",
+      "zh": "蒸",
+      "note": "食物靠水蒸气加热。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "boiling",
+      "zh": "滚烫的",
+      "note": "boiling water 指沸腾的水，boiled water 指烧开过的水。"
+    }
+  ],
   "visual": "S",
   "reason": "锅内清水翻滚冒泡，区别于油炸。",
   "mainImage": {

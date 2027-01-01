@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "goose",
   "kind": "word",
   "text": "goose",
@@ -28,14 +28,49 @@
       "collocations": [
         "a flock of geese"
       ],
-      "usage": "复数为 geese。家鹅和野雁都可以用这个词。"
+      "usage": "复数为 geese。家鹅和野雁都可以用这个词。说雁群飞成人字形用 fly in a V，鹅的叫声常用 honk。",
+      "phrases": [
+        {
+          "text": "wild goose chase",
+          "zh": "徒劳的追寻"
+        },
+        {
+          "text": "goose feathers",
+          "zh": "鹅毛"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Three gooses flew by.",
+          "correct": "Three geese flew by.",
+          "note": "复数变元音，写作 geese。"
+        }
+      ]
     }
   ],
   "relations": [
     {
       "type": "related",
       "entryId": "duck",
-      "note": "鹅的颈部一般比鸭子长。"
+      "note": "鹅的颈部一般比鸭子长。",
+      "text": "duck",
+      "ipa": "/dʌk/",
+      "zh": "鸭子",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "gosling",
+      "zh": "小鹅",
+      "note": "指幼鹅，幼鸭则叫 duckling。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "gander",
+      "zh": "公鹅",
+      "note": "区分性别时用来特指雄鹅。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",
@@ -46,5 +81,8 @@
   "mainImage": {
     "sha256": "3d185b49b8229fbe14c67272077cca387ff9438033c7e4d210fd2e20bf36743c",
     "alt": "一只白鹅伸长脖子站在池塘边。"
-  }
+  },
+  "wordParts": [
+    "goose + bumps → goosebumps，指皮肤上起的鸡皮疙瘩。"
+  ]
 }

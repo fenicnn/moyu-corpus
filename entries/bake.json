@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "bake",
   "kind": "word",
   "text": "bake",
@@ -30,16 +30,50 @@
           "hint": "烘烤，过去式"
         }
       ],
-      "collocations": [
-        "bake bread"
+      "usage": "给某人烤蛋糕可说 bake someone a cake，也可说 bake a cake for someone。",
+      "phrases": [
+        {
+          "text": "bake bread",
+          "zh": "烤面包"
+        },
+        {
+          "text": "bake from scratch",
+          "zh": "从原料开始烘焙"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "roast",
+      "zh": "烤制",
+      "note": "烤肉和蔬菜常用 roast，烤蛋糕常用 bake。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "fry",
+      "zh": "煎炸",
+      "note": "强调用油加热。",
+      "senseId": "action",
+      "entryId": "fry",
+      "ipa": "/fraɪ/"
+    },
+    {
+      "type": "family",
+      "text": "baker",
+      "zh": "面包师",
+      "note": "指制作或出售面包糕点的人。"
+    }
+  ],
   "visual": "A",
   "reason": "隔着烤箱门看到面包膨起。",
   "mainImage": {
     "sha256": "5182f689688cea355f3ae2c1b3b83a07b7075277e19e39007a656e50c60413c3",
     "alt": "烤箱内的面包表面呈金黄色。"
-  }
+  },
+  "wordParts": [
+    "baker，末尾不发音的 e 与后缀 -er 中的 e 不重复。"
+  ]
 }

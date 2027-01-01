@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "mouse",
   "kind": "word",
   "text": "mouse",
@@ -28,7 +28,24 @@
       "collocations": [
         "a field mouse"
       ],
-      "usage": "表示这种动物时，复数为 mice。"
+      "usage": "表示这种动物时，复数为 mice。说捉老鼠用 catch a mouse，抓到了好几只就用 caught several mice。",
+      "phrases": [
+        {
+          "text": "field mouse",
+          "zh": "田鼠"
+        },
+        {
+          "text": "as quiet as a mouse",
+          "zh": "静得一点声音也没有"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Two mouses ran under the bed.",
+          "correct": "Two mice ran under the bed.",
+          "note": "这里指动物，复数用 mice。"
+        }
+      ]
     },
     {
       "id": "device",
@@ -53,10 +70,37 @@
           "hint": "鼠标，单数"
         }
       ],
-      "usage": "电脑鼠标的复数常用 mice，也可用 mouses。"
+      "usage": "电脑鼠标的复数常用 mice，也可用 mouses。",
+      "phrases": [
+        {
+          "text": "mouse button",
+          "zh": "鼠标按键"
+        }
+      ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "rat",
+      "zh": "大鼠",
+      "note": "通常体型更大，不能把 mice 当成 rat 的复数。",
+      "senseId": "animal"
+    },
+    {
+      "type": "family",
+      "text": "mousetrap",
+      "zh": "捕鼠器",
+      "note": "指抓老鼠的器具。"
+    },
+    {
+      "type": "related",
+      "text": "touchpad",
+      "zh": "触控板",
+      "note": "与鼠标一样可以控制屏幕上的指针。",
+      "senseId": "device"
+    }
+  ],
   "visual": "S",
   "reason": "小老鼠的长尾和电脑鼠标的滚轮分别呈现在左右两侧，两个实体都能直接辨认。",
   "forms": [
@@ -66,5 +110,8 @@
   "mainImage": {
     "sha256": "497524fc69b476d92ed127f9da76ac256a7565886c7084bde24fdbd1cd73b799",
     "alt": "左边的小老鼠站在木板上，右边的白色鼠标放在键盘旁。"
-  }
+  },
+  "wordParts": [
+    "mouse + trap → mousetrap，表示捕鼠的装置。"
+  ]
 }

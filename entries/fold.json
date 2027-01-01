@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "fold",
   "kind": "word",
   "text": "fold",
@@ -32,14 +32,64 @@
       ],
       "collocations": [
         "fold clothes"
+      ],
+      "usage": "fold in half 指对折一次，fold into thirds 指折成三等份。",
+      "phrases": [
+        {
+          "text": "fold up",
+          "zh": "折起来"
+        },
+        {
+          "text": "fold your arms",
+          "zh": "双臂交叉"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "pos": "v",
+      "level": "extended",
+      "zh": "倒闭",
+      "en": "to stop operating as a business",
+      "examples": [
+        {
+          "en": "The company may fold this year.",
+          "zh": "这家公司今年可能会倒闭。",
+          "target": "fold",
+          "hint": "倒闭，原形"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "antonym",
+      "text": "unfold",
+      "zh": "展开",
+      "note": "将折起的纸或布打开。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "roll up",
+      "zh": "卷起",
+      "note": "卷成筒状，通常没有清晰折线。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "foldable",
+      "zh": "可折叠的",
+      "note": "常形容桌椅和设备。"
+    }
+  ],
   "visual": "S",
   "reason": "纸张对折，两个角对齐，折痕清晰。",
   "mainImage": {
     "sha256": "712e63d2467088dc8a4c842091f00e6fcf046a442760e698a91a9cf393492cba",
     "alt": "双手把蓝色纸张对折。"
-  }
+  },
+  "wordParts": [
+    "fold + -able → foldable，表示可以折叠的。"
+  ]
 }

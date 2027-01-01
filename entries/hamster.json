@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "hamster",
   "kind": "word",
   "text": "hamster",
@@ -27,10 +27,38 @@
       ],
       "collocations": [
         "a hamster wheel"
+      ],
+      "usage": "说把仓鼠当宠物养用 keep a hamster as a pet。",
+      "phrases": [
+        {
+          "text": "hamster wheel",
+          "zh": "仓鼠跑轮"
+        },
+        {
+          "text": "pet hamster",
+          "zh": "宠物仓鼠"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "mouse",
+      "zh": "小鼠",
+      "note": "宠物店里的仓鼠不是 mouse，仓鼠尾巴通常很短。",
+      "senseId": "animal",
+      "entryId": "mouse",
+      "ipa": "/maʊs/"
+    },
+    {
+      "type": "confusable",
+      "text": "guinea pig",
+      "zh": "豚鼠",
+      "note": "另一种常见宠物，体型通常比仓鼠大。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "金色仓鼠用前爪捧种子，突出鼓起的颊囊和短尾。",
   "forms": [

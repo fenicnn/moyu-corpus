@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "zebra",
   "kind": "word",
   "text": "zebra",
@@ -25,8 +25,16 @@
           "hint": "斑马，单数"
         }
       ],
-      "collocations": [
-        "a herd of zebras"
+      "usage": "描述斑马身上的黑白条纹用 black and white stripes。",
+      "phrases": [
+        {
+          "text": "a herd of zebras",
+          "zh": "一群斑马"
+        },
+        {
+          "text": "zebra crossing",
+          "zh": "斑马线（英式）"
+        }
       ]
     }
   ],
@@ -34,7 +42,25 @@
     {
       "type": "related",
       "entryId": "horse",
-      "note": "斑马和马同属马科。"
+      "note": "斑马和马同属马科。",
+      "text": "horse",
+      "ipa": "/hɔrs/",
+      "zh": "马",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "stripes",
+      "zh": "条纹",
+      "note": "斑马身上是长条纹，斑点则叫 spots。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "foal",
+      "zh": "斑马驹",
+      "note": "和幼马一样可叫 foal。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",

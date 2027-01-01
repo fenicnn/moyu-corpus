@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "close",
   "kind": "word",
   "text": "close",
@@ -33,10 +33,46 @@
       "collocations": [
         "close a door"
       ],
-      "usage": "动词“关上”的结尾读 /z/。形容词“近的”的结尾读 /s/。"
+      "usage": "动词“关上”的结尾读 /z/。形容词“近的”的结尾读 /s/。close the door 表示关门，门关着的状态用 be closed。",
+      "phrases": [
+        {
+          "text": "close up",
+          "zh": "关店打烊"
+        },
+        {
+          "text": "close the lid",
+          "zh": "盖上盖子"
+        }
+      ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "shut",
+      "zh": "关上",
+      "note": "关门窗时常可互换，shut 有时语气更直接。",
+      "senseId": "action"
+    },
+    {
+      "type": "antonym",
+      "text": "open",
+      "zh": "打开",
+      "note": "对门、窗或书做相反动作。",
+      "senseId": "action",
+      "entryId": "open",
+      "ipa": "/ˈoʊpən/"
+    },
+    {
+      "type": "confusable",
+      "text": "lock",
+      "zh": "锁上",
+      "note": "关了门不一定上锁。",
+      "senseId": "action",
+      "entryId": "lock",
+      "ipa": "/lɑk/"
+    }
+  ],
   "visual": "A",
   "reason": "手掌向下压盒盖，只剩窄缝。",
   "mainImage": {

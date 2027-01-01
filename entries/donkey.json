@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "donkey",
   "kind": "word",
   "text": "donkey",
@@ -25,8 +25,16 @@
           "hint": "驴，复数"
         }
       ],
-      "collocations": [
-        "a pack donkey"
+      "usage": "描述驴背着东西走用 carry a load，骑驴用 ride a donkey。",
+      "phrases": [
+        {
+          "text": "a pack donkey",
+          "zh": "驮货的驴"
+        },
+        {
+          "text": "as stubborn as a donkey",
+          "zh": "像驴一样倔"
+        }
       ]
     }
   ],
@@ -34,7 +42,25 @@
     {
       "type": "related",
       "entryId": "horse",
-      "note": "驴的耳朵通常更长，尾端有毛簇。"
+      "note": "驴的耳朵通常更长，尾端有毛簇。",
+      "text": "horse",
+      "ipa": "/hɔrs/",
+      "zh": "马",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "mule",
+      "zh": "骡子",
+      "note": "通常由公驴和母马杂交而来。",
+      "senseId": "animal"
+    },
+    {
+      "type": "synonym",
+      "text": "ass",
+      "zh": "驴",
+      "note": "也可能是骂人的话，日常说动物用 donkey 更稳妥。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",

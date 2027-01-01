@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "nod",
   "kind": "word",
   "text": "nod",
@@ -32,10 +32,45 @@
       ],
       "collocations": [
         "nod in agreement"
+      ],
+      "usage": "nod to someone 可表示点头致意，nod in agreement 表示点头赞同。",
+      "phrases": [
+        {
+          "text": "nod off",
+          "zh": "打盹"
+        },
+        {
+          "text": "nod your head",
+          "zh": "点头"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "She noded twice.",
+          "correct": "She nodded twice.",
+          "note": "加 ed 前双写 d。"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "shake",
+      "zh": "摇动",
+      "note": "在常见英语语境中，shake your head 常表示否定。",
+      "senseId": "action",
+      "entryId": "shake",
+      "ipa": "/ʃeɪk/"
+    },
+    {
+      "type": "confusable",
+      "text": "bow",
+      "zh": "鞠躬",
+      "note": "往往连上身一起前倾。",
+      "senseId": "action"
+    }
+  ],
   "visual": "A",
   "reason": "侧面低头姿态配合上下弧形箭头，提示点头时头部往复运动的方向。",
   "mainImage": {

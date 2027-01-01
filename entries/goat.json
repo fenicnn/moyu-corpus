@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "goat",
   "kind": "word",
   "text": "goat",
@@ -25,8 +25,16 @@
           "hint": "山羊，复数"
         }
       ],
-      "collocations": [
-        "goat cheese"
+      "usage": "说养山羊用 keep goats，山羊吃草可以用 graze。",
+      "phrases": [
+        {
+          "text": "goat cheese",
+          "zh": "山羊奶酪"
+        },
+        {
+          "text": "get someone's goat",
+          "zh": "惹恼某人"
+        }
       ]
     }
   ],
@@ -34,7 +42,25 @@
     {
       "type": "related",
       "entryId": "sheep",
-      "note": "sheep 指绵羊，goat 指山羊。"
+      "note": "sheep 指绵羊，goat 指山羊。",
+      "text": "sheep",
+      "ipa": "/ʃip/",
+      "zh": "绵羊",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "kid",
+      "zh": "小山羊",
+      "note": "农场语境中也可能指小山羊，日常更常指孩子。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "billy goat",
+      "zh": "公山羊",
+      "note": "强调雄性，母山羊可叫 nanny goat。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",

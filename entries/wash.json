@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "wash",
   "kind": "word",
   "text": "wash",
@@ -32,14 +32,49 @@
       ],
       "collocations": [
         "wash the dishes"
+      ],
+      "usage": "wash your hands with soap 中 with 表示使用的清洁用品。",
+      "phrases": [
+        {
+          "text": "wash up",
+          "zh": "洗手洗脸，洗餐具"
+        },
+        {
+          "text": "wash away",
+          "zh": "冲走"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "rinse",
+      "zh": "冲洗",
+      "note": "常用清水冲去残留物。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "wipe",
+      "zh": "擦拭",
+      "note": "常用布或纸擦表面。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "washable",
+      "zh": "可水洗的",
+      "note": "说明物品能用水洗。"
+    }
+  ],
   "visual": "S",
   "reason": "水龙头下沾满泡沫的双手清楚展示清洗动作。",
   "mainImage": {
     "sha256": "14db038ea5a0d54210b47f2104b18331bd3f0271f4250db776d42f4937d97d31",
     "alt": "水龙头下双手相互搓洗，手上有白色泡沫。"
-  }
+  },
+  "wordParts": [
+    "wash + -able → washable，表示可以洗的。"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "chew",
   "kind": "word",
   "text": "chew",
@@ -30,8 +30,16 @@
           "hint": "咀嚼，过去式"
         }
       ],
-      "collocations": [
-        "chew gum"
+      "usage": "chew on something 强调持续咬嚼，chew something up 强调嚼碎。",
+      "phrases": [
+        {
+          "text": "chew gum",
+          "zh": "嚼口香糖"
+        },
+        {
+          "text": "chew on an idea",
+          "zh": "仔细琢磨想法"
+        }
       ]
     }
   ],
@@ -39,7 +47,25 @@
     {
       "type": "related",
       "entryId": "swallow",
-      "note": "先咀嚼，再吞咽。"
+      "note": "先咀嚼，再吞咽。",
+      "text": "swallow",
+      "ipa": "/ˈswɑloʊ/",
+      "zh": "吞咽",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "munch",
+      "zh": "津津有味地嚼",
+      "note": "常带有能听到咀嚼声的感觉。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "bite",
+      "zh": "咬",
+      "note": "强调牙齿咬下去这一下。",
+      "senseId": "action"
     }
   ],
   "visual": "A",

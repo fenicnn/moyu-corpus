@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "clap",
   "kind": "word",
   "text": "clap",
@@ -30,12 +30,42 @@
           "hint": "拍手，鼓掌，过去式"
         }
       ],
-      "collocations": [
-        "clap your hands"
+      "usage": "为某人鼓掌用 clap for someone，跟着节奏拍手用 clap along。",
+      "phrases": [
+        {
+          "text": "clap your hands",
+          "zh": "拍手"
+        },
+        {
+          "text": "clap along to the music",
+          "zh": "随音乐拍手"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "They claped for us.",
+          "correct": "They clapped for us.",
+          "note": "重读闭音节结尾，先双写 p 再加 ed。"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "applaud",
+      "zh": "鼓掌称赞",
+      "note": "更强调赞许，可直接接表演者。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "cheer",
+      "zh": "欢呼",
+      "note": "常通过喊声表示支持。",
+      "senseId": "action"
+    }
+  ],
   "visual": "A",
   "reason": "观众面向舞台拍手，避免合十姿势。",
   "mainImage": {

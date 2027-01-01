@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "snake",
   "kind": "word",
   "text": "snake",
@@ -27,10 +27,36 @@
       ],
       "collocations": [
         "a grass snake"
+      ],
+      "usage": "描述蛇在地上蜿蜒爬行用 slither，蜕皮用 shed its skin。",
+      "phrases": [
+        {
+          "text": "snake bite",
+          "zh": "蛇咬伤"
+        },
+        {
+          "text": "venomous snake",
+          "zh": "毒蛇"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "serpent",
+      "zh": "蛇",
+      "note": "更常出现在神话或文学中。",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "worm",
+      "zh": "蠕虫",
+      "note": "蚯蚓等细长软体动物也能蠕动，却没有蛇的鳞片。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "草蛇在落叶上蜿蜒前行，头尾连贯、无肢。",
   "forms": [

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "point",
   "kind": "word",
   "text": "point",
@@ -32,6 +32,24 @@
       ],
       "collocations": [
         "point at something"
+      ],
+      "usage": "point at 常指具体对象，point to 也可表示指明方向或证据所示，两者有重叠。",
+      "phrases": [
+        {
+          "text": "point out",
+          "zh": "指出"
+        },
+        {
+          "text": "point the way",
+          "zh": "指路"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "He pointed to me the exit.",
+          "correct": "He pointed out the exit to me.",
+          "note": "要说向某人指出出口，用 point out something to someone。"
+        }
       ]
     },
     {
@@ -46,6 +64,18 @@
           "zh": "我明白你的意思。",
           "target": "point",
           "hint": "要点，观点，名词"
+        },
+        {
+          "en": "You made a good point about cost.",
+          "zh": "你关于成本的观点很有道理。",
+          "target": "point",
+          "hint": "观点，单数"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "get to the point",
+          "zh": "言归正传"
         }
       ]
     },
@@ -61,11 +91,45 @@
           "zh": "我们以一分之差获胜。",
           "target": "point",
           "hint": "分，单数"
+        },
+        {
+          "en": "Each correct answer earns two points.",
+          "zh": "每答对一题得两分。",
+          "target": "points",
+          "hint": "分数单位，复数"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "score a point",
+          "zh": "得一分"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "gesture",
+      "zh": "示意",
+      "note": "可以用手或头示意，未必伸出手指。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "aim",
+      "zh": "瞄准",
+      "note": "强调对准目标以便击中。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "argument",
+      "zh": "论点",
+      "note": "更强调用理由支持一个主张。",
+      "senseId": "idea"
+    }
+  ],
   "visual": "A",
   "reason": "伸出食指指向远处山峰。",
   "mainImage": {

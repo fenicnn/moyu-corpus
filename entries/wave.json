@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "wave",
   "kind": "word",
   "text": "wave",
@@ -32,6 +32,17 @@
       ],
       "collocations": [
         "wave goodbye"
+      ],
+      "usage": "wave at someone 表示向某人挥手，wave goodbye 表示挥手道别。",
+      "phrases": [
+        {
+          "text": "wave back",
+          "zh": "挥手回应"
+        },
+        {
+          "text": "wave someone over",
+          "zh": "挥手叫人过来"
+        }
       ]
     },
     {
@@ -46,11 +57,56 @@
           "zh": "一个大浪让船摇晃起来。",
           "target": "wave",
           "hint": "波浪，名词"
+        },
+        {
+          "en": "The waves washed over our feet.",
+          "zh": "海浪漫过了我们的脚。",
+          "target": "waves",
+          "hint": "波浪，复数"
+        }
+      ]
+    },
+    {
+      "id": "surge",
+      "pos": "n",
+      "level": "extended",
+      "zh": "一阵，一波",
+      "en": "a sudden strong increase in a feeling or activity",
+      "examples": [
+        {
+          "en": "A wave of relief swept over me.",
+          "zh": "我顿时松了一口气。",
+          "target": "wave",
+          "hint": "一阵，单数"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "shake",
+      "zh": "摇动",
+      "note": "shake hands 是握手，不能表示远远挥手。",
+      "senseId": "action",
+      "entryId": "shake",
+      "ipa": "/ʃeɪk/"
+    },
+    {
+      "type": "related",
+      "text": "gesture",
+      "zh": "打手势",
+      "note": "挥手是其中一种手势。",
+      "senseId": "action"
+    },
+    {
+      "type": "related",
+      "text": "ripple",
+      "zh": "涟漪",
+      "note": "指水面上的细小波纹。",
+      "senseId": "water"
+    }
+  ],
   "visual": "A",
   "reason": "挥动的手掌与海浪的浪头外形差异明显。",
   "mainImage": {

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "bend",
   "kind": "word",
   "text": "bend",
@@ -32,6 +32,39 @@
       ],
       "collocations": [
         "bend forward"
+      ],
+      "usage": "bend your knees 指屈膝，bend over 指上身前倾，未必蹲下。",
+      "phrases": [
+        {
+          "text": "bend down",
+          "zh": "弯下身"
+        },
+        {
+          "text": "bend the rules",
+          "zh": "通融变通"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I bended my knees.",
+          "correct": "I bent my knees.",
+          "note": "过去式和过去分词都是 bent。"
+        }
+      ]
+    },
+    {
+      "id": "curve",
+      "pos": "n",
+      "level": "extended",
+      "zh": "弯道",
+      "en": "a place where a road or river changes direction",
+      "examples": [
+        {
+          "en": "Slow down before the bend.",
+          "zh": "进弯道前先减速。",
+          "target": "bend",
+          "hint": "弯道，单数"
+        }
       ]
     }
   ],
@@ -39,7 +72,34 @@
     {
       "type": "related",
       "entryId": "duck",
-      "note": "弯腰可以是为了迅速低头躲避。"
+      "note": "弯腰可以是为了迅速低头躲避。",
+      "text": "duck",
+      "ipa": "/dʌk/",
+      "zh": "鸭子",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "stoop",
+      "zh": "俯身",
+      "note": "强调头和肩向前弯下。",
+      "senseId": "action"
+    },
+    {
+      "type": "antonym",
+      "text": "straighten",
+      "zh": "伸直",
+      "note": "把弯曲的膝盖伸直可说 straighten your knees。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "kneel",
+      "zh": "跪下",
+      "note": "强调膝盖着地。",
+      "senseId": "action",
+      "entryId": "kneel",
+      "ipa": "/nil/"
     }
   ],
   "visual": "S",

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "wolf",
   "kind": "word",
   "text": "wolf",
@@ -25,17 +25,64 @@
           "hint": "狼，复数"
         }
       ],
-      "collocations": [
-        "a pack of wolves"
+      "usage": "表示这种动物时，复数为 wolves。狼群用 pack，狼嚎用 howl，描述对着月亮嚎叫可以用 howl at the moon。",
+      "phrases": [
+        {
+          "text": "a pack of wolves",
+          "zh": "一群狼"
+        },
+        {
+          "text": "cry wolf",
+          "zh": "谎报警情"
+        }
       ],
-      "usage": "表示这种动物时，复数为 wolves。"
+      "mistakes": [
+        {
+          "wrong": "Two wolfs crossed the path.",
+          "correct": "Two wolves crossed the path.",
+          "note": "表示狼的名词复数将 f 改为 ves。"
+        }
+      ]
+    },
+    {
+      "id": "devour",
+      "pos": "v",
+      "level": "extended",
+      "zh": "狼吞虎咽",
+      "en": "to eat something very quickly",
+      "examples": [
+        {
+          "en": "Don't wolf down your lunch.",
+          "zh": "午饭别吃得那么急。",
+          "target": "wolf",
+          "hint": "狼吞虎咽，原形"
+        }
+      ]
     }
   ],
   "relations": [
     {
       "type": "related",
       "entryId": "fox",
-      "note": "狐狸通常比狼小，口鼻也更尖。"
+      "note": "狐狸通常比狼小，口鼻也更尖。",
+      "text": "fox",
+      "ipa": "/fɑks/",
+      "zh": "狐狸",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "coyote",
+      "zh": "郊狼",
+      "note": "北美常见的另一种犬科动物，通常比狼小。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "pup",
+      "zh": "狼崽",
+      "note": "也可指幼犬，强调狼崽可说 wolf pup。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",

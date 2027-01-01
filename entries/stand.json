@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "stand",
   "kind": "word",
   "text": "stand",
@@ -32,6 +32,24 @@
       ],
       "collocations": [
         "stand still"
+      ],
+      "usage": "stand up 是站起来，stand still 是站着不动。",
+      "phrases": [
+        {
+          "text": "stand out",
+          "zh": "显眼"
+        },
+        {
+          "text": "stand by",
+          "zh": "支持，待命"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "We standed in line.",
+          "correct": "We stood in line.",
+          "note": "过去式和过去分词都是 stood。"
+        }
       ]
     },
     {
@@ -46,11 +64,55 @@
           "zh": "我受不了这噪声。",
           "target": "stand",
           "hint": "忍受，原形"
+        },
+        {
+          "en": "She can't stand waiting in line.",
+          "zh": "她受不了排队等候。",
+          "target": "stand",
+          "hint": "忍受，原形"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "can't stand the heat",
+          "zh": "受不了炎热"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "antonym",
+      "text": "sit",
+      "zh": "坐下",
+      "note": "与站立姿势相对。",
+      "senseId": "action",
+      "entryId": "sit",
+      "ipa": "/sɪt/"
+    },
+    {
+      "type": "confusable",
+      "text": "rise",
+      "zh": "起身",
+      "note": "侧重从低处起来的动作。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "standing",
+      "zh": "站立的",
+      "note": "standing room 指站立空间。"
+    },
+    {
+      "type": "synonym",
+      "text": "bear",
+      "zh": "忍受",
+      "note": "都能搭配 can't，stand 更口语化。",
+      "senseId": "tolerate",
+      "entryId": "bear",
+      "ipa": "/bɛr/"
+    }
+  ],
   "visual": "S",
   "reason": "全身直立、双脚着地，便于与坐姿对比。",
   "mainImage": {

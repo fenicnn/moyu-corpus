@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "owl",
   "kind": "word",
   "text": "owl",
@@ -27,6 +27,17 @@
       ],
       "collocations": [
         "a barn owl"
+      ],
+      "usage": "描述猫头鹰低沉的鸣叫常用 hoot，停在树枝上用 perch on a branch。",
+      "phrases": [
+        {
+          "text": "night owl",
+          "zh": "夜猫子"
+        },
+        {
+          "text": "barn owl",
+          "zh": "仓鸮"
+        }
       ]
     }
   ],
@@ -34,7 +45,24 @@
     {
       "type": "related",
       "entryId": "bat",
-      "note": "蝙蝠是哺乳动物，猫头鹰是鸟。"
+      "note": "蝙蝠是哺乳动物，猫头鹰是鸟。",
+      "text": "bat",
+      "ipa": "/bæt/",
+      "zh": "蝙蝠",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "lark",
+      "zh": "云雀",
+      "note": "形容作息时，早起型的人可叫 lark，与 night owl 相对。",
+      "senseId": "animal"
+    },
+    {
+      "type": "family",
+      "text": "owlet",
+      "zh": "幼鸮",
+      "note": "指年幼的猫头鹰。"
     }
   ],
   "visual": "S",

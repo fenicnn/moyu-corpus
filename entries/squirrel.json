@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "squirrel",
   "kind": "word",
   "text": "squirrel",
@@ -27,10 +27,36 @@
       ],
       "collocations": [
         "a gray squirrel"
+      ],
+      "usage": "说松鼠把坚果藏起来过冬用 store nuts for winter。",
+      "phrases": [
+        {
+          "text": "gray squirrel",
+          "zh": "灰松鼠"
+        },
+        {
+          "text": "squirrel away",
+          "zh": "积攒，藏起"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "chipmunk",
+      "zh": "花栗鼠",
+      "note": "常指有醒目条纹的一类小松鼠。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "acorn",
+      "zh": "橡子",
+      "note": "松鼠常收集的橡树果实。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "灰松鼠抓住树干，蓬松大尾巴弯向背部。",
   "forms": [

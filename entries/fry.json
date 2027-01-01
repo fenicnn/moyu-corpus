@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "fry",
   "kind": "word",
   "text": "fry",
@@ -32,14 +32,53 @@
       ],
       "collocations": [
         "fry an egg"
+      ],
+      "usage": "煎蛋常用 fry an egg，强调油量时可区分 pan-fry 和 deep-fry。",
+      "phrases": [
+        {
+          "text": "stir-fry vegetables",
+          "zh": "快炒蔬菜"
+        },
+        {
+          "text": "deep-fry",
+          "zh": "油炸"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "bake",
+      "zh": "烘烤",
+      "note": "通常用烤箱的干热烤制。",
+      "senseId": "action",
+      "entryId": "bake",
+      "ipa": "/beɪk/"
+    },
+    {
+      "type": "confusable",
+      "text": "boil",
+      "zh": "水煮",
+      "note": "通常把食物放入沸水中。",
+      "senseId": "action",
+      "entryId": "boil",
+      "ipa": "/bɔɪl/"
+    },
+    {
+      "type": "family",
+      "text": "fried",
+      "zh": "煎炸过的",
+      "note": "如 fried rice 表示炒饭。"
+    }
+  ],
   "visual": "A",
   "reason": "平底锅里蛋白边缘冒油泡。",
   "mainImage": {
     "sha256": "09753b1c85e5a9258bbcc029af051765be44d3d7496f9bbb745c8ffa344464b4",
     "alt": "平底锅里煎着鸡蛋。"
-  }
+  },
+  "wordParts": [
+    "fry + -ing → frying，加 -ing 时保留 y。"
+  ]
 }

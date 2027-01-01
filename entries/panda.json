@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "panda",
   "kind": "word",
   "text": "panda",
@@ -28,14 +28,42 @@
       "collocations": [
         "a giant panda"
       ],
-      "usage": "通常指大熊猫。小熊猫用 red panda。"
+      "usage": "通常指大熊猫。小熊猫用 red panda。说以竹子为食用 feed on bamboo，bamboo 在这里通常不可数。",
+      "phrases": [
+        {
+          "text": "giant panda",
+          "zh": "大熊猫"
+        },
+        {
+          "text": "panda cub",
+          "zh": "大熊猫幼崽"
+        }
+      ]
     }
   ],
   "relations": [
     {
       "type": "related",
       "entryId": "bear",
-      "note": "大熊猫属于熊科。"
+      "note": "大熊猫属于熊科。",
+      "text": "bear",
+      "ipa": "/bɛr/",
+      "zh": "熊",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "red panda",
+      "zh": "小熊猫",
+      "note": "是另一种动物，不能用来指大熊猫幼崽。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "bamboo",
+      "zh": "竹子",
+      "note": "说熊猫吃竹笋时用 bamboo shoots。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",

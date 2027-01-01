@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "hold",
   "kind": "word",
   "text": "hold",
@@ -32,6 +32,24 @@
       ],
       "collocations": [
         "hold hands"
+      ],
+      "usage": "hold someone's hand 指握住某人的手，hold hands 表示互相牵手。",
+      "phrases": [
+        {
+          "text": "hold on",
+          "zh": "等一下，抓紧"
+        },
+        {
+          "text": "hold still",
+          "zh": "保持不动"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "She holded my hand.",
+          "correct": "She held my hand.",
+          "note": "过去式和过去分词都是 held。"
+        }
       ]
     },
     {
@@ -46,11 +64,54 @@
           "zh": "我们计划召开一次会议。",
           "target": "hold",
           "hint": "举办，原形"
+        },
+        {
+          "en": "Our school held a concert last Friday.",
+          "zh": "学校上周五办了一场音乐会。",
+          "target": "held",
+          "hint": "举办，过去式"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "hold an election",
+          "zh": "举行选举"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "grip",
+      "zh": "紧握",
+      "note": "比 hold 更强调力度。",
+      "senseId": "action"
+    },
+    {
+      "type": "antonym",
+      "text": "let go of",
+      "zh": "放开",
+      "note": "表示结束抓握。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "grab",
+      "zh": "抓住",
+      "note": "强调开始抓的瞬间。",
+      "senseId": "action",
+      "entryId": "grab",
+      "ipa": "/ɡræb/"
+    },
+    {
+      "type": "synonym",
+      "text": "host",
+      "zh": "主办",
+      "note": "强调担任东道主，也可指主持节目。",
+      "senseId": "event"
+    }
+  ],
   "visual": "A",
   "reason": "双手从两侧握住胸前的小纸箱。",
   "mainImage": {

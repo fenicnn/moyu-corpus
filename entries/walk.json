@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "walk",
   "kind": "word",
   "text": "walk",
@@ -32,6 +32,24 @@
       ],
       "collocations": [
         "walk home"
+      ],
+      "usage": "walk to school 是走去学校，walk home 中 home 作副词，前面不加 to。",
+      "phrases": [
+        {
+          "text": "walk the dog",
+          "zh": "遛狗"
+        },
+        {
+          "text": "walk away",
+          "zh": "走开"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I walked to home.",
+          "correct": "I walked home.",
+          "note": "home 在这里作地点副词，无需 to。"
+        }
       ]
     },
     {
@@ -46,6 +64,12 @@
           "zh": "我们去散步吧。",
           "target": "walk",
           "hint": "散步，名词"
+        },
+        {
+          "en": "A short walk helps me think.",
+          "zh": "散一小会儿步有助于我思考。",
+          "target": "walk",
+          "hint": "散步，名词单数"
         }
       ]
     }
@@ -54,7 +78,32 @@
     {
       "type": "related",
       "entryId": "run",
-      "note": "步行时始终有一只脚接触地面，跑步通常有腾空阶段。"
+      "note": "步行时始终有一只脚接触地面，跑步通常有腾空阶段。",
+      "text": "run",
+      "ipa": "/rʌn/",
+      "zh": "跑，奔跑",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "stroll",
+      "zh": "漫步",
+      "note": "强调悠闲、不赶时间。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "march",
+      "zh": "齐步走",
+      "note": "常强调有节奏或坚定的步伐。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "stroll",
+      "zh": "闲逛",
+      "note": "更强调轻松悠闲的散步。",
+      "senseId": "outing"
     }
   ],
   "visual": "A",
@@ -62,5 +111,8 @@
   "mainImage": {
     "sha256": "cbdd4ce9849fb976d0d3997cb99acda039d0fd530ca74650ac65d4fcbdcf4a12",
     "alt": "女子在公园小径上迈步行走。"
-  }
+  },
+  "wordParts": [
+    "walk + -er → walker，可以指步行者或助行器。"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "wake",
   "kind": "word",
   "text": "wake",
@@ -31,8 +31,23 @@
           "hint": "醒来，唤醒，过去式"
         }
       ],
-      "collocations": [
-        "wake up early"
+      "usage": "wake up 可以自己醒，也能叫醒别人。宾语为代词时放在中间，如 wake me up。",
+      "phrases": [
+        {
+          "text": "wake up early",
+          "zh": "早醒"
+        },
+        {
+          "text": "wake up to",
+          "zh": "开始意识到"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Wake up me at six.",
+          "correct": "Wake me up at six.",
+          "note": "宾语为人称代词时放在 wake 和 up 之间。"
+        }
       ]
     }
   ],
@@ -40,7 +55,32 @@
     {
       "type": "related",
       "entryId": "sleep",
-      "note": "醒来意味着睡眠结束。"
+      "note": "醒来意味着睡眠结束。",
+      "text": "sleep",
+      "ipa": "/slip/",
+      "zh": "睡觉",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "awaken",
+      "zh": "醒来，唤醒",
+      "note": "语体较正式，常用于抽象感受。",
+      "senseId": "action"
+    },
+    {
+      "type": "antonym",
+      "text": "fall asleep",
+      "zh": "入睡",
+      "note": "从清醒进入睡眠。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "awake",
+      "zh": "醒着的",
+      "note": "be awake 表示已经醒着的状态。",
+      "senseId": "action"
     }
   ],
   "visual": "A",

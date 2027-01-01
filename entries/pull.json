@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "pull",
   "kind": "word",
   "text": "pull",
@@ -32,10 +32,45 @@
       ],
       "collocations": [
         "pull a rope"
+      ],
+      "usage": "pull the door toward you 是把门拉向自己，pull on the rope 强调用力拽绳子。",
+      "phrases": [
+        {
+          "text": "pull over",
+          "zh": "靠边停车"
+        },
+        {
+          "text": "pull out",
+          "zh": "拔出"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "antonym",
+      "text": "push",
+      "zh": "推",
+      "note": "施力让东西远离自己。",
+      "senseId": "action",
+      "entryId": "push",
+      "ipa": "/pʊʃ/"
+    },
+    {
+      "type": "synonym",
+      "text": "tug",
+      "zh": "用力拽",
+      "note": "常指短促地拉一下。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "drag",
+      "zh": "拖",
+      "note": "通常沿着地面费力地拉。",
+      "senseId": "action"
+    }
+  ],
   "visual": "A",
   "reason": "人走在车前，拉紧身后的车绳。",
   "mainImage": {

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "bear",
   "kind": "word",
   "text": "bear",
@@ -27,6 +27,17 @@
       ],
       "collocations": [
         "a brown bear"
+      ],
+      "usage": "说一只熊用 a bear，指熊这种动物常用复数 Bears。",
+      "phrases": [
+        {
+          "text": "polar bear",
+          "zh": "北极熊"
+        },
+        {
+          "text": "grizzly bear",
+          "zh": "灰熊"
+        }
       ]
     },
     {
@@ -52,7 +63,20 @@
           "hint": "忍受，过去式"
         }
       ],
-      "usage": "过去式 bore，表示忍受时过去分词为 borne。"
+      "usage": "过去式 bore，表示忍受时过去分词为 borne。",
+      "mistakes": [
+        {
+          "wrong": "I can't bare the heat.",
+          "correct": "I can't bear the heat.",
+          "note": "表示忍受用 bear，bare 作动词表示露出。"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "can't bear to watch",
+          "zh": "不忍心看"
+        }
+      ]
     },
     {
       "id": "carry",
@@ -76,6 +100,12 @@
           "target": "bears",
           "hint": "承担，第三人称单数"
         }
+      ],
+      "phrases": [
+        {
+          "text": "bear the cost",
+          "zh": "承担费用"
+        }
       ]
     },
     {
@@ -85,14 +115,62 @@
       "zh": "生育",
       "en": "to give birth to a child",
       "usage": "表示某人出生常用 be born。",
-      "examples": []
+      "examples": [
+        {
+          "en": "I was born in May.",
+          "zh": "我出生在五月。",
+          "target": "born",
+          "hint": "出生，过去分词"
+        }
+      ]
     }
   ],
   "relations": [
     {
       "type": "related",
       "entryId": "panda",
-      "note": "大熊猫属于熊科。"
+      "note": "大熊猫属于熊科。",
+      "text": "panda",
+      "ipa": "/ˈpændə/",
+      "zh": "大熊猫",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "cub",
+      "zh": "幼兽",
+      "note": "熊宝宝叫 bear cub，幼狮也可叫 cub。",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "bare",
+      "zh": "裸露的",
+      "note": "与 bear 同音，bare feet 指赤脚。",
+      "senseId": "animal"
+    },
+    {
+      "type": "synonym",
+      "text": "stand",
+      "zh": "忍受",
+      "note": "否定句里 can't stand 更口语化。",
+      "senseId": "endure",
+      "entryId": "stand",
+      "ipa": "/stænd/"
+    },
+    {
+      "type": "synonym",
+      "text": "tolerate",
+      "zh": "容忍",
+      "note": "更正式，常用于行为或状况。",
+      "senseId": "endure"
+    },
+    {
+      "type": "synonym",
+      "text": "shoulder",
+      "zh": "承担",
+      "note": "常搭配责任或负担，含主动扛起的意味。",
+      "senseId": "carry"
     }
   ],
   "visual": "S",

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "chicken",
   "kind": "word",
   "text": "chicken",
@@ -28,7 +28,24 @@
       "collocations": [
         "raise chickens"
       ],
-      "usage": "作可数名词时指活鸡，与表示鸡肉的不可数用法区分。"
+      "usage": "作可数名词时指活鸡，与表示鸡肉的不可数用法区分。说养鸡用 raise chickens，说一群鸡可用 a flock of chickens。",
+      "phrases": [
+        {
+          "text": "chicken coop",
+          "zh": "鸡舍"
+        },
+        {
+          "text": "baby chick",
+          "zh": "刚孵出的小鸡"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "We bought two chicken for the farm.",
+          "correct": "We bought two chickens for the farm.",
+          "note": "数活鸡时用可数名词复数。"
+        }
+      ]
     },
     {
       "id": "meat",
@@ -53,10 +70,64 @@
           "hint": "鸡肉，不可数"
         }
       ],
-      "usage": "指鸡肉时通常不可数，指活鸡时可数。"
+      "usage": "指鸡肉时通常不可数，指活鸡时可数。",
+      "phrases": [
+        {
+          "text": "chicken soup",
+          "zh": "鸡汤"
+        },
+        {
+          "text": "roast chicken",
+          "zh": "烤鸡"
+        }
+      ]
+    },
+    {
+      "id": "coward",
+      "pos": "n",
+      "level": "extended",
+      "zh": "胆小鬼（口语）",
+      "en": "someone who is too afraid to do something",
+      "examples": [
+        {
+          "en": "They called me a chicken for staying on shore.",
+          "zh": "我留在岸上，他们就说我是胆小鬼。",
+          "target": "chicken",
+          "hint": "胆小鬼，单数"
+        }
+      ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "related",
+      "text": "hen",
+      "zh": "母鸡",
+      "note": "指成年母鸡，谈下蛋时更具体。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "rooster",
+      "zh": "公鸡",
+      "note": "美式英语里指成年雄鸡。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "chick",
+      "zh": "雏鸡",
+      "note": "指刚孵出或年幼的鸡，也可指其他雏鸟。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "poultry",
+      "zh": "禽肉",
+      "note": "范围还包括火鸡肉和鸭肉等。",
+      "senseId": "meat"
+    }
+  ],
   "visual": "S",
   "reason": "左边展示活鸡，右边用烤鸡腿和切片鸡胸肉表现食物义。",
   "forms": [

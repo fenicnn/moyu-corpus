@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "frog",
   "kind": "word",
   "text": "frog",
@@ -27,10 +27,36 @@
       ],
       "collocations": [
         "a tree frog"
+      ],
+      "usage": "青蛙跳进池塘可说 hop into the pond，描述蛙鸣用 croak。",
+      "phrases": [
+        {
+          "text": "tree frog",
+          "zh": "树蛙"
+        },
+        {
+          "text": "have a frog in your throat",
+          "zh": "嗓子发哑"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "toad",
+      "zh": "蟾蜍",
+      "note": "日常用语中常指皮肤粗糙的蛙类。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "tadpole",
+      "zh": "蝌蚪",
+      "note": "指青蛙等两栖动物的幼体。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "绿蛙蹲在池塘边，鼓眼和折叠的长后腿完整。",
   "forms": [

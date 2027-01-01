@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "kick",
   "kind": "word",
   "text": "kick",
@@ -32,10 +32,59 @@
       ],
       "collocations": [
         "kick a ball"
+      ],
+      "usage": "kick the ball to me 是把球踢给我，kick the ball at me 则是朝我踢来。",
+      "phrases": [
+        {
+          "text": "kick off",
+          "zh": "开始，开球"
+        },
+        {
+          "text": "kick a habit",
+          "zh": "戒掉习惯"
+        }
+      ]
+    },
+    {
+      "id": "thrill",
+      "pos": "n",
+      "level": "extended",
+      "zh": "乐趣，刺激",
+      "en": "a feeling of excitement or pleasure",
+      "examples": [
+        {
+          "en": "I get a kick out of solving puzzles.",
+          "zh": "解谜让我很有成就感。",
+          "target": "kick",
+          "hint": "乐趣，名词单数"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "hit",
+      "zh": "击打",
+      "note": "不限定用脚。",
+      "senseId": "action",
+      "entryId": "hit",
+      "ipa": "/hɪt/"
+    },
+    {
+      "type": "synonym",
+      "text": "punt",
+      "zh": "凌空踢球",
+      "note": "特指手中放球后在落地前踢出。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "kicker",
+      "zh": "踢球手",
+      "note": "可指美式橄榄球中的踢球员。"
+    }
+  ],
   "visual": "S",
   "reason": "草地球场侧视，球员左脚稳稳支撑，右脚脚背刚触及足球，完整保留双腿、鞋和球，避免脚踩在球上。",
   "mainImage": {

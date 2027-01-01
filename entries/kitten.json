@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "kitten",
   "kind": "word",
   "text": "kitten",
@@ -25,8 +25,16 @@
           "hint": "小猫，幼猫，复数"
         }
       ],
-      "collocations": [
-        "a litter of kittens"
+      "usage": "说领养小猫用 adopt a kitten，窝里的小猫可以用 litter 来数。",
+      "phrases": [
+        {
+          "text": "a litter of kittens",
+          "zh": "一窝小猫"
+        },
+        {
+          "text": "newborn kitten",
+          "zh": "刚出生的小猫"
+        }
       ]
     }
   ],
@@ -34,7 +42,27 @@
     {
       "type": "related",
       "entryId": "cat",
-      "note": "kitten 专指幼猫。"
+      "note": "kitten 专指幼猫。",
+      "text": "cat",
+      "ipa": "/kæt/",
+      "zh": "猫",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "kitty",
+      "zh": "猫咪",
+      "note": "亲昵叫法，成年猫也可以这样叫。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "puppy",
+      "zh": "幼犬",
+      "note": "同样表示幼崽，puppy 对应狗。",
+      "senseId": "animal",
+      "entryId": "puppy",
+      "ipa": "/ˈpʌpi/"
     }
   ],
   "visual": "A",

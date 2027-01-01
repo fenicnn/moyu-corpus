@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "sheep",
   "kind": "word",
   "text": "sheep",
@@ -25,17 +25,56 @@
           "hint": "绵羊，复数"
         }
       ],
-      "collocations": [
-        "a flock of sheep"
+      "usage": "单复数同形。表示多只时仍用 sheep。说放羊用 herd sheep，一群羊可以说 a flock of sheep。",
+      "phrases": [
+        {
+          "text": "a flock of sheep",
+          "zh": "一群绵羊"
+        },
+        {
+          "text": "count sheep",
+          "zh": "数羊入睡"
+        }
       ],
-      "usage": "单复数同形。表示多只时仍用 sheep。"
+      "mistakes": [
+        {
+          "wrong": "The two sheeps are grazing.",
+          "correct": "The two sheep are grazing.",
+          "note": "sheep 的复数仍是 sheep。"
+        }
+      ]
     }
   ],
   "relations": [
     {
       "type": "related",
       "entryId": "goat",
-      "note": "sheep 指绵羊，goat 指山羊。"
+      "note": "sheep 指绵羊，goat 指山羊。",
+      "text": "goat",
+      "ipa": "/ɡoʊt/",
+      "zh": "山羊",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "lamb",
+      "zh": "羔羊",
+      "note": "也可作不可数名词指羊羔肉。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "ewe",
+      "zh": "母羊",
+      "note": "特指成年母绵羊。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "ram",
+      "zh": "公羊",
+      "note": "特指成年公绵羊。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",

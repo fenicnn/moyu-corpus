@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "drive",
   "kind": "word",
   "text": "drive",
@@ -33,14 +33,72 @@
       ],
       "collocations": [
         "drive a car"
+      ],
+      "usage": "drive someone home 指开车送某人回家，home 前不加 to。",
+      "phrases": [
+        {
+          "text": "drive to work",
+          "zh": "开车上班"
+        },
+        {
+          "text": "drive away",
+          "zh": "驾车离开"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "He drived home.",
+          "correct": "He drove home.",
+          "note": "过去式 drove，过去分词 driven。"
+        }
+      ]
+    },
+    {
+      "id": "cause",
+      "pos": "v",
+      "level": "extended",
+      "zh": "使进入某种状态",
+      "en": "to cause someone to feel or act a certain way",
+      "examples": [
+        {
+          "en": "That noise will drive me crazy.",
+          "zh": "那噪声会把我逼疯的。",
+          "target": "drive",
+          "hint": "使陷入某种状态，原形"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "ride",
+      "zh": "乘坐",
+      "note": "坐别人的车可以说 ride in a car，驾驶员才 drive。",
+      "senseId": "action",
+      "entryId": "ride",
+      "ipa": "/raɪd/"
+    },
+    {
+      "type": "family",
+      "text": "driver",
+      "zh": "司机",
+      "note": "指驾车的人。"
+    },
+    {
+      "type": "family",
+      "text": "driveway",
+      "zh": "私家车道",
+      "note": "通常连接街道和车库。"
+    }
+  ],
   "visual": "A",
   "reason": "从副驾驶视角展示司机握方向盘并看向道路。",
   "mainImage": {
     "sha256": "bcc5d4120ba2e29946cbb91b92d6903804fb85f1034fa7281307f0091ef9e22d",
     "alt": "男子双手握住方向盘，望向前方道路。"
-  }
+  },
+  "wordParts": [
+    "drive 去掉末尾的 e 再加 -er 得 driver。"
+  ]
 }

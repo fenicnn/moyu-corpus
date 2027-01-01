@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "brush",
   "kind": "word",
   "text": "brush",
@@ -32,6 +32,17 @@
       ],
       "collocations": [
         "brush your hair"
+      ],
+      "usage": "刷自己的牙用 brush your teeth，梳别人的头发可以用 brush her hair。",
+      "phrases": [
+        {
+          "text": "brush off",
+          "zh": "掸掉，置之不理"
+        },
+        {
+          "text": "brush up on",
+          "zh": "温习"
+        }
       ]
     },
     {
@@ -46,15 +57,45 @@
           "zh": "用一把软刷子。",
           "target": "brush",
           "hint": "刷子，名词"
+        },
+        {
+          "en": "Clean the keys with a small brush.",
+          "zh": "用小刷子清洁琴键。",
+          "target": "brush",
+          "hint": "刷子，单数"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "comb",
+      "zh": "梳理",
+      "note": "用有齿的梳子梳头。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "scrub",
+      "zh": "用力擦洗",
+      "note": "比 brush 更强调反复用力。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "toothbrush",
+      "zh": "牙刷",
+      "note": "专门用来刷牙的刷子。"
+    }
+  ],
   "visual": "S",
   "reason": "浴室镜前，牙刷刷毛贴在牙齿上，手柄清晰可见，动作与工具同框。",
   "mainImage": {
     "sha256": "4f19321da2e4ef74b3002cd36ace27464ab2d1f30df3759b270e95add4debc81",
     "alt": "女子手持蓝色牙刷刷牙，刷头沾有白色泡沫。"
-  }
+  },
+  "wordParts": [
+    "tooth + brush → toothbrush，前一部分说明刷子的用途。"
+  ]
 }

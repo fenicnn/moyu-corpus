@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "grab",
   "kind": "word",
   "text": "grab",
@@ -32,10 +32,45 @@
       ],
       "collocations": [
         "grab a handle"
+      ],
+      "usage": "grab something 表示抓到，grab at something 表示伸手去抓，可能没抓到。",
+      "phrases": [
+        {
+          "text": "grab a bite",
+          "zh": "随便吃点"
+        },
+        {
+          "text": "grab someone's attention",
+          "zh": "吸引注意"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "snatch",
+      "zh": "一把夺走",
+      "note": "比 grab 更强调突然拿走。",
+      "senseId": "action"
+    },
+    {
+      "type": "antonym",
+      "text": "release",
+      "zh": "松开",
+      "note": "强调解除抓握，较正式。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "hold",
+      "zh": "握着",
+      "note": "侧重抓住后的持续状态。",
+      "senseId": "action",
+      "entryId": "hold",
+      "ipa": "/hoʊld/"
+    }
+  ],
   "visual": "A",
   "reason": "身体失衡时突然抓住栏杆。",
   "mainImage": {

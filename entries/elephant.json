@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "elephant",
   "kind": "word",
   "text": "elephant",
@@ -27,10 +27,43 @@
       ],
       "collocations": [
         "an elephant calf"
+      ],
+      "usage": "大象用鼻子拿东西可以说 pick something up with its trunk。",
+      "phrases": [
+        {
+          "text": "a herd of elephants",
+          "zh": "一群大象"
+        },
+        {
+          "text": "the elephant in the room",
+          "zh": "人人心知肚明却避而不谈的问题"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "related",
+      "text": "trunk",
+      "zh": "象鼻",
+      "note": "指长鼻子，也可表示树干。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "tusk",
+      "zh": "长牙",
+      "note": "指伸出口外的长牙，区别于普通牙齿 tooth。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "calf",
+      "zh": "象宝宝",
+      "note": "也可用于小牛和幼鲸。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "非洲草原象用长鼻卷起树枝，耳朵和鼻尖完整。",
   "forms": [

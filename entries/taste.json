@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "taste",
   "kind": "word",
   "text": "taste",
@@ -32,6 +32,17 @@
       ],
       "collocations": [
         "taste the soup"
+      ],
+      "usage": "人作主语时 taste the soup 指尝汤，汤作主语时 taste good 描述味道。",
+      "phrases": [
+        {
+          "text": "taste the difference",
+          "zh": "尝出差别"
+        },
+        {
+          "text": "taste a sample",
+          "zh": "品尝样品"
+        }
       ]
     },
     {
@@ -46,6 +57,12 @@
           "zh": "这茶有股甜味。",
           "target": "taste",
           "hint": "味道，名词"
+        },
+        {
+          "en": "The medicine left a bitter taste in my mouth.",
+          "zh": "药在我嘴里留下了一股苦味。",
+          "target": "taste",
+          "hint": "味道，名词单数"
         }
       ]
     },
@@ -61,15 +78,65 @@
           "zh": "这些浆果尝起来很酸。",
           "target": "taste",
           "hint": "尝起来，原形"
+        },
+        {
+          "en": "This soup tastes like chicken.",
+          "zh": "这汤尝起来有鸡肉味。",
+          "target": "tastes",
+          "hint": "尝起来，第三人称单数"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "This soup tastes deliciously.",
+          "correct": "This soup tastes delicious.",
+          "note": "描述汤本身的味道用形容词。"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "taste like",
+          "zh": "尝起来像"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "sample",
+      "zh": "试尝",
+      "note": "强调取少量尝试。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "smell",
+      "zh": "闻",
+      "note": "用鼻子辨别气味。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "tasty",
+      "zh": "好吃的",
+      "note": "带有好吃的正面评价。"
+    },
+    {
+      "type": "synonym",
+      "text": "flavor",
+      "zh": "风味",
+      "note": "除舌头感到的味道，还可包括香气。",
+      "senseId": "flavor"
+    }
+  ],
   "visual": "A",
   "reason": "厨师从锅里舀少量汤试味。",
   "mainImage": {
     "sha256": "a9cd5108002d2efd8772261cc16de62beff7f2d27fa4c616b96e27dcccc9e9cd",
     "alt": "厨师用小勺尝汤。"
-  }
+  },
+  "wordParts": [
+    "taste 去掉末尾的 e 再加 -y 得 tasty，表示美味的。"
+  ]
 }

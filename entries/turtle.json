@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "turtle",
   "kind": "word",
   "text": "turtle",
@@ -28,10 +28,35 @@
       "collocations": [
         "a sea turtle"
       ],
-      "usage": "美式英语中可泛指龟。强调海龟时用 sea turtle。"
+      "usage": "美式英语中可泛指龟。强调海龟时用 sea turtle。说龟把头缩回壳里用 pull its head into its shell。",
+      "phrases": [
+        {
+          "text": "sea turtle",
+          "zh": "海龟"
+        },
+        {
+          "text": "turtle shell",
+          "zh": "龟壳"
+        }
+      ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "tortoise",
+      "zh": "陆龟",
+      "note": "强调生活在陆地上的龟。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "hatchling",
+      "zh": "刚孵出的幼体",
+      "note": "可指刚从蛋里孵出的幼龟或幼鸟。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "淡水龟在木头上晒背，背甲与伸出的头、爪清晰。",
   "forms": [

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "kneel",
   "kind": "word",
   "text": "kneel",
@@ -31,12 +31,44 @@
           "hint": "跪下，跪着，过去式"
         }
       ],
-      "collocations": [
-        "kneel down"
+      "usage": "单膝跪地用 kneel on one knee，双膝跪地用 kneel on both knees。",
+      "phrases": [
+        {
+          "text": "kneel down",
+          "zh": "跪下"
+        },
+        {
+          "text": "kneel beside",
+          "zh": "跪在……旁边"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "bend",
+      "zh": "弯曲",
+      "note": "弯膝未必跪地。",
+      "senseId": "action",
+      "entryId": "bend",
+      "ipa": "/bɛnd/"
+    },
+    {
+      "type": "confusable",
+      "text": "squat",
+      "zh": "蹲下",
+      "note": "主要由脚支撑，膝盖不着地。",
+      "senseId": "action"
+    },
+    {
+      "type": "antonym",
+      "text": "stand up",
+      "zh": "站起来",
+      "note": "表示从跪姿起身。",
+      "senseId": "action"
+    }
+  ],
   "visual": "S",
   "reason": "侧面展示双膝着地，避免误看成深蹲。",
   "mainImage": {

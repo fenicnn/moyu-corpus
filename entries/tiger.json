@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "tiger",
   "kind": "word",
   "text": "tiger",
@@ -27,6 +27,17 @@
       ],
       "collocations": [
         "a Bengal tiger"
+      ],
+      "usage": "说老虎身上的条纹用 stripes，一只幼虎用 a tiger cub。",
+      "phrases": [
+        {
+          "text": "Bengal tiger",
+          "zh": "孟加拉虎"
+        },
+        {
+          "text": "paper tiger",
+          "zh": "纸老虎"
+        }
       ]
     }
   ],
@@ -34,7 +45,24 @@
     {
       "type": "related",
       "entryId": "lion",
-      "note": "雄狮常有鬃毛，老虎有条纹。"
+      "note": "雄狮常有鬃毛，老虎有条纹。",
+      "text": "lion",
+      "ipa": "/ˈlaɪən/",
+      "zh": "狮子",
+      "senseId": "animal"
+    },
+    {
+      "type": "family",
+      "text": "tigress",
+      "zh": "母虎",
+      "note": "强调雌性，tiger 本身也可泛指虎。"
+    },
+    {
+      "type": "confusable",
+      "text": "leopard",
+      "zh": "豹子",
+      "note": "豹身上常见斑点，老虎通常有条纹。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",

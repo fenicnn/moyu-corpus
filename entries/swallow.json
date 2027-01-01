@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "swallow",
   "kind": "word",
   "text": "swallow",
@@ -32,10 +32,53 @@
       ],
       "collocations": [
         "swallow a pill"
+      ],
+      "usage": "swallow a pill whole 是整颗吞下，不能把 whole 理解为嚼碎。",
+      "phrases": [
+        {
+          "text": "swallow hard",
+          "zh": "用力咽一下"
+        },
+        {
+          "text": "swallow your pride",
+          "zh": "放下自尊"
+        }
+      ]
+    },
+    {
+      "id": "bird",
+      "pos": "n",
+      "level": "extended",
+      "zh": "燕子",
+      "en": "a small bird with pointed wings that catches insects in flight",
+      "examples": [
+        {
+          "en": "A swallow flew under the bridge.",
+          "zh": "一只燕子从桥下飞过。",
+          "target": "swallow",
+          "hint": "燕子，单数"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "chew",
+      "zh": "咀嚼",
+      "note": "食物咽下之前常先嚼碎。",
+      "senseId": "action",
+      "entryId": "chew",
+      "ipa": "/tʃu/"
+    },
+    {
+      "type": "synonym",
+      "text": "gulp down",
+      "zh": "大口吞下",
+      "note": "强调吞得又快又急。",
+      "senseId": "action"
+    }
+  ],
   "visual": "A",
   "reason": "仰头和鱼头朝向喉咙的姿态提示吞咽。",
   "mainImage": {

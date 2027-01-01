@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "whale",
   "kind": "word",
   "text": "whale",
@@ -27,6 +27,17 @@
       ],
       "collocations": [
         "a humpback whale"
+      ],
+      "usage": "描述鲸浮出水面换气可说 come up for air。",
+      "phrases": [
+        {
+          "text": "blue whale",
+          "zh": "蓝鲸"
+        },
+        {
+          "text": "whale watching",
+          "zh": "观鲸"
+        }
       ]
     }
   ],
@@ -34,7 +45,27 @@
     {
       "type": "related",
       "entryId": "dolphin",
-      "note": "两者都是用肺呼吸的鲸类。"
+      "note": "两者都是用肺呼吸的鲸类。",
+      "text": "dolphin",
+      "ipa": "/ˈdɑlfən/",
+      "zh": "海豚",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "shark",
+      "zh": "鲨鱼",
+      "note": "鲨鱼是鱼，鲸是用肺呼吸的哺乳动物。",
+      "senseId": "animal",
+      "entryId": "shark",
+      "ipa": "/ʃɑrk/"
+    },
+    {
+      "type": "related",
+      "text": "calf",
+      "zh": "幼鲸",
+      "note": "描述母鲸和幼鲸可以说 a whale and her calf。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",

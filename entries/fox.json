@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "fox",
   "kind": "word",
   "text": "fox",
@@ -28,14 +28,48 @@
       "collocations": [
         "a red fox"
       ],
-      "usage": "表示这种动物时，复数为 foxes。"
+      "usage": "表示这种动物时，复数为 foxes。说狐狸溜进院子可用 sneak into the yard，形容人狡猾常用 fox 作比喻。",
+      "phrases": [
+        {
+          "text": "red fox",
+          "zh": "赤狐"
+        },
+        {
+          "text": "as sly as a fox",
+          "zh": "像狐狸一样狡猾"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Two foxs ran past.",
+          "correct": "Two foxes ran past.",
+          "note": "以 x 结尾，复数加 es。"
+        }
+      ]
     }
   ],
   "relations": [
     {
       "type": "related",
       "entryId": "wolf",
-      "note": "狐狸通常比狼小，口鼻也更尖。"
+      "note": "狐狸通常比狼小，口鼻也更尖。",
+      "text": "wolf",
+      "ipa": "/wʊlf/",
+      "zh": "狼",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "cub",
+      "zh": "幼狐",
+      "note": "说 fox cub 可以明确指幼狐。",
+      "senseId": "animal"
+    },
+    {
+      "type": "family",
+      "text": "foxy",
+      "zh": "狡猾的",
+      "note": "形容人时也可能表示性感，语气很随意。"
     }
   ],
   "visual": "S",

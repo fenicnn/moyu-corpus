@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "push",
   "kind": "word",
   "text": "push",
@@ -32,6 +32,28 @@
       ],
       "collocations": [
         "push a cart"
+      ],
+      "usage": "push 可以描述持续施力，也可描述按一下按钮。",
+      "phrases": [
+        {
+          "text": "push aside",
+          "zh": "推到一边"
+        }
+      ]
+    },
+    {
+      "id": "urge",
+      "pos": "v",
+      "level": "extended",
+      "zh": "催促，敦促",
+      "en": "to urge someone to do something",
+      "examples": [
+        {
+          "en": "She pushed me to apply.",
+          "zh": "她催我去申请。",
+          "target": "pushed",
+          "hint": "敦促，过去式"
+        }
       ]
     }
   ],
@@ -39,7 +61,26 @@
     {
       "type": "antonym",
       "entryId": "pull",
-      "note": "推使物体远离自己，拉使它靠近。"
+      "note": "推使物体远离自己，拉使它靠近。",
+      "senseId": "action",
+      "text": "pull",
+      "ipa": "/pʊl/",
+      "zh": "拉，拖"
+    },
+    {
+      "type": "synonym",
+      "text": "shove",
+      "zh": "猛推",
+      "note": "比 push 更用力，常有粗鲁的意味。",
+      "senseId": "action",
+      "ipa": "/ʃʌv/"
+    },
+    {
+      "type": "synonym",
+      "text": "press",
+      "zh": "按压",
+      "note": "强调对表面施压，常用于按钮。",
+      "senseId": "action"
     }
   ],
   "visual": "A",

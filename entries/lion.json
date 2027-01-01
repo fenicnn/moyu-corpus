@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "lion",
   "kind": "word",
   "text": "lion",
@@ -25,8 +25,16 @@
           "hint": "狮子，复数"
         }
       ],
-      "collocations": [
-        "a pride of lions"
+      "usage": "狮群常用 pride，描述狮吼用 roar。",
+      "phrases": [
+        {
+          "text": "a pride of lions",
+          "zh": "一群狮子"
+        },
+        {
+          "text": "a lion's share",
+          "zh": "最大的一份"
+        }
       ]
     }
   ],
@@ -34,7 +42,24 @@
     {
       "type": "related",
       "entryId": "tiger",
-      "note": "雄狮常有鬃毛，老虎有条纹。"
+      "note": "雄狮常有鬃毛，老虎有条纹。",
+      "text": "tiger",
+      "ipa": "/ˈtaɪɡɚ/",
+      "zh": "老虎",
+      "senseId": "animal"
+    },
+    {
+      "type": "family",
+      "text": "lioness",
+      "zh": "母狮",
+      "note": "需要明确是雌狮时使用。"
+    },
+    {
+      "type": "related",
+      "text": "cub",
+      "zh": "幼狮",
+      "note": "幼狮可叫 lion cub，不用 kitten。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",
@@ -45,5 +70,8 @@
   "mainImage": {
     "sha256": "da65b97885e43bab1e80310bca105e91d2e0d972fa041aec0b4e6df7cc9366b0",
     "alt": "一头鬃毛浓密的雄狮站在草原上。"
-  }
+  },
+  "wordParts": [
+    "lion + -ess → lioness，后缀在这里表示雌性。"
+  ]
 }

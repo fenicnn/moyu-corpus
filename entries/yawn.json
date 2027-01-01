@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "yawn",
   "kind": "word",
   "text": "yawn",
@@ -32,10 +32,45 @@
       ],
       "collocations": [
         "yawn loudly"
+      ],
+      "usage": "打哈欠可以说 yawn，也可以用 give a yawn，常见原因用 from 引出。",
+      "phrases": [
+        {
+          "text": "stifle a yawn",
+          "zh": "忍住哈欠"
+        },
+        {
+          "text": "yawn widely",
+          "zh": "张大嘴打哈欠"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "sigh",
+      "zh": "叹气",
+      "note": "通常是长长呼气，未必张大嘴。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "snore",
+      "zh": "打鼾",
+      "note": "多发生在睡眠中。",
+      "senseId": "action"
+    },
+    {
+      "type": "related",
+      "text": "sleep",
+      "zh": "睡觉",
+      "note": "打哈欠常与困倦有关，但不等于睡着。",
+      "senseId": "action",
+      "entryId": "sleep",
+      "ipa": "/slip/"
+    }
+  ],
   "visual": "S",
   "reason": "困倦的表情和张大的嘴能与喊叫区分。",
   "mainImage": {

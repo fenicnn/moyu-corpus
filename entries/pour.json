@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "pour",
   "kind": "word",
   "text": "pour",
@@ -32,10 +32,36 @@
       ],
       "collocations": [
         "pour a drink"
+      ],
+      "usage": "pour tea into a cup 强调倒入杯中，pour someone tea 强调给谁倒。",
+      "phrases": [
+        {
+          "text": "pour out",
+          "zh": "倒出"
+        },
+        {
+          "text": "pour down",
+          "zh": "下倾盆大雨"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "spill",
+      "zh": "洒出",
+      "note": "常指意外洒出。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "drip",
+      "zh": "滴落",
+      "note": "一滴一滴地流，和连续倾倒不同。",
+      "senseId": "action"
+    }
+  ],
   "visual": "S",
   "reason": "牛奶从倾斜的壶口流进碗里。",
   "mainImage": {

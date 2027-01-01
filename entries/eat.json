@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "eat",
   "kind": "word",
   "text": "eat",
@@ -33,10 +33,52 @@
       ],
       "collocations": [
         "eat breakfast"
+      ],
+      "usage": "eat 后可直接接食物。泛指吃饭时常省略宾语，如 Have you eaten?。",
+      "phrases": [
+        {
+          "text": "eat out",
+          "zh": "外出吃饭"
+        },
+        {
+          "text": "eat up",
+          "zh": "吃光"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Have you ate yet?",
+          "correct": "Have you eaten yet?",
+          "note": "完成时用过去分词 eaten。"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "have",
+      "zh": "吃",
+      "note": "用于 have breakfast 等表达，也可指喝。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "devour",
+      "zh": "狼吞虎咽地吃",
+      "note": "强调吃得又快又急。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "chew",
+      "zh": "咀嚼",
+      "note": "只指吃东西过程中的一个动作。",
+      "senseId": "action",
+      "entryId": "chew",
+      "ipa": "/tʃu/"
+    }
+  ],
   "visual": "S",
   "reason": "咬苹果的瞬间比单独摆放食物更明确。",
   "mainImage": {

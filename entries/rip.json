@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "rip",
   "kind": "word",
   "text": "rip",
@@ -32,10 +32,36 @@
       ],
       "collocations": [
         "rip apart"
+      ],
+      "usage": "rip something in half 指撕成两半，rip something open 指猛地撕开包装。",
+      "phrases": [
+        {
+          "text": "rip up",
+          "zh": "撕碎"
+        },
+        {
+          "text": "rip off",
+          "zh": "撕下，敲竹杠"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "tear",
+      "zh": "撕破",
+      "note": "更通用，rip 常突出突然和用力。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "cut",
+      "zh": "切开",
+      "note": "常借助刀或剪刀。",
+      "senseId": "action"
+    }
+  ],
   "visual": "S",
   "reason": "双手向两侧撕纸，露出毛边。",
   "mainImage": {

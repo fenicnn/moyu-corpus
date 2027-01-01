@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "cry",
   "kind": "word",
   "text": "cry",
@@ -32,6 +32,24 @@
       ],
       "collocations": [
         "cry softly"
+      ],
+      "usage": "因为某事哭用 cry about 或 cry over，哭着睡着用 cry yourself to sleep。",
+      "phrases": [
+        {
+          "text": "burst into tears",
+          "zh": "突然哭起来"
+        },
+        {
+          "text": "cry over spilled milk",
+          "zh": "为无法挽回的事懊恼"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "The baby cryed.",
+          "correct": "The baby cried.",
+          "note": "辅音字母加 y 结尾，改 y 为 i 再加 ed。"
+        }
       ]
     },
     {
@@ -46,6 +64,12 @@
           "zh": "我听见有人呼救。",
           "target": "cry",
           "hint": "喊叫，原形"
+        },
+        {
+          "en": "“Look out!” she cried.",
+          "zh": "“当心！”她喊道。",
+          "target": "cried",
+          "hint": "喊叫，过去式"
         }
       ],
       "collocations": [
@@ -53,7 +77,38 @@
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "weep",
+      "zh": "哭泣",
+      "note": "语体偏书面，常表示悲伤。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "sob",
+      "zh": "抽泣",
+      "note": "强调哭得一抽一抽的。",
+      "senseId": "action"
+    },
+    {
+      "type": "related",
+      "text": "laugh",
+      "zh": "笑",
+      "note": "两者都可能因激动而发生。",
+      "senseId": "action",
+      "entryId": "laugh",
+      "ipa": "/læf/"
+    },
+    {
+      "type": "synonym",
+      "text": "shout",
+      "zh": "大喊",
+      "note": "更侧重音量，cry out 常带有强烈情绪。",
+      "senseId": "shout"
+    }
+  ],
   "visual": "S",
   "reason": "眼泪顺着脸颊流下，眉头紧皱。",
   "mainImage": {

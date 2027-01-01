@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "ride",
   "kind": "word",
   "text": "ride",
@@ -31,8 +31,23 @@
           "hint": "骑，乘坐，过去式"
         }
       ],
-      "collocations": [
-        "ride a horse"
+      "usage": "骑车说 ride a bike，坐在汽车里说 ride in a car。",
+      "phrases": [
+        {
+          "text": "ride a horse",
+          "zh": "骑马"
+        },
+        {
+          "text": "ride the bus",
+          "zh": "乘公交车"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "She has rode a horse before.",
+          "correct": "She has ridden a horse before.",
+          "note": "过去式 rode，过去分词 ridden。"
+        }
       ]
     },
     {
@@ -47,15 +62,47 @@
           "zh": "能让我搭个车吗？",
           "target": "ride",
           "hint": "乘车，搭车，名词"
+        },
+        {
+          "en": "The train ride took an hour.",
+          "zh": "这趟火车坐了一个小时。",
+          "target": "ride",
+          "hint": "乘车行程，单数"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "give someone a ride",
+          "zh": "让某人搭车"
         }
       ]
     }
   ],
   "relations": [
     {
+      "type": "synonym",
+      "text": "cycle",
+      "zh": "骑自行车",
+      "note": "只用于自行车骑行。",
+      "senseId": "action"
+    },
+    {
       "type": "related",
+      "text": "horse",
+      "zh": "马",
+      "note": "骑马时可直接用 ride 加马的名称。",
+      "senseId": "action",
+      "entryId": "horse",
+      "ipa": "/hɔrs/"
+    },
+    {
+      "type": "confusable",
+      "text": "drive",
+      "zh": "驾车出行",
+      "note": "drive 常指开车兜风，ride 也可指搭别人的车。",
+      "senseId": "trip",
       "entryId": "drive",
-      "note": "乘车时可以是乘客，驾驶时则要操控车辆。"
+      "ipa": "/draɪv/"
     }
   ],
   "visual": "A",
@@ -63,5 +110,8 @@
   "mainImage": {
     "sha256": "2b222c79d1ab4c9b21662d8cdf67ef8e70f92ec1163d1a8a2a40d534bff28f67",
     "alt": "左边女子骑自行车，右边男子坐在汽车后排。"
-  }
+  },
+  "wordParts": [
+    "ride 去掉末尾的 e 再加 -er 得 rider，指骑手或乘客。"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "sit",
   "kind": "word",
   "text": "sit",
@@ -32,6 +32,24 @@
       ],
       "collocations": [
         "sit down"
+      ],
+      "usage": "sit down 强调坐下的动作，be sitting 强调已经坐着。",
+      "phrases": [
+        {
+          "text": "sit back",
+          "zh": "坐靠着，放松"
+        },
+        {
+          "text": "sit next to",
+          "zh": "坐在……旁边"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "He sitted beside me.",
+          "correct": "He sat beside me.",
+          "note": "过去式和过去分词都是 sat。"
+        }
       ]
     }
   ],
@@ -39,7 +57,24 @@
     {
       "type": "related",
       "entryId": "stand",
-      "note": "坐着和站着是两种姿势。"
+      "note": "坐着和站着是两种姿势。",
+      "text": "stand",
+      "ipa": "/stænd/",
+      "zh": "站立",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "seat",
+      "zh": "安排就座",
+      "note": "常用 seat someone 或 be seated。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "sitting",
+      "zh": "坐着的",
+      "note": "sitting position 指坐姿。"
     }
   ],
   "visual": "S",

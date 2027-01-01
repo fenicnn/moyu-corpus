@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "kangaroo",
   "kind": "word",
   "text": "kangaroo",
@@ -25,12 +25,35 @@
           "hint": "袋鼠，复数"
         }
       ],
-      "collocations": [
-        "a baby kangaroo"
+      "usage": "描述袋鼠靠两条后腿跳用 hop on its hind legs。",
+      "phrases": [
+        {
+          "text": "a kangaroo's pouch",
+          "zh": "袋鼠的育儿袋"
+        },
+        {
+          "text": "a baby kangaroo",
+          "zh": "小袋鼠"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "related",
+      "text": "joey",
+      "zh": "袋鼠幼崽",
+      "note": "也可指考拉等其他有袋动物的幼崽。",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "wallaby",
+      "zh": "沙袋鼠",
+      "note": "通常比 kangaroo 小，并非幼年袋鼠。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "赤大袋鼠在旷野跳跃，后腿、短前肢和长尾不裁切。",
   "forms": [

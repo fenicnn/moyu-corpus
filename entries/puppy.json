@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "puppy",
   "kind": "word",
   "text": "puppy",
@@ -28,14 +28,49 @@
       "collocations": [
         "a playful puppy"
       ],
-      "usage": "表示这种动物时，复数为 puppies。"
+      "usage": "表示这种动物时，复数为 puppies。说训练小狗用 train a puppy，形容一窝小狗用 litter。",
+      "phrases": [
+        {
+          "text": "a litter of puppies",
+          "zh": "一窝小狗"
+        },
+        {
+          "text": "puppy love",
+          "zh": "少男少女的初恋"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Both puppys are asleep.",
+          "correct": "Both puppies are asleep.",
+          "note": "改词尾 y 为 ies。"
+        }
+      ]
     }
   ],
   "relations": [
     {
       "type": "related",
       "entryId": "dog",
-      "note": "幼犬用 puppy，dog 可泛指狗。"
+      "note": "幼犬用 puppy，dog 可泛指狗。",
+      "text": "dog",
+      "ipa": "/dɔɡ/",
+      "zh": "狗",
+      "senseId": "animal"
+    },
+    {
+      "type": "synonym",
+      "text": "pup",
+      "zh": "幼犬",
+      "note": "更简短，也可以指海豹等动物的幼崽。",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "doggy",
+      "zh": "狗狗",
+      "note": "亲昵称呼，不限定年龄。",
+      "senseId": "animal"
     }
   ],
   "visual": "A",

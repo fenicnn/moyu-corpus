@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "throw",
   "kind": "word",
   "text": "throw",
@@ -33,6 +33,61 @@
       ],
       "collocations": [
         "throw a ball"
+      ],
+      "usage": "throw something to someone 是把东西扔给某人接，throw something at someone 则是朝某人扔去。",
+      "phrases": [
+        {
+          "text": "throw away",
+          "zh": "丢弃；浪费"
+        },
+        {
+          "text": "throw out",
+          "zh": "扔掉；赶出去"
+        },
+        {
+          "text": "throw in",
+          "zh": "额外赠送"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "He throwed the ball.",
+          "correct": "He threw the ball.",
+          "note": "过去式为 threw，过去分词为 thrown。"
+        }
+      ]
+    },
+    {
+      "id": "host",
+      "pos": "v",
+      "level": "extended",
+      "zh": "举办（聚会）",
+      "en": "to organize a party for someone",
+      "examples": [
+        {
+          "en": "We threw a party for Sam.",
+          "zh": "我们为山姆办了一场派对。",
+          "target": "threw",
+          "hint": "举办，过去式"
+        }
+      ],
+      "collocations": [
+        "throw a party"
+      ]
+    },
+    {
+      "id": "confuse",
+      "pos": "v",
+      "level": "extended",
+      "zh": "使困惑，使措手不及",
+      "en": "to make someone suddenly feel unsure",
+      "examples": [
+        {
+          "en": "That question really threw me.",
+          "zh": "那个问题真把我问住了。",
+          "target": "threw",
+          "hint": "使困惑，过去式"
+        }
       ]
     }
   ],
@@ -40,7 +95,49 @@
     {
       "type": "related",
       "entryId": "catch",
-      "note": "一人抛出，另一人接住。"
+      "note": "一人抛出，另一人接住。",
+      "senseId": "action",
+      "text": "catch",
+      "ipa": "/kætʃ/",
+      "zh": "接住，抓住"
+    },
+    {
+      "type": "synonym",
+      "text": "toss",
+      "zh": "轻抛",
+      "note": "常指随手一抛，动作比 throw 轻。",
+      "senseId": "action",
+      "ipa": "/tɔs/"
+    },
+    {
+      "type": "synonym",
+      "text": "hurl",
+      "zh": "猛掷",
+      "note": "强调用很大的力气投掷。",
+      "senseId": "action",
+      "ipa": "/hɝl/"
+    },
+    {
+      "type": "synonym",
+      "text": "fling",
+      "zh": "猛扔",
+      "note": "突出动作突然或急促，有时带有情绪。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "drop",
+      "zh": "掉落；使落下",
+      "note": "drop 常指松手让物体下落，throw 则主动把物体投出去。",
+      "senseId": "action",
+      "entryId": "drop",
+      "ipa": "/drɑp/"
+    },
+    {
+      "type": "family",
+      "text": "thrower",
+      "zh": "投掷者",
+      "note": "可指参加投掷项目的运动员。"
     }
   ],
   "visual": "A",
@@ -48,5 +145,8 @@
   "mainImage": {
     "sha256": "47a38ecf5f08b1c3a823d7c7db8df97240523289695f461fce57cc70b6108d8e",
     "alt": "男子向前伸出手臂，黄色网球飞离指尖。"
-  }
+  },
+  "wordParts": [
+    "throw + -er → thrower，后缀 -er 表示做这一动作的人。"
+  ]
 }

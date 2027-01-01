@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "drink",
   "kind": "word",
   "text": "drink",
@@ -33,6 +33,24 @@
       ],
       "collocations": [
         "drink water"
+      ],
+      "usage": "说喝了多少水常用 drink a glass of water，表示一口喝完可用 drink it all at once。",
+      "phrases": [
+        {
+          "text": "drink up",
+          "zh": "喝光"
+        },
+        {
+          "text": "drink to",
+          "zh": "为……干杯"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I have drank enough water.",
+          "correct": "I have drunk enough water.",
+          "note": "过去式 drank，完成时用过去分词 drunk。"
+        }
       ]
     },
     {
@@ -47,11 +65,48 @@
           "zh": "你想喝杯冷饮吗？",
           "target": "drink",
           "hint": "饮料，名词"
+        },
+        {
+          "en": "I ordered a hot drink with my sandwich.",
+          "zh": "我点了份三明治，还要了一杯热饮。",
+          "target": "drink",
+          "hint": "饮料，单数"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "sip",
+      "zh": "小口喝",
+      "note": "强调一次只喝一点。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "gulp",
+      "zh": "大口吞饮",
+      "note": "强调快速咽下。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "eat",
+      "zh": "吃",
+      "note": "搭配固体食物更常见。",
+      "senseId": "action",
+      "entryId": "eat",
+      "ipa": "/it/"
+    },
+    {
+      "type": "synonym",
+      "text": "beverage",
+      "zh": "饮品",
+      "note": "语体偏正式，常见于菜单分类。",
+      "senseId": "beverage"
+    }
+  ],
   "visual": "S",
   "reason": "餐桌旁的人举透明杯喝橙汁，杯沿贴唇，杯中饮料可见。",
   "mainImage": {

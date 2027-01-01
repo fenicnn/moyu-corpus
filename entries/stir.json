@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "stir",
   "kind": "word",
   "text": "stir",
@@ -32,10 +32,60 @@
       ],
       "collocations": [
         "stir well"
+      ],
+      "usage": "stir the soup with a spoon 指用勺子搅汤，stir in the milk 表示边倒牛奶边拌入。",
+      "phrases": [
+        {
+          "text": "stir in",
+          "zh": "搅拌着加入"
+        },
+        {
+          "text": "stir up",
+          "zh": "激起"
+        }
+      ]
+    },
+    {
+      "id": "emotion",
+      "pos": "v",
+      "level": "extended",
+      "zh": "唤起，激起",
+      "en": "to make someone feel something strongly",
+      "examples": [
+        {
+          "en": "Old songs can stir memories.",
+          "zh": "老歌能唤起回忆。",
+          "target": "stir",
+          "hint": "唤起，原形"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "shake",
+      "zh": "摇晃",
+      "note": "常拿起整个容器摇动。",
+      "senseId": "action",
+      "entryId": "shake",
+      "ipa": "/ʃeɪk/"
+    },
+    {
+      "type": "confusable",
+      "text": "whisk",
+      "zh": "快速搅打",
+      "note": "常用打蛋器把空气打进去。",
+      "senseId": "action"
+    },
+    {
+      "type": "related",
+      "text": "mix",
+      "zh": "混合",
+      "note": "强调食材混在一起的结果。",
+      "senseId": "action"
+    }
+  ],
   "visual": "A",
   "reason": "汤勺在锅里带出旋涡。",
   "mainImage": {

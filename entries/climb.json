@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "climb",
   "kind": "word",
   "text": "climb",
@@ -32,14 +32,64 @@
       ],
       "collocations": [
         "climb a ladder"
+      ],
+      "usage": "爬树可直接说 climb a tree，强调方向时说 climb up 或 climb down。",
+      "phrases": [
+        {
+          "text": "climb down",
+          "zh": "爬下来"
+        },
+        {
+          "text": "climb the stairs",
+          "zh": "爬楼梯"
+        }
+      ]
+    },
+    {
+      "id": "increase",
+      "pos": "v",
+      "level": "extended",
+      "zh": "攀升",
+      "en": "to increase in amount or level",
+      "examples": [
+        {
+          "en": "Prices often climb in summer.",
+          "zh": "价格常在夏天上涨。",
+          "target": "climb",
+          "hint": "攀升，一般现在时复数主语"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "scale",
+      "zh": "攀登",
+      "note": "强调攀上高而陡的表面，较正式。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "hike",
+      "zh": "徒步",
+      "note": "强调走较远的路程，不一定攀爬。",
+      "senseId": "action"
+    },
+    {
+      "type": "family",
+      "text": "climber",
+      "zh": "攀登者",
+      "note": "可指登山者或攀岩者。"
+    }
+  ],
   "visual": "S",
   "reason": "手抓梯级、脚向上迈，体现攀爬方向。",
   "mainImage": {
     "sha256": "0ff591de041cc5fcbc25f14b5f4d3cb41eb5515d335ed5b7fc053dba3c91051b",
     "alt": "男子沿梯子向苹果树上爬。"
-  }
+  },
+  "wordParts": [
+    "climb + -er → climber，b 仍不发音。"
+  ]
 }

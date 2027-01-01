@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "bat",
   "kind": "word",
   "text": "bat",
@@ -25,8 +25,12 @@
           "hint": "蝙蝠，复数"
         }
       ],
-      "collocations": [
-        "a colony of bats"
+      "usage": "动物义是可数名词。蝙蝠用翅膀飞行，属于哺乳动物。",
+      "phrases": [
+        {
+          "text": "a colony of bats",
+          "zh": "一群聚居的蝙蝠"
+        }
       ]
     },
     {
@@ -35,9 +39,6 @@
       "pos": "n",
       "zh": "球棒，球板",
       "en": "a solid piece of wood or metal used to hit a ball in sports such as baseball or cricket",
-      "collocations": [
-        "a baseball bat"
-      ],
       "examples": [
         {
           "en": "He swung the bat and missed.",
@@ -51,6 +52,13 @@
           "target": "bats",
           "hint": "球棒，复数"
         }
+      ],
+      "usage": "常与 baseball 或 cricket 连用，说明球棒或球板的用途。",
+      "phrases": [
+        {
+          "text": "a baseball bat",
+          "zh": "棒球棒"
+        }
       ]
     },
     {
@@ -59,9 +67,6 @@
       "pos": "v",
       "zh": "用球棒击球",
       "en": "to hit a ball with a bat or take a turn trying to do so",
-      "collocations": [
-        "bat first"
-      ],
       "examples": [
         {
           "en": "Who will bat first?",
@@ -75,6 +80,13 @@
           "target": "batted",
           "hint": "挥棒击球，过去式"
         }
+      ],
+      "usage": "表示在棒球比赛中轮到某人击球，可说 it is their turn to bat。",
+      "phrases": [
+        {
+          "text": "bat first",
+          "zh": "率先击球"
+        }
       ]
     }
   ],
@@ -82,7 +94,35 @@
     {
       "type": "related",
       "entryId": "owl",
-      "note": "蝙蝠是哺乳动物，猫头鹰是鸟。"
+      "note": "蝙蝠是哺乳动物，猫头鹰是鸟。",
+      "senseId": "animal",
+      "text": "owl",
+      "ipa": "/aʊl/",
+      "zh": "猫头鹰"
+    },
+    {
+      "type": "confusable",
+      "text": "racket",
+      "zh": "球拍",
+      "note": "网球拍有网面，棒球棒是实心击球器具。",
+      "senseId": "sports",
+      "ipa": "/ˈrækɪt/"
+    },
+    {
+      "type": "related",
+      "text": "hit",
+      "zh": "击打",
+      "note": "hit 可指多种撞击，bat 这里特指用球棒击球。",
+      "senseId": "hit",
+      "entryId": "hit",
+      "ipa": "/hɪt/"
+    },
+    {
+      "type": "family",
+      "text": "batter",
+      "zh": "击球手",
+      "note": "棒球中站在本垒区准备击球的人。",
+      "senseId": "hit"
     }
   ],
   "visual": "A",

@@ -2,7 +2,7 @@
 
 ## 身份与格式
 
-每个词头对应 entries/{id}.json。必填 schemaVersion=1、id、kind、text、ipa、senses、relations、visual、reason。可选 forms 和 mainImage。字段类型与封闭枚举见 [Schema](../schema.json)。普通英文单词用 word，多词短语与固定表达用 phrase。保留必要大写、连字符与撇号，不能为另一本书复制相同词头。ID 使用小写英文字母开头的 ASCII 短横线形式，不超过 80 字符。
+每个词头对应 entries/{id}.json。新版必填 schemaVersion=2、id、kind、text、ipa、senses、relations、visual、reason。可选 forms、wordParts 和 mainImage。旧版词条仍可使用 schemaVersion=1，保持原有正式关联结构。书目和清单仍为版本 1。字段类型与封闭枚举见 [Schema](../schema.json)。普通英文单词用 word，多词短语与固定表达用 phrase。保留必要大写、连字符与撇号，不能为另一本书复制相同词头。ID 使用小写英文字母开头的 ASCII 短横线形式，不超过 80 字符。
 
 优先选动词原形、可数名词单数、形容词原级。约定俗成的词形按实际用法保留。forms 写可接受的完整表面形式，去除原形与重复项。短语也保存完整变形，如 ran out of。美式读音使用斜杠包围的宽式 IPA，核对重音和变体。无法确定时提请复核，不用拼音或占位符。
 
@@ -16,6 +16,19 @@
 
 ## 补充信息
 
-usage 写该义的句法、语域或易错点，collocations 为自然英文搭配字符串数组。无可靠补充信息时省略。relations 可为空数组。synonym、antonym、family、related 分别用于近义、反义、词族和其他关联。注明 entryId 及中文 note，点明具体差别。关联必须存在，禁止自指。仅有搭配关系但未建词条时可写入 collocations。
+先核对词头、音标、义项和双语例句，再逐义筛选补充内容。以实际学习价值为准，没有可靠内容就省略可选字段。不要为了凑数给具体名词配反义词。增补知识不应顺带改变核心义或可接受词形。仅在有必要时单列变更送审。
+
+- 每个义项可填 usage（中文句法或语域提示）、collocations（英文搭配字符串数组）、phrases（含 text、zh 的短语数组）和 mistakes（含 wrong、correct、note 的纠错数组）。错例必须有明确错误，解释要点明改法，避免将另一种自然表达判错。
+- 词条可填 wordParts 字符串数组，解释可核实的构词规律。避免按拼写生拆词源。
+- relations 始终为数组，允许为空。每项必填 type 和中文 note，说明区别、可互换条件或具体联系。synonym、antonym 必填当前词条的 senseId，family、confusable、related 分别表示词族、易混词、其他关联，适用于特定义项时也填 senseId。禁止自指和同义项同类型重复目标。
+- 正式关联填存在的 entryId，可附 text（须与目标一致）、zh 和美式 ipa。未收录词可用轻量关联，省略 entryId，必填 text、zh，ipa 可选。不要仅为链接生成新词条。轻量关联不会自动升级，目标入库后在下次编辑时核对再转换。
+- 以下为 throw 的 action 义项示例。catch 已收录，toss 尚未收录。接球与投球是相关动作，不宜标为反义词。
+
+```json
+[
+  {"type":"synonym","senseId":"action","text":"toss","zh":"轻抛","note":"常指随手一抛，动作比 throw 轻。"},
+  {"type":"related","senseId":"action","entryId":"catch","zh":"接住","note":"一人抛出，另一人接住。"}
+]
+```
 
 检查多义词时逐个回答三个问题：学习者能否区分各义？例句能否排除相邻含义？把这个词放在另一主题时，整张卡是否仍然成立？

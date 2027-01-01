@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "cat",
   "kind": "word",
   "text": "cat",
@@ -27,6 +27,21 @@
       ],
       "collocations": [
         "a stray cat"
+      ],
+      "usage": "说养猫常用 have a cat，喂猫用 feed the cat。",
+      "phrases": [
+        {
+          "text": "stray cat",
+          "zh": "流浪猫"
+        },
+        {
+          "text": "house cat",
+          "zh": "家猫"
+        },
+        {
+          "text": "let the cat out of the bag",
+          "zh": "无意中泄露秘密"
+        }
       ]
     }
   ],
@@ -34,7 +49,25 @@
     {
       "type": "related",
       "entryId": "kitten",
-      "note": "kitten 专指幼猫。"
+      "note": "kitten 专指幼猫。",
+      "text": "kitten",
+      "ipa": "/ˈkɪtən/",
+      "zh": "小猫，幼猫",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "feline",
+      "zh": "猫科的",
+      "note": "feline 可形容整个猫科，范围比家猫广。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "tomcat",
+      "zh": "公猫",
+      "note": "特指雄猫，不表示所有猫。",
+      "senseId": "animal"
     }
   ],
   "visual": "S",

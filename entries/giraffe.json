@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "giraffe",
   "kind": "word",
   "text": "giraffe",
@@ -28,10 +28,35 @@
       "collocations": [
         "a herd of giraffes"
       ],
-      "usage": "复数也可用 giraffe，本书例句采用 giraffes。"
+      "usage": "复数也可用 giraffe，本书例句采用 giraffes。说长颈鹿够到高处的树叶用 reach the leaves，强调高度用 tall。",
+      "phrases": [
+        {
+          "text": "a giraffe's neck",
+          "zh": "长颈鹿的脖子"
+        },
+        {
+          "text": "a baby giraffe",
+          "zh": "小长颈鹿"
+        }
+      ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "related",
+      "text": "calf",
+      "zh": "长颈鹿幼崽",
+      "note": "比 baby giraffe 更常见于动物介绍。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "spots",
+      "zh": "斑点",
+      "note": "描述身上的斑块，可对比斑马的 stripes。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "长颈鹿从树梢取食，长颈与斑块花纹完整入镜。",
   "forms": [

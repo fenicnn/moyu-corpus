@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "penguin",
   "kind": "word",
   "text": "penguin",
@@ -25,12 +25,35 @@
           "hint": "企鹅，复数"
         }
       ],
-      "collocations": [
-        "a colony of penguins"
+      "usage": "企鹅在陆地上摇摆着走用 waddle，在水里游用 swim。",
+      "phrases": [
+        {
+          "text": "emperor penguin",
+          "zh": "帝企鹅"
+        },
+        {
+          "text": "a colony of penguins",
+          "zh": "一群聚居的企鹅"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "related",
+      "text": "chick",
+      "zh": "企鹅幼鸟",
+      "note": "也可指其他鸟类的幼鸟。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "flipper",
+      "zh": "鳍状肢",
+      "note": "企鹅用它在水里划动。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "帝企鹅站在冰面上，展示黑背白腹、橙色颈斑与鳍状翼。",
   "forms": [

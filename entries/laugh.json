@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "laugh",
   "kind": "word",
   "text": "laugh",
@@ -30,12 +30,51 @@
           "hint": "笑出声，过去式"
         }
       ],
-      "collocations": [
-        "laugh out loud"
+      "usage": "laugh at someone 可能表示嘲笑，laugh with someone 是和对方一起笑。",
+      "phrases": [
+        {
+          "text": "laugh out loud",
+          "zh": "大笑出声"
+        },
+        {
+          "text": "laugh it off",
+          "zh": "一笑置之"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "They laughed me.",
+          "correct": "They laughed at me.",
+          "note": "表示嘲笑某人需用介词 at。"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "giggle",
+      "zh": "咯咯笑",
+      "note": "常因害羞或觉得好玩。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "chuckle",
+      "zh": "轻声笑",
+      "note": "通常是低声短笑。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "smile",
+      "zh": "微笑",
+      "note": "只靠表情也能完成。",
+      "senseId": "action",
+      "entryId": "smile",
+      "ipa": "/smaɪl/"
+    }
+  ],
   "visual": "A",
   "reason": "朋友听到笑话后张嘴仰头大笑。",
   "mainImage": {

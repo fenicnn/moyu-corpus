@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "drop",
   "kind": "word",
   "text": "drop",
@@ -32,6 +32,24 @@
       ],
       "collocations": [
         "drop a glass"
+      ],
+      "usage": "drop the cup 可指失手掉杯子，也可指主动松手，是否故意看上下文。",
+      "phrases": [
+        {
+          "text": "drop off",
+          "zh": "顺路送到"
+        },
+        {
+          "text": "drop by",
+          "zh": "顺便拜访"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I droped my keys.",
+          "correct": "I dropped my keys.",
+          "note": "加 ed 前双写 p。"
+        }
       ]
     },
     {
@@ -46,6 +64,12 @@
           "zh": "价格可能很快就会下降。",
           "target": "drop",
           "hint": "下降，原形"
+        },
+        {
+          "en": "The temperature dropped ten degrees overnight.",
+          "zh": "一夜之间气温降了十度。",
+          "target": "dropped",
+          "hint": "下降，过去式"
         }
       ]
     },
@@ -61,11 +85,61 @@
           "zh": "一滴雨落在了我的鼻子上。",
           "target": "drop",
           "hint": "液滴，名词"
+        },
+        {
+          "en": "Add two drops of lemon juice.",
+          "zh": "加两滴柠檬汁。",
+          "target": "drops",
+          "hint": "液滴，复数"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "a drop of water",
+          "zh": "一滴水"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "fall",
+      "zh": "落下",
+      "note": "用物体作主语，不能直接接掉落的东西。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "let go of",
+      "zh": "松开",
+      "note": "强调不再抓着，东西未必落地。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "throw",
+      "zh": "投掷",
+      "note": "强调施力把东西抛出去。",
+      "senseId": "action",
+      "entryId": "throw",
+      "ipa": "/θroʊ/"
+    },
+    {
+      "type": "synonym",
+      "text": "fall",
+      "zh": "下跌",
+      "note": "数值下降时常可互换。",
+      "senseId": "decrease"
+    },
+    {
+      "type": "antonym",
+      "text": "rise",
+      "zh": "上升",
+      "note": "用于气温、价格等数值上升。",
+      "senseId": "decrease"
+    }
+  ],
   "visual": "A",
   "reason": "左侧红球从手下落，箭头向下，右侧水龙头下悬着一滴水。",
   "mainImage": {

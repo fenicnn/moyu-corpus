@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "shake",
   "kind": "word",
   "text": "shake",
@@ -31,8 +31,23 @@
           "hint": "摇动，抖动，过去式"
         }
       ],
-      "collocations": [
-        "shake your head"
+      "usage": "shake the bottle 指主动摇瓶子，my hands shake 表示手不由自主地颤抖。",
+      "phrases": [
+        {
+          "text": "shake off",
+          "zh": "摆脱"
+        },
+        {
+          "text": "shake your head",
+          "zh": "摇头"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I have shook the bottle.",
+          "correct": "I have shaken the bottle.",
+          "note": "过去式 shook，过去分词 shaken。"
+        }
       ]
     },
     {
@@ -47,14 +62,67 @@
           "zh": "我们握个手吧。",
           "target": "shake",
           "hint": "握手致意，原形"
+        },
+        {
+          "en": "She shook hands with the coach.",
+          "zh": "她和教练握了手。",
+          "target": "shook",
+          "hint": "握手致意，过去式"
         }
       ],
       "collocations": [
         "shake hands"
+      ],
+      "phrases": [
+        {
+          "text": "shake hands with",
+          "zh": "与……握手"
+        }
+      ]
+    },
+    {
+      "id": "drink",
+      "pos": "n",
+      "level": "extended",
+      "zh": "奶昔",
+      "en": "a thick cold drink often made with milk and ice cream",
+      "examples": [
+        {
+          "en": "I ordered a chocolate shake.",
+          "zh": "我点了一杯巧克力奶昔。",
+          "target": "shake",
+          "hint": "奶昔，单数"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "tremble",
+      "zh": "颤抖",
+      "note": "常因紧张、害怕或寒冷。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "wave",
+      "zh": "挥动",
+      "note": "挥手多用于传达信号。",
+      "senseId": "action",
+      "entryId": "wave",
+      "ipa": "/weɪv/"
+    },
+    {
+      "type": "related",
+      "text": "nod",
+      "zh": "点头",
+      "note": "与摇头常传达不同态度。",
+      "senseId": "action",
+      "entryId": "nod",
+      "ipa": "/nɑd/"
+    }
+  ],
   "visual": "A",
   "reason": "瓶内飞溅的水和两人握手能提示不同用法。",
   "mainImage": {

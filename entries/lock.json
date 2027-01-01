@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "lock",
   "kind": "word",
   "text": "lock",
@@ -32,6 +32,13 @@
       ],
       "collocations": [
         "lock a bike"
+      ],
+      "usage": "lock the door 表示上锁。门关上后仍可能没有锁。",
+      "phrases": [
+        {
+          "text": "lock up",
+          "zh": "锁好门窗"
+        }
       ]
     },
     {
@@ -46,6 +53,19 @@
           "zh": "这把钥匙正好配这把锁。",
           "target": "lock",
           "hint": "锁，名词"
+        },
+        {
+          "en": "The lock on my suitcase is broken.",
+          "zh": "我行李箱上的锁坏了。",
+          "target": "lock",
+          "hint": "锁，名词单数"
+        }
+      ],
+      "usage": "可数名词。描述门上的锁可用 the lock on the door。",
+      "phrases": [
+        {
+          "text": "a combination lock",
+          "zh": "密码锁"
         }
       ]
     }
@@ -54,7 +74,34 @@
     {
       "type": "antonym",
       "entryId": "unlock",
-      "note": "上锁和开锁是相反的操作。"
+      "note": "上锁和开锁是相反的操作。",
+      "senseId": "action",
+      "text": "unlock",
+      "ipa": "/ʌnˈlɑk/",
+      "zh": "开锁，解锁"
+    },
+    {
+      "type": "confusable",
+      "text": "close",
+      "zh": "关上",
+      "note": "close 只表示关上门窗，不保证锁住。",
+      "senseId": "action",
+      "entryId": "close",
+      "ipa": "/kloʊz/"
+    },
+    {
+      "type": "related",
+      "text": "key",
+      "zh": "钥匙",
+      "note": "钥匙是开锁的工具。",
+      "senseId": "device",
+      "ipa": "/ki/"
+    },
+    {
+      "type": "family",
+      "text": "locker",
+      "zh": "储物柜",
+      "note": "常指学校、更衣室里的可上锁小柜。"
     }
   ],
   "visual": "A",
@@ -62,5 +109,8 @@
   "mainImage": {
     "sha256": "c75d07d2ae3a9847b64b85bad3f1323c4de414ddd1f3812238b73aeac3f039d5",
     "alt": "一只手托住木箱搭扣上的挂锁，另一只手的食指按着闭合的锁梁。"
-  }
+  },
+  "wordParts": [
+    "un- + lock → unlock，前缀 un- 在这里表示解除动作。"
+  ]
 }

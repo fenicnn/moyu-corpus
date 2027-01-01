@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "sleep",
   "kind": "word",
   "text": "sleep",
@@ -32,6 +32,24 @@
       ],
       "collocations": [
         "sleep well"
+      ],
+      "usage": "sleep for eight hours 表示睡了八小时，fall asleep 指入睡的瞬间。",
+      "phrases": [
+        {
+          "text": "sleep in",
+          "zh": "睡懒觉"
+        },
+        {
+          "text": "sleep through",
+          "zh": "睡着没听见"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I sleeped for eight hours last night.",
+          "correct": "I slept for eight hours last night.",
+          "note": "过去式和过去分词都是 slept。"
+        }
       ]
     },
     {
@@ -46,11 +64,52 @@
           "zh": "我需要更多睡眠。",
           "target": "sleep",
           "hint": "睡眠，名词"
+        },
+        {
+          "en": "I got six hours of sleep last night.",
+          "zh": "我昨晚睡了六个小时。",
+          "target": "sleep",
+          "hint": "睡眠，名词"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "a good night's sleep",
+          "zh": "一夜好眠"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "doze",
+      "zh": "打盹",
+      "note": "指短时间浅睡。",
+      "senseId": "action"
+    },
+    {
+      "type": "antonym",
+      "text": "wake up",
+      "zh": "醒来",
+      "note": "表示结束睡眠。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "sleepy",
+      "zh": "困倦的",
+      "note": "有睡意但可能仍醒着。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "nap",
+      "zh": "小睡",
+      "note": "指短暂的一觉，通常在白天。",
+      "senseId": "rest"
+    }
+  ],
   "visual": "S",
   "reason": "闭眼躺在枕头上并盖着被子，突出睡眠状态。",
   "mainImage": {

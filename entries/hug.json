@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "hug",
   "kind": "word",
   "text": "hug",
@@ -32,6 +32,24 @@
       ],
       "collocations": [
         "hug a friend"
+      ],
+      "usage": "hug 可直接接人，也可用 give someone a hug 表达一次拥抱。",
+      "phrases": [
+        {
+          "text": "hug someone tightly",
+          "zh": "紧紧拥抱某人"
+        },
+        {
+          "text": "hug your knees",
+          "zh": "抱膝"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "He is huging his son.",
+          "correct": "He is hugging his son.",
+          "note": "加 ing 前双写 g。"
+        }
       ]
     },
     {
@@ -46,11 +64,41 @@
           "zh": "我给了他一个拥抱。",
           "target": "hug",
           "hint": "拥抱，名词"
+        },
+        {
+          "en": "A hug from Dad helped me relax.",
+          "zh": "爸爸的一个拥抱让我放松了下来。",
+          "target": "hug",
+          "hint": "拥抱，名词单数"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "embrace",
+      "zh": "拥抱",
+      "note": "较正式，也可比喻欣然接受。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "cuddle",
+      "zh": "依偎着抱",
+      "note": "强调亲密地抱一会儿。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "hold",
+      "zh": "揽着",
+      "note": "不一定是双臂环抱。",
+      "senseId": "action",
+      "entryId": "hold",
+      "ipa": "/hoʊld/"
+    }
+  ],
   "visual": "S",
   "reason": "朋友重逢，双臂环抱对方。",
   "mainImage": {

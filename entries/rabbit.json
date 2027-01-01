@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "rabbit",
   "kind": "word",
   "text": "rabbit",
@@ -27,10 +27,36 @@
       ],
       "collocations": [
         "a pet rabbit"
+      ],
+      "usage": "说兔子打洞用 dig a burrow，竖起耳朵可用 prick up its ears。",
+      "phrases": [
+        {
+          "text": "rabbit hole",
+          "zh": "兔子洞"
+        },
+        {
+          "text": "pet rabbit",
+          "zh": "宠物兔"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "bunny",
+      "zh": "兔兔",
+      "note": "口语中的亲昵称呼，未必是幼兔。",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "hare",
+      "zh": "野兔",
+      "note": "常指耳朵和后腿更长的一类兔，不是所有野生的 rabbit。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "草地上的灰兔侧身跃起，保留长耳和短尾。",
   "forms": [

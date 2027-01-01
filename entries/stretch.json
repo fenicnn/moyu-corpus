@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "stretch",
   "kind": "word",
   "text": "stretch",
@@ -32,10 +32,53 @@
       ],
       "collocations": [
         "stretch your legs"
+      ],
+      "usage": "stretch your legs 可以指伸腿，也可指久坐后起身走动。",
+      "phrases": [
+        {
+          "text": "stretch out",
+          "zh": "伸展开"
+        },
+        {
+          "text": "do some stretches",
+          "zh": "做些拉伸动作"
+        }
+      ]
+    },
+    {
+      "id": "span",
+      "pos": "n",
+      "level": "extended",
+      "zh": "一段路程或时间",
+      "en": "a continuous length of road or period of time",
+      "examples": [
+        {
+          "en": "This stretch of road has no lights.",
+          "zh": "这段路没有路灯。",
+          "target": "stretch",
+          "hint": "一段，单数"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "extend",
+      "zh": "伸出",
+      "note": "较正式，未必有拉伸肌肉的意思。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "bend",
+      "zh": "弯曲",
+      "note": "一个动作也可能同时包含弯曲和拉伸。",
+      "senseId": "action",
+      "entryId": "bend",
+      "ipa": "/bɛnd/"
+    }
+  ],
   "visual": "S",
   "reason": "双臂高举、身体侧弯的姿势能体现拉伸。",
   "mainImage": {

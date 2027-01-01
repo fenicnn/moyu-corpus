@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "cow",
   "kind": "word",
   "text": "cow",
@@ -28,10 +28,49 @@
       "collocations": [
         "milk a cow"
       ],
-      "usage": "严格说指成年母牛。奶牛常说 dairy cow，牛群可用 cattle。"
+      "usage": "严格说指成年母牛。奶牛常说 dairy cow，牛群可用 cattle。说给奶牛挤奶用 milk a cow，milk 在这里作动词。",
+      "phrases": [
+        {
+          "text": "dairy cow",
+          "zh": "奶牛"
+        },
+        {
+          "text": "cow's milk",
+          "zh": "牛奶"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "The cattle is grazing.",
+          "correct": "The cattle are grazing.",
+          "note": "cattle 表示牛群，谓语用复数。"
+        }
+      ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "related",
+      "text": "bull",
+      "zh": "公牛",
+      "note": "特指未阉割的成年公牛。",
+      "senseId": "animal"
+    },
+    {
+      "type": "related",
+      "text": "calf",
+      "zh": "牛犊",
+      "note": "指小牛，不限公母。",
+      "senseId": "animal"
+    },
+    {
+      "type": "confusable",
+      "text": "cattle",
+      "zh": "牛的总称",
+      "note": "cattle 表示群体，用复数谓语。",
+      "senseId": "animal"
+    }
+  ],
   "visual": "S",
   "reason": "黑白花成年奶牛在牧场侧身吃草，可辨乳房。",
   "forms": [

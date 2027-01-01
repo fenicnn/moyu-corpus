@@ -202,3 +202,31 @@ test('从标签打包可重现，排除工作区，增量只含变化文件', t 
   assert.deepEqual(delta.base,first.target)
   assert.notEqual(pack('corpus-v1.1','--base','corpus-v1.2').status,0)
 })
+
+test('V2 轻量关联与义项约束', async (t) => {
+  const root = fixture(t)
+  const entry = path.join(root, 'entries/charge.json')
+  edit(entry, e => {
+    e.schemaVersion = 2
+    e.relations.push({ type:'synonym', senseId:e.senses[0].id, text:'recharge', zh:'再充电', note:'强调重新充电。' })
+    e.senses[0].phrases = [{text:'on charge',zh:'正在充电'}]
+    e.senses[0].mistakes = [{wrong:'He charge it.', correct:'He charges it.',note:'第三人称单数。'}]
+  })
+  await load(source(root))
+  const original = fs.readFileSync(entry)
+  for (const change of [
+    e => delete e.relations[1].zh,
+    e => delete e.relations[1].senseId,
+    e => e.relations[1].senseId='absent',
+    e => e.relations[1].text='CHARGE',
+    e => e.relations[1].entryId='absent',
+    e => e.relations[1].ipa='invalid',
+    e => e.relations.push({...e.relations[1],text:'Recharge'}),
+    e => e.senses[0].mistakes[0].correct='He charge it.',
+    e => e.schemaVersion=1,
+  ]) {
+    fs.writeFileSync(entry,original)
+    edit(entry,change)
+    await assert.rejects(load(source(root)),/schema|relation|mistake|duplicate/)
+  }
+})

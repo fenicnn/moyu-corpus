@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "duck",
   "kind": "word",
   "text": "duck",
@@ -27,6 +27,13 @@
       ],
       "collocations": [
         "a wild duck"
+      ],
+      "usage": "指一只鸭子时用 a duck，指鸭肉时通常不可数。",
+      "phrases": [
+        {
+          "text": "a flock of ducks",
+          "zh": "一群鸭子"
+        }
       ]
     },
     {
@@ -51,6 +58,28 @@
           "target": "ducked",
           "hint": "低头躲避，过去式"
         }
+      ],
+      "usage": "常接 under 或 behind，说明身体躲向哪里。",
+      "phrases": [
+        {
+          "text": "duck down",
+          "zh": "迅速蹲下"
+        }
+      ]
+    },
+    {
+      "id": "avoid",
+      "pos": "v",
+      "level": "extended",
+      "zh": "回避",
+      "en": "to avoid dealing with something",
+      "examples": [
+        {
+          "en": "He ducked the question.",
+          "zh": "他回避了这个问题。",
+          "target": "ducked",
+          "hint": "回避，过去式"
+        }
       ]
     }
   ],
@@ -58,7 +87,27 @@
     {
       "type": "related",
       "entryId": "goose",
-      "note": "鹅的颈部一般比鸭子长。"
+      "note": "鹅的颈部一般比鸭子长。",
+      "senseId": "animal",
+      "text": "goose",
+      "ipa": "/ɡus/",
+      "zh": "鹅，雁"
+    },
+    {
+      "type": "family",
+      "text": "duckling",
+      "zh": "小鸭",
+      "note": "指刚孵化或尚未长大的鸭子。",
+      "ipa": "/ˈdʌklɪŋ/"
+    },
+    {
+      "type": "related",
+      "text": "bend",
+      "zh": "弯曲；弯腰",
+      "note": "bend 强调弯曲，duck 强调迅速降低身体以躲避。",
+      "senseId": "lower",
+      "entryId": "bend",
+      "ipa": "/bɛnd/"
     }
   ],
   "visual": "A",

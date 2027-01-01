@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "catch",
   "kind": "word",
   "text": "catch",
@@ -32,6 +32,24 @@
       ],
       "collocations": [
         "catch a ball"
+      ],
+      "usage": "catch a ball 强调接到，try to catch 只表示尝试接住。",
+      "phrases": [
+        {
+          "text": "catch up with",
+          "zh": "赶上"
+        },
+        {
+          "text": "catch someone's eye",
+          "zh": "引起某人注意"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I catched the ball.",
+          "correct": "I caught the ball.",
+          "note": "过去式和过去分词都是 caught。"
+        }
       ]
     },
     {
@@ -46,6 +64,18 @@
           "zh": "我们得赶上末班车。",
           "target": "catch",
           "hint": "赶上交通工具，原形"
+        },
+        {
+          "en": "We caught the early train to Boston.",
+          "zh": "我们赶上了去波士顿的早班火车。",
+          "target": "caught",
+          "hint": "赶上，过去式"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "catch a flight",
+          "zh": "赶飞机"
         }
       ]
     },
@@ -61,11 +91,72 @@
           "zh": "我希望自己别感冒。",
           "target": "catch",
           "hint": "染上疾病，原形"
+        },
+        {
+          "en": "Half the class caught the flu.",
+          "zh": "班里有一半人得了流感。",
+          "target": "caught",
+          "hint": "染上，过去式"
+        }
+      ]
+    },
+    {
+      "id": "drawback",
+      "pos": "n",
+      "level": "extended",
+      "zh": "隐藏的不利条件",
+      "en": "a hidden problem in an attractive offer",
+      "examples": [
+        {
+          "en": "The room is free, but there's a catch.",
+          "zh": "房间是免费的，但另有条件。",
+          "target": "catch",
+          "hint": "隐藏的不利条件，名词单数"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "confusable",
+      "text": "grab",
+      "zh": "一把抓住",
+      "note": "强调迅速伸手抓，不要求物体在运动。",
+      "senseId": "action",
+      "entryId": "grab",
+      "ipa": "/ɡræb/"
+    },
+    {
+      "type": "related",
+      "text": "throw",
+      "zh": "扔",
+      "note": "一人投球，另一人接球。",
+      "senseId": "action",
+      "entryId": "throw",
+      "ipa": "/θroʊ/"
+    },
+    {
+      "type": "antonym",
+      "text": "miss",
+      "zh": "漏接",
+      "note": "球飞来却没接到可以说 miss the ball。",
+      "senseId": "action"
+    },
+    {
+      "type": "antonym",
+      "text": "miss",
+      "zh": "错过",
+      "note": "没赶上班车可说 miss the bus。",
+      "senseId": "transport"
+    },
+    {
+      "type": "synonym",
+      "text": "contract",
+      "zh": "感染",
+      "note": "偏正式，多用于疾病。",
+      "senseId": "illness"
+    }
+  ],
   "visual": "A",
   "reason": "双手接球与赶上公交车都可借场景表达，患病义用例句。",
   "mainImage": {

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "jump",
   "kind": "word",
   "text": "jump",
@@ -30,12 +30,57 @@
           "hint": "跳，跳跃，过去式"
         }
       ],
-      "collocations": [
-        "jump up"
+      "usage": "jump over a fence 是跳过围栏，jump onto a bench 是跳到长凳上。",
+      "phrases": [
+        {
+          "text": "jump up",
+          "zh": "跳起来"
+        },
+        {
+          "text": "jump to conclusions",
+          "zh": "草率下结论"
+        }
+      ]
+    },
+    {
+      "id": "increase",
+      "pos": "v",
+      "level": "extended",
+      "zh": "突然上涨",
+      "en": "to increase suddenly",
+      "examples": [
+        {
+          "en": "Ticket prices may jump next week.",
+          "zh": "票价下周可能会猛涨。",
+          "target": "jump",
+          "hint": "突然上涨，原形"
+        }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "leap",
+      "zh": "跃过",
+      "note": "常突出跳得高或远。",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "hop",
+      "zh": "单脚跳",
+      "note": "人做这个动作时常指单脚跳。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "skip",
+      "zh": "蹦跳着走",
+      "note": "常带有一步一跳的节奏。",
+      "senseId": "action"
+    }
+  ],
   "visual": "S",
   "reason": "双脚同时离地越过绳子，突出腾空瞬间。",
   "mainImage": {

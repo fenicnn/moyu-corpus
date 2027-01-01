@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "smile",
   "kind": "word",
   "text": "smile",
@@ -32,6 +32,24 @@
       ],
       "collocations": [
         "smile at someone"
+      ],
+      "usage": "向某人微笑用 smile at someone，用 smile back 表示回以微笑。",
+      "phrases": [
+        {
+          "text": "smile warmly",
+          "zh": "热情地微笑"
+        },
+        {
+          "text": "smile back",
+          "zh": "回以微笑"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "She smiled me.",
+          "correct": "She smiled at me.",
+          "note": "向某人微笑要用 at 引出对象。"
+        }
       ]
     },
     {
@@ -46,6 +64,12 @@
           "zh": "她给了我一个温暖的笑容。",
           "target": "smile",
           "hint": "笑容，名词"
+        },
+        {
+          "en": "A smile spread across his face.",
+          "zh": "他脸上渐渐露出了笑容。",
+          "target": "smile",
+          "hint": "笑容，名词单数"
         }
       ]
     }
@@ -54,7 +78,25 @@
     {
       "type": "related",
       "entryId": "laugh",
-      "note": "微笑可以无声，笑出声通常用后者。"
+      "note": "微笑可以无声，笑出声通常用后者。",
+      "text": "laugh",
+      "ipa": "/læf/",
+      "zh": "笑出声",
+      "senseId": "action"
+    },
+    {
+      "type": "synonym",
+      "text": "grin",
+      "zh": "咧嘴笑",
+      "note": "比 smile 更明显，常露出牙齿。",
+      "senseId": "action"
+    },
+    {
+      "type": "antonym",
+      "text": "frown",
+      "zh": "皱眉",
+      "note": "常表达不悦或疑惑。",
+      "senseId": "action"
     }
   ],
   "visual": "S",

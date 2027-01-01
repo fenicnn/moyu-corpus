@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "carry",
   "kind": "word",
   "text": "carry",
@@ -32,6 +32,28 @@
       ],
       "collocations": [
         "carry a bag"
+      ],
+      "usage": "表示拿着东西移动，不限定向上、向下或具体方向。",
+      "phrases": [
+        {
+          "text": "carry by hand",
+          "zh": "用手提着搬运"
+        }
+      ]
+    },
+    {
+      "id": "stock",
+      "pos": "v",
+      "level": "extended",
+      "zh": "有售，经营（商品）",
+      "en": "to have a product available for sale",
+      "examples": [
+        {
+          "en": "Do you carry this brand?",
+          "zh": "你们卖这个牌子吗？",
+          "target": "carry",
+          "hint": "有售，原形"
+        }
       ]
     }
   ],
@@ -39,7 +61,33 @@
     {
       "type": "related",
       "entryId": "hold",
-      "note": "拿着移动强调搬运，握住则不一定移动。"
+      "note": "拿着移动强调搬运，握住则不一定移动。",
+      "senseId": "action",
+      "text": "hold",
+      "ipa": "/hoʊld/",
+      "zh": "拿着，握住"
+    },
+    {
+      "type": "synonym",
+      "text": "transport",
+      "zh": "运输",
+      "note": "强调从一个地点运到另一地点，常借助交通工具。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "lift",
+      "zh": "抬起",
+      "note": "lift 突出向上抬的动作，carry 突出带着东西移动。",
+      "senseId": "action",
+      "entryId": "lift",
+      "ipa": "/lɪft/"
+    },
+    {
+      "type": "family",
+      "text": "carrier",
+      "zh": "运送者；运输工具",
+      "note": "可用于 mail carrier，指投递邮件的人。"
     }
   ],
   "visual": "A",

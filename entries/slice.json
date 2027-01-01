@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "slice",
   "kind": "word",
   "text": "slice",
@@ -32,6 +32,17 @@
       ],
       "collocations": [
         "slice a tomato"
+      ],
+      "usage": "slice the bread thinly 中 thinly 描述薄厚，slice it into rounds 指切成圆片。",
+      "phrases": [
+        {
+          "text": "slice up",
+          "zh": "切成片"
+        },
+        {
+          "text": "slice through",
+          "zh": "轻易切开"
+        }
       ]
     },
     {
@@ -46,15 +57,47 @@
           "zh": "我吃了一片烤面包。",
           "target": "slice",
           "hint": "薄片，名词"
+        },
+        {
+          "en": "Save me a slice of pizza.",
+          "zh": "给我留一片比萨。",
+          "target": "slice",
+          "hint": "一片，名词单数"
         }
       ]
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "type": "synonym",
+      "text": "cut",
+      "zh": "切",
+      "note": "范围更广，不限定形状。",
+      "senseId": "action"
+    },
+    {
+      "type": "confusable",
+      "text": "chop",
+      "zh": "切碎",
+      "note": "常切成小块，不强调薄。",
+      "senseId": "action",
+      "entryId": "chop",
+      "ipa": "/tʃɑp/"
+    },
+    {
+      "type": "family",
+      "text": "slicer",
+      "zh": "切片器",
+      "note": "如 bread slicer 是面包切片机。"
+    }
+  ],
   "visual": "S",
   "reason": "厨房案板上切黄瓜，保留完整半根和三片圆薄片，避免切丁。",
   "mainImage": {
     "sha256": "21939d15bdace000660ba8495ec2744b75604ab4ec1832f3f9f1689e6ad8fc30",
     "alt": "双手用刀把黄瓜切成圆片。"
-  }
+  },
+  "wordParts": [
+    "slice 去掉末尾的 e 再加 -er 得 slicer，指切片器。"
+  ]
 }
